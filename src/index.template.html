@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vertical Factory Planner · Satisfactory</title>
+<style>
+/*CSS*/
+</style>
+<style id="svgcss">
+/*SVGCSS*/
+</style>
+</head>
+<body>
+<header class="top">
+  <button id="drawer" class="drawer" aria-label="Menu">☰</button>
+  <h1 id="title"><span class="vw">VERTI</span><span class="vo">FACTORY</span></h1>
+  <div class="sub"><div id="sub1">Base Recipes</div><div>Compact, Stackable</div></div>
+</header>
+<main>
+  <aside id="panel">
+    <div class="plate"><i class="bolt b1"></i><i class="bolt b2"></i><i class="bolt b3"></i><i class="bolt b4"></i><div class="pk">TOOL CREATED BY</div><div class="pn">ChefNaught</div></div>
+    <h2 class="vt"><span class="vw">VERTI</span><span class="vo">FACTORY</span></h2>
+    <p class="intro">Hi, my name is ChefNaught. I made this tool to help vertical builders with the logic of building tall. Here's how to run this tool:</p>
+    <ol class="steps"><li>Choose your desired foundation footing.</li><li>Choose the part you want to produce and how much.</li><li>Choose any alternate recipes you have.</li><li>Double check over-clocking and sloops!</li></ol>
+    <label class="iebox"><input type="checkbox" id="ie"><span><b class="o">ARE YOU USING INDUSTRIAL EVOLUTION?</b> <b>Be sure to check the box to include the modded machines! You can change individual machine variants by clicking on it directly!</b><small id="iestate">Right now: every step is vanilla.</small></span></label>
+    <div class="hazard"></div>
+    <section class="cardp">
+      <h3><span class="n">1</span>Foundation footing <small>(foundations)</small></h3>
+      <div class="grid2">
+        <label>Wide<input id="fw" type="number" min="1" max="20"></label>
+        <label>Deep<input id="fl" type="number" min="1" max="20"></label>
+      </div>
+      <label class="maxf">Max floors <small>(blank = any)</small><input id="fmax" type="number" min="1" max="99" placeholder="any"></label>
+      <p class="hint" id="plateinfo"></p>
+      <div class="grid2">
+                <label>Clock plan<select id="clock"><option value="even">Underclock evenly</option><option value="max">Max out, one partial</option></select></label>
+        <label>Belts<select id="belt"><option value="1">Mk.1 · 60</option><option value="2">Mk.2 · 120</option><option value="3">Mk.3 · 270</option><option value="4">Mk.4 · 480</option><option value="5">Mk.5 · 780</option><option value="6">Mk.6 · 1200</option></select></label>
+        <label>Pipes<select id="pipe"><option value="1">Mk.1 · 300</option><option value="2">Mk.2 · 600</option></select></label>
+      </div>
+      <label class="ck"><input type="checkbox" id="walls"> Show walls (1 m, always enforced)</label>
+      <label class="ck"><input type="checkbox" id="oretop"> Ore enters at the top</label>
+      <input type="checkbox" id="share" hidden>
+    </section>
+    <section class="cardp">
+      <h3><span class="n">2</span>Finished product</h3>
+      <div id="targets"></div>
+      <button id="addT" class="btn ghostb">+ Add another product</button>
+      <div class="try" id="try"></div>
+    </section>
+    <section class="cardp">
+      <h3><span class="n">3</span>Alternate recipes <button id="reset" class="lnk">reset</button></h3>
+      <label class="ck"><input type="checkbox" id="alt"> Auto-pick alternates when I haven't chosen</label>
+      <p class="hint">Every dropdown lists all recipes; ★ marks alternates.</p>
+      <div id="recipes"><p class="hint">Pick a product first.</p></div>
+    </section>
+    <section class="cardp">
+      <h3><span class="n">4</span>Over-clocking &amp; machines</h3>
+      <label class="ck"><input type="checkbox" id="ielin"> Linear overclock power (IE default)</label>
+      <div id="tiers"></div>
+      <p class="hint">Tap any machine on a floor card to set its variant, overclock and somersloop.</p>
+    </section>
+    <section class="io">
+      <button id="exp" class="btn">Export plan</button>
+      <button id="imp" class="btn">Import plan</button>
+      <button id="svg" class="btn">Download SVG</button>
+      <input type="file" id="impf" accept=".json,application/json" hidden>
+    </section>
+  </aside>
+  <div class="work">
+    <div id="summary"></div>
+    <div id="strip"></div>
+    <div id="floors"></div>
+  </div>
+</main>
+<div id="scrim"></div>
+<div id="pop"></div>
+<script>
+/*DATA*/
+</script>
+<script>
+/*CORE*/
+</script>
+<script>
+/*UI*/
+</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ad36b2b37c549cfa91631bb82183ec3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

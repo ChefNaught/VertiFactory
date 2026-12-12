@@ -1,0 +1,141 @@
+{
+ "Smelter Mk.2": {
+  "Power used": "12 MW",
+  "Manufacturing speed multiplier": "300%",
+  "Width": "2"
+ },
+ "Smelter Mk.3": {
+  "Power used": "20 MW",
+  "Manufacturing speed multiplier": "500%",
+  "Width": "2",
+  "Length": "9 m",
+  "Height": "9 m",
+  "Input": "1 ",
+  "Output": "1 "
+ },
+ "Constructor Mk.2": {
+  "Power used": "12 MW",
+  "Manufacturing speed multiplier": "300%",
+  "Width": "2"
+ },
+ "Constructor Mk.3": {
+  "Power used": "20 MW",
+  "Manufacturing speed multiplier": "500%",
+  "Width": "2"
+ },
+ "Assembler Mk.2": {
+  "Power used": "45 MW",
+  "Manufacturing speed multiplier": "300%",
+  "Width": "2"
+ },
+ "Assembler Mk.3": {
+  "Power used": "75 MW",
+  "Manufacturing speed multiplier": "500%",
+  "Width": "2",
+  "Length": "15 m",
+  "Height": "11 m",
+  "Input": "2 ",
+  "Output": "1 "
+ },
+ "Foundry Mk.2": {
+  "Power used": "48 MW",
+  "Manufacturing speed multiplier": "300%",
+  "Width": "2"
+ },
+ "Foundry Mk.3": {
+  "Power used": "80 MW",
+  "Manufacturing speed multiplier": "500%",
+  "Width": "2",
+  "Length": "9 m",
+  "Height": "9 m",
+  "Input": "2 ",
+  "Output": "1 "
+ },
+ "Manufacturer Mk.2": {
+  "Power used": "165 MW",
+  "Manufacturing speed multiplier": "300%",
+  "Width": "2"
+ },
+ "Manufacturer Mk.3": {
+  "Power used": "275 MW",
+  "Manufacturing speed multiplier": "500%",
+  "Width": "2",
+  "Length": "20 m",
+  "Height": "12 m",
+  "Input": "4 ",
+  "Output": "1 "
+ },
+ "Refinery Mk.2": {
+  "Power used": "90 MW",
+  "Manufacturing speed multiplier": "300%",
+  "Width": "2"
+ },
+ "Refinery Mk.3": {
+  "Power used": "150 MW",
+  "Manufacturing speed multiplier": "500%",
+  "Width": "2",
+  "Length": "20 m",
+  "Height": "31 m",
+  "Input": "2 ",
+  "Output": "2 "
+ },
+ "Packager Mk.2": {
+  "Power used": "30 MW",
+  "Manufacturing speed multiplier": "300%",
+  "Width": "2"
+ },
+ "Packager Mk.3": {
+  "Power used": "50 MW",
+  "Manufacturing speed multiplier": "500%",
+  "Width": "2",
+  "Length": "8 m",
+  "Height": "12 m",
+  "Input": "2 ",
+  "Output": "2 "
+ },
+ "Blender Mk.2": {
+  "Power used": "225 MW",
+  "Manufacturing speed multiplier": "300%",
+  "Width": "2"
+ },
+ "Blender Mk.3": {
+  "Power used": "375 MW",
+  "Manufacturing speed multiplier": "500%",
+  "Width": "2",
+  "Length": "16 m",
+  "Height": "15 m",
+  "Input": "4 ",
+  "Output": "2 "
+ },
+ "Particle Accelerator Mk.2": {
+  "Manufacturing speed multiplier": "300%",
+  "Width": "2"
+ },
+ "Particle Accelerator Mk.3": {
+  "Manufacturing speed multiplier": "500%",
+  "Width": "2"
+ },
+ "Conveyor Belt Mk.6": {
+  "Width": "2",
+  "Length": "1 m",
+  "Height": "1 m"
+ },
+ "Conveyor Lift Mk.6": {
+  "Width": "2",
+  "Length": "2 m",
+  "Height": "7 m"
+ },
+ "Miner Mk.4": {
+  "Power used": "100 MW",
+  "Width": "2"
+ },
+ "Water Extractor Mk.2": {
+  "Power used": "40 MW",
+  "Width": "2"
+ },
+ "Oil Extractor Mk.2": {
+  "Power used": "80 MW",
+  "Width": "2",
+  "Extraction": ". "
+ }
+}

@@ -1,0 +1,42 @@
+.fnd{fill:#5c6878;stroke:#2a2e35;stroke-width:1}
+.fndi{fill:#2b2e34;stroke:#3b414b;stroke-width:1}
+.wall{fill:none;stroke:#9aa3ad;stroke-width:12;stroke-opacity:.35;stroke-dasharray:none}
+.belt{fill:none;stroke:#141414;stroke-width:20;stroke-linecap:round;stroke-linejoin:round}
+.belt.pipe{stroke:#1f6f73;stroke-width:12}
+.belt.over{stroke:#7a1d10}
+.split .ring{fill:#6f7c8e;stroke:#20242a;stroke-width:2}
+.merge .ring{fill:#f0902a;stroke:#20242a;stroke-width:2}
+.split .core,.merge .core{fill:#8a96a6;stroke:#3a414b;stroke-width:2}
+.hub{fill:#5f6b7b;stroke:#3a414b;stroke-width:2}
+.junc circle{fill:#2aa3a8;stroke:#0f3d40;stroke-width:3}
+.lift .lb{fill:#101010;stroke:#000;stroke-width:2}
+.lift.pipe .lb{fill:#0f3d40}
+.lift .chev{fill:none;stroke:#f0902a;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.lift.over .lb{stroke:#ff5a3a;stroke-width:3}
+.lt{font:600 10px "Segoe UI",sans-serif;fill:#e8e8e2;paint-order:stroke;stroke:#2b2e34;stroke-width:3}
+.lt2{font:9px "Segoe UI",sans-serif;fill:#c8c8be;paint-order:stroke;stroke:#2b2e34;stroke-width:3}
+.mach .mb{fill:#2c323d;stroke:#0d0f12;stroke-width:2}
+.mach .mi{fill:#4a5566;stroke:#1a1e24;stroke-width:1.5}
+.mach .md{stroke:#323a46;stroke-width:1.5}
+.mach .port{fill:#f0902a;stroke:#2a1a08;stroke-width:1}
+.mach .led{fill:#3fe36a;stroke:#0d3a18;stroke-width:1}
+.mach .badge{fill:#2f6fd0}
+.mach .badge.fx{fill:#8a4fd8}
+.mach .bt{font:600 12px "Segoe UI",sans-serif;fill:#fff;text-anchor:middle}
+.mach .mt{font:600 9.5px "Segoe UI",sans-serif;fill:#cfd6e0;text-anchor:middle;paint-order:stroke;stroke:#2c323d;stroke-width:3}
+.mach.bad .mb,.bad .ring,.bad .lb{stroke:#ff5a3a;stroke-width:3}
+.ghost{opacity:.22;filter:grayscale(1);pointer-events:none}
+.el{cursor:pointer;transition:opacity .12s}
+.hl .floor > .el{opacity:.22}
+.hl .floor > .el.on{opacity:1}
+.floor > .el.on .mb,.floor > .el.on .lb,.floor > .el.on .ring{stroke:#ffd27a;stroke-width:3}
+.floor > path.el.on{stroke:#3a3320}
+.floor > path.el.belt.on{filter:drop-shadow(0 0 3px #ffd27a)}
+
+.lift .li{font:700 9px sans-serif;fill:#f0c080;text-anchor:middle}
+.belt.bridge{stroke:#1c1c1c;filter:drop-shadow(0 0 1.5px #000)}
+.belt.bad{stroke:#7a1d10}
+
+.lift.pass .lb{fill:#3a3c42;stroke:#5a5c62}.lift.pass .chev{stroke:#8a8c92}.lift.pass{opacity:.6}
+.mach .port.pout{fill:#ffb347}
+.mach .psym{fill:#1a1006;font:900 13px/1 system-ui,sans-serif;text-anchor:middle;dominant-baseline:central;pointer-events:none}
