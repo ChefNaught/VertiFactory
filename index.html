@@ -251,6 +251,13 @@ select{appearance:none;-webkit-appearance:none;padding-right:28px;background-ima
 .overf{grid-column:1/-1;margin:0 0 14px}.overf .btn{margin-top:12px}
 .btn.ghostb{background:transparent;color:var(--or)}.btn.ghostb:hover{background:#fa954914}
 
+/* flow arrows between floors: bright lime (Mateo, 2026-12-12) */
+.arrow{width:38px;height:32px;font-size:0;line-height:0;right:-41px;top:45%;color:#9dff1f;filter:drop-shadow(0 0 6px rgba(157,255,31,.75));z-index:3}
+.arrow svg{width:100%;height:100%;display:block;fill:#9dff1f;stroke:#1d2a05;stroke-width:1.5;stroke-linejoin:round}
+.arrow.left{right:auto;left:-41px}.arrow.left svg{transform:rotate(180deg)}
+.arrow.down{right:auto;left:calc(50% - 19px);top:auto;bottom:-33px;height:30px}.arrow.down svg{transform:rotate(90deg)}
+@media (max-width:820px){.arrow.down{display:block;bottom:-38px}}
+
 </style>
 <style id="svgcss">
 .fnd{fill:#5c6878;stroke:#2a2e35;stroke-width:1}
@@ -1377,7 +1384,7 @@ if (typeof module !== 'undefined') module.exports = CORE;
       box.appendChild(card);
       if (fi < n - 1) {
         var lastInRow = c === cols - 1;
-        var arr = el('div', { class: 'arrow' + (lastInRow ? ' down' : r % 2 ? ' left' : ''), html: lastInRow ? '⌄' : r % 2 ? '‹' : '›' });
+        var arr = el('div', { class: 'arrow' + (lastInRow ? ' down' : r % 2 ? ' left' : ''), html: '<svg viewBox="0 0 48 40" aria-hidden="true"><path d="M3 13h24V3l18 17-18 17V27H3z"/></svg>' });
         arr.style.order = card.style.order;
         card.appendChild(arr);
       }
