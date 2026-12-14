@@ -1,0 +1,8 @@
+src
+data
+README.md
+LICENSE
+wrangler.jsonc
+.assetsignore
+.git
+.github
