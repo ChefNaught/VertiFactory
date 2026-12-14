@@ -258,6 +258,65 @@ select{appearance:none;-webkit-appearance:none;padding-right:28px;background-ima
 .arrow.down{right:auto;left:calc(50% - 19px);top:auto;bottom:-33px;height:30px}.arrow.down svg{transform:rotate(90deg)}
 @media (max-width:820px){.arrow.down{display:block;bottom:-38px}}
 
+/* ---- Build mode + single floor (2026-12-12) ---- */
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:4px 0 8px}
+.mode{background:var(--gm1);color:var(--tx);border:1px solid var(--line);padding:9px 8px;min-height:48px;cursor:pointer;font:700 13px "Bahnschrift",sans-serif;letter-spacing:1px;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:2px;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px))}
+.mode small{font:500 12px "Segoe UI",sans-serif;letter-spacing:0;text-transform:none;color:var(--tx2)}
+.mode.on{background:linear-gradient(var(--or2),var(--or));color:var(--gm0)}.mode.on small{color:#3a2410}
+.flowsel{display:block}
+.card.flatcard{width:100%;max-width:none}
+.flatcard svg.floor{max-width:none;width:100%;height:auto;margin:0}
+.belt.bridge{stroke:#202020;filter:drop-shadow(0 0 3px #000) drop-shadow(0 0 1px #fff6)}
+.beltg .stripe{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:10 7;opacity:.9;pointer-events:none}
+.tag rect{stroke:#0d0f12;stroke-width:1.5}
+.tag text{font:800 10px "Segoe UI",sans-serif;fill:#101114;text-anchor:middle;pointer-events:none}
+.io .ioa{stroke:#0d0f12;stroke-width:1.5}.io .ioa.in{fill:#9dff1f}.io .ioa.out{fill:var(--or)}
+.io .iot{font:800 11px "Segoe UI",sans-serif;fill:#e9ebee;text-anchor:middle;paint-order:stroke;stroke:#15171a;stroke-width:3}
+.blg{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:8px}
+.bl{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--tx2);background:var(--gm2);padding:3px 8px;border-radius:3px}
+.bl i{width:14px;height:6px;border-radius:2px;display:inline-block}.bl b{color:var(--tx)}.bl em{font:800 12px sans-serif;font-style:normal;color:#9dff1f}
+.hl .floor > .beltg{opacity:.22}.hl .floor > .beltg.on{opacity:1}
+.zbar{display:flex;align-items:center;gap:6px;margin:6px 0}
+.zbar button{background:var(--gm3);color:var(--tx);border:1px solid var(--line);min-width:44px;min-height:36px;font:700 14px "Bahnschrift",sans-serif;cursor:pointer}
+.zbar button:hover{border-color:var(--or);color:var(--or)}
+.zbar .zv{min-width:48px;text-align:center;font:700 13px "Bahnschrift",sans-serif;color:var(--or)}
+.zbar small{color:var(--tx2);font-size:12px;margin-left:6px}
+.zwrap{overflow:auto;max-height:82vh;border:1px solid var(--line);background:var(--gm0);cursor:grab}
+.zwrap.grab{cursor:grabbing;user-select:none}
+@media (max-width:820px){.zbar small{display:none}.zwrap{max-height:70vh}.zbar button{min-height:44px}}
+.zbar{flex-wrap:wrap}
+.zbar .zedit.on{background:var(--or);color:#1a1c20;border-color:var(--or)}
+.zbar .zstat{font:700 12px "Bahnschrift",sans-serif;flex-basis:100%;min-height:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zbar .zstat.ok{color:#9dff1f}.zbar .zstat.no{color:#ff7a5a}
+.zwrap{user-select:none;-webkit-user-select:none}
+.zwrap [data-ei]{cursor:move;touch-action:none}
+.zwrap [data-ei]:has(.io),.zwrap [data-ei]:has(.tag){cursor:default}
+.zwrap.dragging{cursor:grabbing}
+.zwrap .mach:hover .mb,.zwrap .split:hover .ring,.zwrap .merge:hover .ring{stroke:var(--or);stroke-width:3}
+.zwrap .beltg:hover .belt{stroke:#5a4630}
+
+.rsave{font-size:12px;color:#9aa3ad;margin:4px 0 8px}
+
+#altbtn{width:100%;margin:4px 0 2px}
+#altwin{position:fixed;z-index:40;top:50%;left:50%;transform:translate(-50%,-50%);width:560px;max-width:96vw;height:86vh;display:none;flex-direction:column;background:linear-gradient(var(--gm3),var(--gm2));border:1px solid var(--line);border-top:3px solid var(--or);padding:14px 16px;box-shadow:0 20px 50px #000a}
+#altwin.show{display:flex}
+#altwin .ph{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+#altwin .ps{font-size:12px;color:#9aa3ad;margin-top:4px;max-width:440px}
+#altwin .x{min-width:44px;min-height:44px}
+.atools{display:flex;gap:8px;align-items:center;margin:10px 0;flex-wrap:wrap}
+.atools input{flex:1;min-width:160px;min-height:40px}
+#acnt{font-size:12px;color:var(--or);font-weight:700}
+#alist{overflow:auto;flex:1;padding-right:4px}
+.ag{margin-bottom:10px}
+.agh{font:700 12px "Bahnschrift",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#cfd5dc;padding:6px 0;border-bottom:1px solid var(--line);margin-bottom:4px}
+.ar{display:flex;gap:10px;align-items:flex-start;padding:6px 4px;min-height:40px}
+.ar span{display:flex;flex-direction:column}
+.ar small{font-size:12px;color:#9aa3ad}
+@media (max-width:820px){#altwin{top:auto;bottom:0;left:0;right:0;transform:none;width:auto;max-width:none;height:88vh}}
+#aq{background:#15171a;color:#e8ecf0;border:1px solid var(--line);padding:0 10px;font-size:14px}
+#aq::placeholder{color:#7d8690}
+.atools .btn{width:auto;flex:0 0 auto;padding:0 14px;min-height:40px}
+
 </style>
 <style id="svgcss">
 .fnd{fill:#5c6878;stroke:#2a2e35;stroke-width:1}
@@ -303,6 +362,13 @@ select{appearance:none;-webkit-appearance:none;padding-right:28px;background-ima
 .mach .port.pout{fill:#ffb347}
 .mach .psym{fill:#1a1006;font:900 13px/1 system-ui,sans-serif;text-anchor:middle;dominant-baseline:central;pointer-events:none}
 
+.flatsvg .fnd{fill:#383e47;stroke:#25282e}
+.flatsvg .fndi{fill:#2a2d33;stroke:#30353d}
+.hl .floor > [data-ei] > .el{opacity:.22}
+.hl .floor > [data-ei] > .el.on{opacity:1}
+.floor > [data-ei] > .el.on .mb,.floor > [data-ei] > .el.on .ring{stroke:#ffd27a;stroke-width:3}
+.floor > [data-ei] > path.el.belt.on{filter:drop-shadow(0 0 3px #ffd27a)}
+
 </style>
 </head>
 <body>
@@ -316,16 +382,21 @@ select{appearance:none;-webkit-appearance:none;padding-right:28px;background-ima
     <div class="plate"><i class="bolt b1"></i><i class="bolt b2"></i><i class="bolt b3"></i><i class="bolt b4"></i><div class="pk">TOOL CREATED BY</div><div class="pn">ChefNaught</div></div>
     <h2 class="vt"><span class="vw">VERTI</span><span class="vo">FACTORY</span></h2>
     <p class="intro">Hi, my name is ChefNaught. I made this tool to help vertical builders with the logic of building tall. Here's how to run this tool:</p>
-    <ol class="steps"><li>Choose your desired foundation footing.</li><li>Choose the part you want to produce and how much.</li><li>Choose any alternate recipes you have.</li><li>Double check over-clocking and sloops!</li></ol>
+    <ol class="steps"><li id="step1">Choose your desired foundation footing.</li><li>Choose the part you want to produce and how much.</li><li>Choose any alternate recipes you have.</li><li>Double check over-clocking and sloops!</li></ol>
     <label class="iebox"><input type="checkbox" id="ie"><span><b class="o">ARE YOU USING INDUSTRIAL EVOLUTION?</b> <b>Be sure to check the box to include the modded machines! You can change individual machine variants by clicking on it directly!</b><small id="iestate">Right now: every step is vanilla.</small></span></label>
     <div class="hazard"></div>
+    <section class="cardp modep">
+      <h3>Build mode</h3>
+      <div class="modes" role="tablist"><button id="mTower" class="mode on" type="button">Tower<small>stacked floors</small></button><button id="mFlat" class="mode" type="button">Single floor<small>one platform</small></button></div>
+      <label class="flowsel" id="flowbox">Flow direction<select id="flow"><option value="down">↓ Down</option><option value="up">↑ Up</option><option value="right">→ Right</option><option value="left">← Left</option></select></label>
+    </section>
     <section class="cardp">
-      <h3><span class="n">1</span>Foundation footing <small>(foundations)</small></h3>
-      <div class="grid2">
+      <h3><span class="n">1</span><span id="h1t">Foundation footing <small>(foundations)</small></span></h3>
+      <div class="grid2" id="footbox">
         <label>Wide<input id="fw" type="number" min="1" max="20"></label>
         <label>Deep<input id="fl" type="number" min="1" max="20"></label>
       </div>
-      <label class="maxf">Max floors <small>(blank = any)</small><input id="fmax" type="number" min="1" max="99" placeholder="any"></label>
+      <label class="maxf" id="maxfbox">Max floors <small>(blank = any)</small><input id="fmax" type="number" min="1" max="99" placeholder="any"></label>
       <p class="hint" id="plateinfo"></p>
       <div class="grid2">
                 <label>Clock plan<select id="clock"><option value="even">Underclock evenly</option><option value="max">Max out, one partial</option></select></label>
@@ -344,8 +415,9 @@ select{appearance:none;-webkit-appearance:none;padding-right:28px;background-ima
     </section>
     <section class="cardp">
       <h3><span class="n">3</span>Alternate recipes <button id="reset" class="lnk">reset</button></h3>
-      <label class="ck"><input type="checkbox" id="alt"> Auto-pick alternates when I haven't chosen</label>
-      <p class="hint">Every dropdown lists all recipes; ★ marks alternates.</p>
+      <button id="altbtn" class="btn">My alternates (0)</button>
+      <p class="rsave">Tick the alternates you've unlocked once. They're used in every plan and saved on this device.</p>
+      <p class="hint">Dropdowns list every recipe: ★ is an alternate you have, ☆ one you haven't ticked yet. Picking one ticks it for you.</p>
       <div id="recipes"><p class="hint">Pick a product first.</p></div>
     </section>
     <section class="cardp">
@@ -369,6 +441,7 @@ select{appearance:none;-webkit-appearance:none;padding-right:28px;background-ima
 </main>
 <div id="scrim"></div>
 <div id="pop"></div>
+<div id="altwin"></div>
 <script>
 window.DATA={"recipes":[{"id":"Recipe_IronPlate_C","name":"Iron Plate","alt":false,"t":6.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_IronIngot_C",3.0]],"o":[["Desc_IronPlate_C",2.0]],"vp":null},{"id":"Recipe_IronRod_C","name":"Iron Rod","alt":false,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_IronIngot_C",1.0]],"o":[["Desc_IronRod_C",1.0]],"vp":null},{"id":"Recipe_IngotIron_C","name":"Iron Ingot","alt":false,"t":2.0,"m":"Desc_SmelterMk1_C","i":[["Desc_OreIron_C",1.0]],"o":[["Desc_IronIngot_C",1.0]],"vp":null},{"id":"Recipe_Alternate_RocketFuel_Nitro_C","name":"Alternate: Nitro Rocket Fuel","alt":true,"t":2.4,"m":"Desc_Blender_C","i":[["Desc_LiquidFuel_C",4.0],["Desc_NitrogenGas_C",3.0],["Desc_Sulfur_C",4.0],["Desc_Coal_C",2.0]],"o":[["Desc_RocketFuel_C",6.0],["Desc_CompactedCoal_C",1.0]],"vp":null},{"id":"Recipe_RocketFuel_C","name":"Rocket Fuel","alt":false,"t":6.0,"m":"Desc_Blender_C","i":[["Desc_LiquidTurboFuel_C",6.0],["Desc_NitricAcid_C",1.0]],"o":[["Desc_RocketFuel_C",10.0],["Desc_CompactedCoal_C",1.0]],"vp":null},{"id":"Recipe_PackagedRocketFuel_C","name":"Packaged Rocket Fuel","alt":false,"t":1.0,"m":"Desc_Packager_C","i":[["Desc_RocketFuel_C",2.0],["Desc_GasTank_C",1.0]],"o":[["Desc_PackagedRocketFuel_C",1.0]],"vp":null},{"id":"Recipe_UnpackageRocketFuel_C","name":"Unpackage Rocket Fuel","alt":false,"t":1.0,"m":"Desc_Packager_C","i":[["Desc_PackagedRocketFuel_C",1.0]],"o":[["Desc_RocketFuel_C",2.0],["Desc_GasTank_C",1.0]],"vp":null},{"id":"Recipe_Alternate_IonizedFuel_Dark_C","name":"Alternate: Dark-Ion Fuel","alt":true,"t":3.0,"m":"Desc_Converter_C","i":[["Desc_PackagedRocketFuel_C",12.0],["Desc_DarkMatter_C",4.0]],"o":[["Desc_IonizedFuel_C",10.0],["Desc_CompactedCoal_C",2.0]],"vp":[100,400]},{"id":"Recipe_DarkEnergy_C","name":"Dark Matter Residue","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",5.0]],"o":[["Desc_DarkEnergy_C",10.0]],"vp":[100,400]},{"id":"Recipe_QuantumEnergy_C","name":"Excited Photonic Matter","alt":false,"t":3.0,"m":"Desc_Converter_C","i":[],"o":[["Desc_QuantumEnergy_C",10.0]],"vp":[100,400]},{"id":"Recipe_DarkMatter_C","name":"Dark Matter Crystal","alt":false,"t":2.0,"m":"Desc_HadronCollider_C","i":[["Desc_Diamond_C",1.0],["Desc_DarkEnergy_C",5.0]],"o":[["Desc_DarkMatter_C",1.0]],"vp":[500,1500]},{"id":"Recipe_SuperpositionOscillator_C","name":"Superposition Oscillator","alt":false,"t":12.0,"m":"Desc_QuantumEncoder_C","i":[["Desc_DarkMatter_C",6.0],["Desc_CrystalOscillator_C",1.0],["Desc_AluminumPlate_C",9.0],["Desc_QuantumEnergy_C",25.0]],"o":[["Desc_QuantumOscillator_C",1.0],["Desc_DarkEnergy_C",25.0]],"vp":[0,2000]},{"id":"Recipe_TemporalProcessor_C","name":"Neural-Quantum Processor","alt":false,"t":20.0,"m":"Desc_QuantumEncoder_C","i":[["Desc_TimeCrystal_C",5.0],["Desc_ComputerSuper_C",1.0],["Desc_FicsiteMesh_C",15.0],["Desc_QuantumEnergy_C",25.0]],"o":[["Desc_TemporalProcessor_C",1.0],["Desc_DarkEnergy_C",25.0]],"vp":[0,2000]},{"id":"Recipe_SpaceElevatorPart_12_C","name":"AI Expansion Server","alt":false,"t":15.0,"m":"Desc_QuantumEncoder_C","i":[["Desc_SpaceElevatorPart_6_C",1.0],["Desc_TemporalProcessor_C",1.0],["Desc_QuantumOscillator_C",1.0],["Desc_QuantumEnergy_C",25.0]],"o":[["Desc_SpaceElevatorPart_12_C",1.0],["Desc_DarkEnergy_C",25.0]],"vp":[0,2000]},{"id":"Recipe_IonizedFuel_C","name":"Ionized Fuel","alt":false,"t":24.0,"m":"Desc_OilRefinery_C","i":[["Desc_RocketFuel_C",16.0],["Desc_CrystalShard_C",1.0]],"o":[["Desc_IonizedFuel_C",16.0],["Desc_CompactedCoal_C",2.0]],"vp":null},{"id":"Recipe_PackagedIonizedFuel_C","name":"Packaged Ionized Fuel","alt":false,"t":3.0,"m":"Desc_Packager_C","i":[["Desc_IonizedFuel_C",4.0],["Desc_GasTank_C",2.0]],"o":[["Desc_PackagedIonizedFuel_C",2.0]],"vp":null},{"id":"Recipe_UnpackageIonizedFuel_C","name":"Unpackage Ionized Fuel","alt":false,"t":3.0,"m":"Desc_Packager_C","i":[["Desc_PackagedIonizedFuel_C",2.0]],"o":[["Desc_IonizedFuel_C",4.0],["Desc_GasTank_C",2.0]],"vp":null},{"id":"Recipe_Alternate_Diamond_Turbo_C","name":"Alternate: Turbo Diamonds","alt":true,"t":3.0,"m":"Desc_HadronCollider_C","i":[["Desc_Coal_C",30.0],["Desc_TurboFuel_C",2.0]],"o":[["Desc_Diamond_C",3.0]],"vp":[250,750]},{"id":"Recipe_SAMFluctuator_C","name":"SAM Fluctuator","alt":false,"t":6.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_SAMIngot_C",6.0],["Desc_Wire_C",5.0],["Desc_SteelPipe_C",3.0]],"o":[["Desc_SAMFluctuator_C",1.0]],"vp":null},{"id":"Recipe_FicsiteMesh_C","name":"Ficsite Trigon","alt":false,"t":6.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_FicsiteIngot_C",1.0]],"o":[["Desc_FicsiteMesh_C",3.0]],"vp":null},{"id":"Recipe_FicsiteIngot_Iron_C","name":"Ficsite Ingot (Iron)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",4.0],["Desc_IronIngot_C",24.0]],"o":[["Desc_FicsiteIngot_C",1.0]],"vp":[100,400]},{"id":"Recipe_TimeCrystal_C","name":"Time Crystal","alt":false,"t":10.0,"m":"Desc_Converter_C","i":[["Desc_Diamond_C",2.0]],"o":[["Desc_TimeCrystal_C",1.0]],"vp":[100,400]},{"id":"Recipe_Diamond_C","name":"Diamonds","alt":false,"t":2.0,"m":"Desc_HadronCollider_C","i":[["Desc_Coal_C",20.0]],"o":[["Desc_Diamond_C",1.0]],"vp":[250,750]},{"id":"Recipe_IngotSAM_C","name":"Reanimated SAM","alt":false,"t":2.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_SAM_C",4.0]],"o":[["Desc_SAMIngot_C",1.0]],"vp":null},{"id":"Recipe_SpaceElevatorPart_10_C","name":"Biochemical Sculptor","alt":false,"t":120.0,"m":"Desc_Blender_C","i":[["Desc_SpaceElevatorPart_7_C",1.0],["Desc_FicsiteMesh_C",80.0],["Desc_Water_C",20.0]],"o":[["Desc_SpaceElevatorPart_10_C",4.0]],"vp":[500,1500]},{"id":"Recipe_FicsiteIngot_AL_C","name":"Ficsite Ingot (Aluminum)","alt":false,"t":2.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",2.0],["Desc_AluminumIngot_C",4.0]],"o":[["Desc_FicsiteIngot_C",1.0]],"vp":[100,400]},{"id":"Recipe_FicsiteIngot_CAT_C","name":"Ficsite Ingot (Caterium)","alt":false,"t":4.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",3.0],["Desc_GoldIngot_C",4.0]],"o":[["Desc_FicsiteIngot_C",1.0]],"vp":[100,400]},{"id":"Recipe_Bauxite_Caterium_C","name":"Bauxite (Caterium)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_OreGold_C",15.0]],"o":[["Desc_OreBauxite_C",12.0]],"vp":[100,400]},{"id":"Recipe_Bauxite_Copper_C","name":"Bauxite (Copper)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_OreCopper_C",18.0]],"o":[["Desc_OreBauxite_C",12.0]],"vp":[100,400]},{"id":"Recipe_Caterium_Copper_C","name":"Caterium Ore (Copper)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_OreCopper_C",15.0]],"o":[["Desc_OreGold_C",12.0]],"vp":[100,400]},{"id":"Recipe_Caterium_Quartz_C","name":"Caterium Ore (Quartz)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_RawQuartz_C",12.0]],"o":[["Desc_OreGold_C",12.0]],"vp":[100,400]},{"id":"Recipe_Coal_Iron_C","name":"Coal (Iron)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_OreIron_C",18.0]],"o":[["Desc_Coal_C",12.0]],"vp":[100,400]},{"id":"Recipe_Coal_Limestone_C","name":"Coal (Limestone)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_Stone_C",36.0]],"o":[["Desc_Coal_C",12.0]],"vp":[100,400]},{"id":"Recipe_Copper_Quartz_C","name":"Copper Ore (Quartz)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_RawQuartz_C",10.0]],"o":[["Desc_OreCopper_C",12.0]],"vp":[100,400]},{"id":"Recipe_Copper_Sulfur_C","name":"Copper Ore (Sulfur)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_Sulfur_C",12.0]],"o":[["Desc_OreCopper_C",12.0]],"vp":[100,400]},{"id":"Recipe_Iron_Limestone_C","name":"Iron Ore (Limestone)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_Stone_C",24.0]],"o":[["Desc_OreIron_C",12.0]],"vp":[100,400]},{"id":"Recipe_Limestone_Sulfur_C","name":"Limestone (Sulfur)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_Sulfur_C",2.0]],"o":[["Desc_Stone_C",12.0]],"vp":[100,400]},{"id":"Recipe_Nitrogen_Bauxite_C","name":"Nitrogen Gas (Bauxite)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_OreBauxite_C",10.0]],"o":[["Desc_NitrogenGas_C",12.0]],"vp":[100,400]},{"id":"Recipe_Nitrogen_Caterium_C","name":"Nitrogen Gas (Caterium)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_OreGold_C",12.0]],"o":[["Desc_NitrogenGas_C",12.0]],"vp":[100,400]},{"id":"Recipe_Quartz_Bauxite_C","name":"Raw Quartz (Bauxite)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_OreBauxite_C",10.0]],"o":[["Desc_RawQuartz_C",12.0]],"vp":[100,400]},{"id":"Recipe_Quartz_Coal_C","name":"Raw Quartz (Coal)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_Coal_C",24.0]],"o":[["Desc_RawQuartz_C",12.0]],"vp":[100,400]},{"id":"Recipe_Sulfur_Coal_C","name":"Sulfur (Coal)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_Coal_C",20.0]],"o":[["Desc_Sulfur_C",12.0]],"vp":[100,400]},{"id":"Recipe_Sulfur_Iron_C","name":"Sulfur (Iron)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_OreIron_C",30.0]],"o":[["Desc_Sulfur_C",12.0]],"vp":[100,400]},{"id":"Recipe_Uranium_Bauxite_C","name":"Uranium Ore (Bauxite)","alt":false,"t":6.0,"m":"Desc_Converter_C","i":[["Desc_SAMIngot_C",1.0],["Desc_OreBauxite_C",48.0]],"o":[["Desc_OreUranium_C",12.0]],"vp":[100,400]},{"id":"Recipe_Alternate_Turbofuel_C","name":"Turbofuel","alt":true,"t":16.0,"m":"Desc_OilRefinery_C","i":[["Desc_LiquidFuel_C",6.0],["Desc_CompactedCoal_C",4.0]],"o":[["Desc_LiquidTurboFuel_C",5.0]],"vp":null},{"id":"Recipe_PackagedTurboFuel_C","name":"Packaged Turbofuel","alt":false,"t":6.0,"m":"Desc_Packager_C","i":[["Desc_LiquidTurboFuel_C",2.0],["Desc_FluidCanister_C",2.0]],"o":[["Desc_TurboFuel_C",2.0]],"vp":null},{"id":"Recipe_UnpackageTurboFuel_C","name":"Unpackage Turbofuel","alt":false,"t":6.0,"m":"Desc_Packager_C","i":[["Desc_TurboFuel_C",2.0]],"o":[["Desc_LiquidTurboFuel_C",2.0],["Desc_FluidCanister_C",2.0]],"vp":null},{"id":"Recipe_Alternate_Coal_1_C","name":"Alternate: Charcoal","alt":true,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_Wood_C",1.0]],"o":[["Desc_Coal_C",10.0]],"vp":null},{"id":"Recipe_Alternate_Coal_2_C","name":"Alternate: Biocoal","alt":true,"t":8.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_GenericBiomass_C",5.0]],"o":[["Desc_Coal_C",6.0]],"vp":null},{"id":"Recipe_Alternate_EnrichedCoal_C","name":"Alternate: Compacted Coal","alt":true,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Coal_C",5.0],["Desc_Sulfur_C",5.0]],"o":[["Desc_CompactedCoal_C",5.0]],"vp":null},{"id":"Recipe_CircuitBoard_C","name":"Circuit Board","alt":false,"t":8.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_CopperSheet_C",2.0],["Desc_Plastic_C",4.0]],"o":[["Desc_CircuitBoard_C",1.0]],"vp":null},{"id":"Recipe_LiquidFuel_C","name":"Fuel","alt":false,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_LiquidOil_C",6.0]],"o":[["Desc_LiquidFuel_C",4.0],["Desc_PolymerResin_C",3.0]],"vp":null},{"id":"Recipe_PetroleumCoke_C","name":"Petroleum Coke","alt":false,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_HeavyOilResidue_C",4.0]],"o":[["Desc_PetroleumCoke_C",12.0]],"vp":null},{"id":"Recipe_Plastic_C","name":"Plastic","alt":false,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_LiquidOil_C",3.0]],"o":[["Desc_Plastic_C",2.0],["Desc_HeavyOilResidue_C",1.0]],"vp":null},{"id":"Recipe_Rubber_C","name":"Rubber","alt":false,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_LiquidOil_C",3.0]],"o":[["Desc_Rubber_C",2.0],["Desc_HeavyOilResidue_C",2.0]],"vp":null},{"id":"Recipe_ResidualFuel_C","name":"Residual Fuel","alt":false,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_HeavyOilResidue_C",6.0]],"o":[["Desc_LiquidFuel_C",4.0]],"vp":null},{"id":"Recipe_ResidualPlastic_C","name":"Residual Plastic","alt":false,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_PolymerResin_C",6.0],["Desc_Water_C",2.0]],"o":[["Desc_Plastic_C",2.0]],"vp":null},{"id":"Recipe_ResidualRubber_C","name":"Residual Rubber","alt":false,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_PolymerResin_C",4.0],["Desc_Water_C",4.0]],"o":[["Desc_Rubber_C",2.0]],"vp":null},{"id":"Recipe_Alternate_Diamond_Pink_C","name":"Alternate: Pink Diamonds","alt":true,"t":4.0,"m":"Desc_Converter_C","i":[["Desc_Coal_C",8.0],["Desc_QuartzCrystal_C",3.0]],"o":[["Desc_Diamond_C",1.0]],"vp":[100,400]},{"id":"Recipe_Alternate_Diamond_Petroleum_C","name":"Alternate: Petroleum Diamonds","alt":true,"t":2.0,"m":"Desc_HadronCollider_C","i":[["Desc_PetroleumCoke_C",24.0]],"o":[["Desc_Diamond_C",1.0]],"vp":[250,750]},{"id":"Recipe_Alternate_Diamond_OilBased_C","name":"Alternate: Oil-Based Diamonds","alt":true,"t":3.0,"m":"Desc_HadronCollider_C","i":[["Desc_LiquidOil_C",10.0]],"o":[["Desc_Diamond_C",2.0]],"vp":[250,750]},{"id":"Recipe_Alternate_Diamond_Cloudy_C","name":"Alternate: Cloudy Diamonds","alt":true,"t":3.0,"m":"Desc_HadronCollider_C","i":[["Desc_Coal_C",12.0],["Desc_Stone_C",24.0]],"o":[["Desc_Diamond_C",1.0]],"vp":[250,750]},{"id":"Recipe_Alternate_DarkMatter_Trap_C","name":"Alternate: Dark Matter Trap","alt":true,"t":2.0,"m":"Desc_HadronCollider_C","i":[["Desc_TimeCrystal_C",1.0],["Desc_DarkEnergy_C",5.0]],"o":[["Desc_DarkMatter_C",2.0]],"vp":[500,1500]},{"id":"Recipe_Alternate_DarkMatter_Crystallization_C","name":"Alternate: Dark Matter Crystallization","alt":true,"t":3.0,"m":"Desc_HadronCollider_C","i":[["Desc_DarkEnergy_C",10.0]],"o":[["Desc_DarkMatter_C",1.0]],"vp":[500,1500]},{"id":"Recipe_Alternate_WetConcrete_C","name":"Alternate: Wet Concrete","alt":true,"t":3.0,"m":"Desc_OilRefinery_C","i":[["Desc_Stone_C",6.0],["Desc_Water_C",5.0]],"o":[["Desc_Cement_C",4.0]],"vp":null},{"id":"Recipe_Alternate_TurboHeavyFuel_C","name":"Alternate: Turbo Heavy Fuel","alt":true,"t":8.0,"m":"Desc_OilRefinery_C","i":[["Desc_HeavyOilResidue_C",5.0],["Desc_CompactedCoal_C",4.0]],"o":[["Desc_LiquidTurboFuel_C",4.0]],"vp":null},{"id":"Recipe_Alternate_SteelRod_C","name":"Alternate: Steel Rod","alt":true,"t":5.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_SteelIngot_C",1.0]],"o":[["Desc_IronRod_C",4.0]],"vp":null},{"id":"Recipe_SteelBeam_C","name":"Steel Beam","alt":false,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_SteelIngot_C",4.0]],"o":[["Desc_SteelPlate_C",1.0]],"vp":null},{"id":"Recipe_SteelPipe_C","name":"Steel Pipe","alt":false,"t":6.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_SteelIngot_C",3.0]],"o":[["Desc_SteelPipe_C",2.0]],"vp":null},{"id":"Recipe_IngotSteel_C","name":"Steel Ingot","alt":false,"t":4.0,"m":"Desc_FoundryMk1_C","i":[["Desc_OreIron_C",3.0],["Desc_Coal_C",3.0]],"o":[["Desc_SteelIngot_C",3.0]],"vp":null},{"id":"Recipe_SpaceElevatorPart_2_C","name":"Versatile Framework","alt":false,"t":24.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_ModularFrame_C",1.0],["Desc_SteelPlate_C",12.0]],"o":[["Desc_SpaceElevatorPart_2_C",2.0]],"vp":null},{"id":"Recipe_Alternate_SteelCanister_C","name":"Alternate: Steel Canister","alt":true,"t":6.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_SteelIngot_C",4.0]],"o":[["Desc_FluidCanister_C",4.0]],"vp":null},{"id":"Recipe_FluidCanister_C","name":"Empty Canister","alt":false,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_Plastic_C",2.0]],"o":[["Desc_FluidCanister_C",4.0]],"vp":null},{"id":"Recipe_Fuel_C","name":"Packaged Fuel","alt":false,"t":3.0,"m":"Desc_Packager_C","i":[["Desc_LiquidFuel_C",2.0],["Desc_FluidCanister_C",2.0]],"o":[["Desc_Fuel_C",2.0]],"vp":null},{"id":"Recipe_LiquidBiofuel_C","name":"Liquid Biofuel","alt":false,"t":4.0,"m":"Desc_OilRefinery_C","i":[["Desc_Biofuel_C",6.0],["Desc_Water_C",3.0]],"o":[["Desc_LiquidBiofuel_C",4.0]],"vp":null},{"id":"Recipe_PackagedBiofuel_C","name":"Packaged Liquid Biofuel","alt":false,"t":3.0,"m":"Desc_Packager_C","i":[["Desc_LiquidBiofuel_C",2.0],["Desc_FluidCanister_C",2.0]],"o":[["Desc_PackagedBiofuel_C",2.0]],"vp":null},{"id":"Recipe_PackagedCrudeOil_C","name":"Packaged Oil","alt":false,"t":4.0,"m":"Desc_Packager_C","i":[["Desc_LiquidOil_C",2.0],["Desc_FluidCanister_C",2.0]],"o":[["Desc_PackagedOil_C",2.0]],"vp":null},{"id":"Recipe_PackagedOilResidue_C","name":"Packaged Heavy Oil Residue","alt":false,"t":4.0,"m":"Desc_Packager_C","i":[["Desc_HeavyOilResidue_C",2.0],["Desc_FluidCanister_C",2.0]],"o":[["Desc_PackagedOilResidue_C",2.0]],"vp":null},{"id":"Recipe_PackagedWater_C","name":"Packaged Water","alt":false,"t":2.0,"m":"Desc_Packager_C","i":[["Desc_Water_C",2.0],["Desc_FluidCanister_C",2.0]],"o":[["Desc_PackagedWater_C",2.0]],"vp":null},{"id":"Recipe_UnpackageBioFuel_C","name":"Unpackage Liquid Biofuel","alt":false,"t":2.0,"m":"Desc_Packager_C","i":[["Desc_PackagedBiofuel_C",2.0]],"o":[["Desc_LiquidBiofuel_C",2.0],["Desc_FluidCanister_C",2.0]],"vp":null},{"id":"Recipe_UnpackageFuel_C","name":"Unpackage Fuel","alt":false,"t":2.0,"m":"Desc_Packager_C","i":[["Desc_Fuel_C",2.0]],"o":[["Desc_LiquidFuel_C",2.0],["Desc_FluidCanister_C",2.0]],"vp":null},{"id":"Recipe_UnpackageOil_C","name":"Unpackage Oil","alt":false,"t":2.0,"m":"Desc_Packager_C","i":[["Desc_PackagedOil_C",2.0]],"o":[["Desc_LiquidOil_C",2.0],["Desc_FluidCanister_C",2.0]],"vp":null},{"id":"Recipe_UnpackageOilResidue_C","name":"Unpackage Heavy Oil Residue","alt":false,"t":6.0,"m":"Desc_Packager_C","i":[["Desc_PackagedOilResidue_C",2.0]],"o":[["Desc_HeavyOilResidue_C",2.0],["Desc_FluidCanister_C",2.0]],"vp":null},{"id":"Recipe_UnpackageWater_C","name":"Unpackage Water","alt":false,"t":1.0,"m":"Desc_Packager_C","i":[["Desc_PackagedWater_C",2.0]],"o":[["Desc_Water_C",2.0],["Desc_FluidCanister_C",2.0]],"vp":null},{"id":"Recipe_Alternate_SteamedCopperSheet_C","name":"Alternate: Steamed Copper Sheet","alt":true,"t":8.0,"m":"Desc_OilRefinery_C","i":[["Desc_CopperIngot_C",3.0],["Desc_Water_C",3.0]],"o":[["Desc_CopperSheet_C",3.0]],"vp":null},{"id":"Recipe_Alternate_RubberConcrete_C","name":"Alternate: Rubber Concrete","alt":true,"t":6.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Stone_C",10.0],["Desc_Rubber_C",2.0]],"o":[["Desc_Cement_C",9.0]],"vp":null},{"id":"Recipe_Alternate_RecycledRubber_C","name":"Alternate: Recycled Rubber","alt":true,"t":12.0,"m":"Desc_OilRefinery_C","i":[["Desc_Plastic_C",6.0],["Desc_LiquidFuel_C",6.0]],"o":[["Desc_Rubber_C",12.0]],"vp":null},{"id":"Recipe_Alternate_PureQuartzCrystal_C","name":"Alternate: Pure Quartz Crystal","alt":true,"t":8.0,"m":"Desc_OilRefinery_C","i":[["Desc_RawQuartz_C",9.0],["Desc_Water_C",5.0]],"o":[["Desc_QuartzCrystal_C",7.0]],"vp":null},{"id":"Recipe_QuartzCrystal_C","name":"Quartz Crystal","alt":false,"t":8.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_RawQuartz_C",5.0]],"o":[["Desc_QuartzCrystal_C",3.0]],"vp":null},{"id":"Recipe_Alternate_PureIronIngot_C","name":"Alternate: Pure Iron Ingot","alt":true,"t":12.0,"m":"Desc_OilRefinery_C","i":[["Desc_OreIron_C",7.0],["Desc_Water_C",4.0]],"o":[["Desc_IronIngot_C",13.0]],"vp":null},{"id":"Recipe_Alternate_PureCopperIngot_C","name":"Alternate: Pure Copper Ingot","alt":true,"t":24.0,"m":"Desc_OilRefinery_C","i":[["Desc_OreCopper_C",6.0],["Desc_Water_C",4.0]],"o":[["Desc_CopperIngot_C",15.0]],"vp":null},{"id":"Recipe_Alternate_PureCateriumIngot_C","name":"Alternate: Pure Caterium Ingot","alt":true,"t":5.0,"m":"Desc_OilRefinery_C","i":[["Desc_OreGold_C",2.0],["Desc_Water_C",2.0]],"o":[["Desc_GoldIngot_C",1.0]],"vp":null},{"id":"Recipe_PureAluminumIngot_C","name":"Alternate: Pure Aluminum Ingot","alt":true,"t":2.0,"m":"Desc_SmelterMk1_C","i":[["Desc_AluminumScrap_C",2.0]],"o":[["Desc_AluminumIngot_C",1.0]],"vp":null},{"id":"Recipe_AluminumCasing_C","name":"Aluminum Casing","alt":false,"t":2.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_AluminumIngot_C",3.0]],"o":[["Desc_AluminumCasing_C",2.0]],"vp":null},{"id":"Recipe_AluminumSheet_C","name":"Alclad Aluminum Sheet","alt":false,"t":6.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_AluminumIngot_C",3.0],["Desc_CopperIngot_C",1.0]],"o":[["Desc_AluminumPlate_C",3.0]],"vp":null},{"id":"Recipe_AluminaSolution_C","name":"Alumina Solution","alt":false,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_OreBauxite_C",12.0],["Desc_Water_C",18.0]],"o":[["Desc_AluminaSolution_C",12.0],["Desc_Silica_C",5.0]],"vp":null},{"id":"Recipe_AluminumScrap_C","name":"Aluminum Scrap","alt":false,"t":1.0,"m":"Desc_OilRefinery_C","i":[["Desc_AluminaSolution_C",4.0],["Desc_Coal_C",2.0]],"o":[["Desc_AluminumScrap_C",6.0],["Desc_Water_C",2.0]],"vp":null},{"id":"Recipe_PackagedAlumina_C","name":"Packaged Alumina Solution","alt":false,"t":1.0,"m":"Desc_Packager_C","i":[["Desc_AluminaSolution_C",2.0],["Desc_FluidCanister_C",2.0]],"o":[["Desc_PackagedAlumina_C",2.0]],"vp":null},{"id":"Recipe_IngotAluminum_C","name":"Aluminum Ingot","alt":false,"t":4.0,"m":"Desc_FoundryMk1_C","i":[["Desc_AluminumScrap_C",6.0],["Desc_Silica_C",5.0]],"o":[["Desc_AluminumIngot_C",4.0]],"vp":null},{"id":"Recipe_Silica_C","name":"Silica","alt":false,"t":8.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_RawQuartz_C",3.0]],"o":[["Desc_Silica_C",5.0]],"vp":null},{"id":"Recipe_CrystalOscillator_C","name":"Crystal Oscillator","alt":false,"t":120.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_QuartzCrystal_C",36.0],["Desc_Cable_C",28.0],["Desc_IronPlateReinforced_C",5.0]],"o":[["Desc_CrystalOscillator_C",2.0]],"vp":null},{"id":"Recipe_UnpackageAlumina_C","name":"Unpackage Alumina Solution","alt":false,"t":1.0,"m":"Desc_Packager_C","i":[["Desc_PackagedAlumina_C",2.0]],"o":[["Desc_AluminaSolution_C",2.0],["Desc_FluidCanister_C",2.0]],"vp":null},{"id":"Recipe_Alternate_PolymerResin_C","name":"Alternate: Polymer Resin","alt":true,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_LiquidOil_C",6.0]],"o":[["Desc_PolymerResin_C",13.0],["Desc_HeavyOilResidue_C",2.0]],"vp":null},{"id":"Recipe_Alternate_PlasticSmartPlating_C","name":"Alternate: Plastic Smart Plating","alt":true,"t":24.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_IronPlateReinforced_C",1.0],["Desc_Rotor_C",1.0],["Desc_Plastic_C",3.0]],"o":[["Desc_SpaceElevatorPart_1_C",2.0]],"vp":null},{"id":"Recipe_Alternate_HighSpeedWiring_C","name":"Alternate: Automated Speed Wiring","alt":true,"t":32.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_Stator_C",2.0],["Desc_Wire_C",40.0],["Desc_HighSpeedConnector_C",1.0]],"o":[["Desc_SpaceElevatorPart_3_C",4.0]],"vp":null},{"id":"Recipe_EncasedIndustrialBeam_C","name":"Encased Industrial Beam","alt":false,"t":10.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_SteelPlate_C",3.0],["Desc_Cement_C",6.0]],"o":[["Desc_SteelPlateReinforced_C",1.0]],"vp":null},{"id":"Recipe_Motor_C","name":"Motor","alt":false,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Rotor_C",2.0],["Desc_Stator_C",2.0]],"o":[["Desc_Motor_C",1.0]],"vp":null},{"id":"Recipe_Stator_C","name":"Stator","alt":false,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_SteelPipe_C",3.0],["Desc_Wire_C",8.0]],"o":[["Desc_Stator_C",1.0]],"vp":null},{"id":"Recipe_SpaceElevatorPart_3_C","name":"Automated Wiring","alt":false,"t":24.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Stator_C",1.0],["Desc_Cable_C",20.0]],"o":[["Desc_SpaceElevatorPart_3_C",1.0]],"vp":null},{"id":"Recipe_AILimiter_C","name":"AI Limiter","alt":false,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_CopperSheet_C",5.0],["Desc_HighSpeedWire_C",20.0]],"o":[["Desc_CircuitBoardHighSpeed_C",1.0]],"vp":null},{"id":"Recipe_Alternate_HeavyOilResidue_C","name":"Alternate: Heavy Oil Residue","alt":true,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_LiquidOil_C",3.0]],"o":[["Desc_HeavyOilResidue_C",4.0],["Desc_PolymerResin_C",2.0]],"vp":null},{"id":"Recipe_Alternate_HeavyFlexibleFrame_C","name":"Alternate: Heavy Flexible Frame","alt":true,"t":16.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_ModularFrame_C",5.0],["Desc_SteelPlateReinforced_C",3.0],["Desc_Rubber_C",20.0],["Desc_IronScrew_C",104.0]],"o":[["Desc_ModularFrameHeavy_C",1.0]],"vp":null},{"id":"Recipe_Computer_C","name":"Computer","alt":false,"t":24.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_CircuitBoard_C",4.0],["Desc_Cable_C",8.0],["Desc_Plastic_C",16.0]],"o":[["Desc_Computer_C",1.0]],"vp":null},{"id":"Recipe_ModularFrameHeavy_C","name":"Heavy Modular Frame","alt":false,"t":30.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_ModularFrame_C",5.0],["Desc_SteelPipe_C",20.0],["Desc_SteelPlateReinforced_C",5.0],["Desc_IronScrew_C",120.0]],"o":[["Desc_ModularFrameHeavy_C",1.0]],"vp":null},{"id":"Recipe_SpaceElevatorPart_4_C","name":"Modular Engine","alt":false,"t":60.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_Motor_C",2.0],["Desc_Rubber_C",15.0],["Desc_SpaceElevatorPart_1_C",2.0]],"o":[["Desc_SpaceElevatorPart_4_C",1.0]],"vp":null},{"id":"Recipe_SpaceElevatorPart_5_C","name":"Adaptive Control Unit","alt":false,"t":60.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_SpaceElevatorPart_3_C",5.0],["Desc_CircuitBoard_C",5.0],["Desc_ModularFrameHeavy_C",1.0],["Desc_Computer_C",2.0]],"o":[["Desc_SpaceElevatorPart_5_C",1.0]],"vp":null},{"id":"Recipe_Alternate_FusedWire_C","name":"Alternate: Fused Wire","alt":true,"t":20.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_CopperIngot_C",4.0],["Desc_GoldIngot_C",1.0]],"o":[["Desc_Wire_C",30.0]],"vp":null},{"id":"Recipe_Alternate_FlexibleFramework_C","name":"Alternate: Flexible Framework","alt":true,"t":16.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_ModularFrame_C",1.0],["Desc_SteelPlate_C",6.0],["Desc_Rubber_C",8.0]],"o":[["Desc_SpaceElevatorPart_2_C",2.0]],"vp":null},{"id":"Recipe_Alternate_ElectrodeCircuitBoard_C","name":"Alternate: Electrode Circuit Board","alt":true,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Rubber_C",4.0],["Desc_PetroleumCoke_C",8.0]],"o":[["Desc_CircuitBoard_C",1.0]],"vp":null},{"id":"Recipe_Alternate_ElectroAluminumScrap_C","name":"Alternate: Electrode Aluminum Scrap","alt":true,"t":4.0,"m":"Desc_OilRefinery_C","i":[["Desc_AluminaSolution_C",12.0],["Desc_PetroleumCoke_C",4.0]],"o":[["Desc_AluminumScrap_C",20.0],["Desc_Water_C",7.0]],"vp":null},{"id":"Recipe_Alternate_DilutedPackagedFuel_C","name":"Alternate: Diluted Packaged Fuel","alt":true,"t":2.0,"m":"Desc_OilRefinery_C","i":[["Desc_HeavyOilResidue_C",1.0],["Desc_PackagedWater_C",2.0]],"o":[["Desc_Fuel_C",2.0]],"vp":null},{"id":"Recipe_Alternate_CopperRotor_C","name":"Alternate: Copper Rotor","alt":true,"t":16.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_CopperSheet_C",6.0],["Desc_IronScrew_C",52.0]],"o":[["Desc_Rotor_C",3.0]],"vp":null},{"id":"Recipe_ModularFrame_C","name":"Modular Frame","alt":false,"t":60.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_IronPlateReinforced_C",3.0],["Desc_IronRod_C",12.0]],"o":[["Desc_ModularFrame_C",2.0]],"vp":null},{"id":"Recipe_Rotor_C","name":"Rotor","alt":false,"t":15.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_IronRod_C",5.0],["Desc_IronScrew_C",25.0]],"o":[["Desc_Rotor_C",1.0]],"vp":null},{"id":"Recipe_CopperSheet_C","name":"Copper Sheet","alt":false,"t":6.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_CopperIngot_C",2.0]],"o":[["Desc_CopperSheet_C",1.0]],"vp":null},{"id":"Recipe_SpaceElevatorPart_1_C","name":"Smart Plating","alt":false,"t":30.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_IronPlateReinforced_C",1.0],["Desc_Rotor_C",1.0]],"o":[["Desc_SpaceElevatorPart_1_C",1.0]],"vp":null},{"id":"Recipe_Alternate_CopperAlloyIngot_C","name":"Alternate: Copper Alloy Ingot","alt":true,"t":6.0,"m":"Desc_FoundryMk1_C","i":[["Desc_OreCopper_C",5.0],["Desc_OreIron_C",5.0]],"o":[["Desc_CopperIngot_C",10.0]],"vp":null},{"id":"Recipe_Alternate_CokeSteelIngot_C","name":"Alternate: Coke Steel Ingot","alt":true,"t":12.0,"m":"Desc_FoundryMk1_C","i":[["Desc_OreIron_C",15.0],["Desc_PetroleumCoke_C",15.0]],"o":[["Desc_SteelIngot_C",20.0]],"vp":null},{"id":"Recipe_Alternate_CoatedIronPlate_C","name":"Alternate: Coated Iron Plate","alt":true,"t":8.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_IronIngot_C",5.0],["Desc_Plastic_C",1.0]],"o":[["Desc_IronPlate_C",10.0]],"vp":null},{"id":"Recipe_Alternate_CoatedIronCanister_C","name":"Alternate: Coated Iron Canister","alt":true,"t":4.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_IronPlate_C",2.0],["Desc_CopperSheet_C",1.0]],"o":[["Desc_FluidCanister_C",4.0]],"vp":null},{"id":"Recipe_Alternate_CoatedCable_C","name":"Alternate: Coated Cable","alt":true,"t":8.0,"m":"Desc_OilRefinery_C","i":[["Desc_Wire_C",5.0],["Desc_HeavyOilResidue_C",2.0]],"o":[["Desc_Cable_C",9.0]],"vp":null},{"id":"Recipe_Alternate_BoltedFrame_C","name":"Alternate: Bolted Frame","alt":true,"t":24.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_IronPlateReinforced_C",3.0],["Desc_IronScrew_C",56.0]],"o":[["Desc_ModularFrame_C",2.0]],"vp":null},{"id":"Recipe_Alternate_AdheredIronPlate_C","name":"Alternate: Adhered Iron Plate","alt":true,"t":16.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_IronPlate_C",3.0],["Desc_Rubber_C",1.0]],"o":[["Desc_IronPlateReinforced_C",1.0]],"vp":null},{"id":"Recipe_Alternate_TurboPressureMotor_C","name":"Alternate: Turbo Pressure Motor","alt":true,"t":32.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_Motor_C",4.0],["Desc_PressureConversionCube_C",1.0],["Desc_PackagedNitrogenGas_C",24.0],["Desc_Stator_C",8.0]],"o":[["Desc_MotorLightweight_C",2.0]],"vp":null},{"id":"Recipe_PlutoniumCell_C","name":"Encased Plutonium Cell","alt":false,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_PlutoniumPellet_C",2.0],["Desc_Cement_C",4.0]],"o":[["Desc_PlutoniumCell_C",1.0]],"vp":null},{"id":"Recipe_PressureConversionCube_C","name":"Pressure Conversion Cube","alt":false,"t":60.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_ModularFrameFused_C",1.0],["Desc_ModularFrameLightweight_C",2.0]],"o":[["Desc_PressureConversionCube_C",1.0]],"vp":null},{"id":"Recipe_NitricAcid_C","name":"Nitric Acid","alt":false,"t":6.0,"m":"Desc_Blender_C","i":[["Desc_NitrogenGas_C",12.0],["Desc_Water_C",3.0],["Desc_IronPlate_C",1.0]],"o":[["Desc_NitricAcid_C",3.0]],"vp":null},{"id":"Recipe_NonFissileUranium_C","name":"Non-Fissile Uranium","alt":false,"t":24.0,"m":"Desc_Blender_C","i":[["Desc_NuclearWaste_C",15.0],["Desc_Silica_C",10.0],["Desc_NitricAcid_C",6.0],["Desc_SulfuricAcid_C",6.0]],"o":[["Desc_NonFissibleUranium_C",20.0],["Desc_Water_C",6.0]],"vp":null},{"id":"Recipe_CopperDust_C","name":"Copper Powder","alt":false,"t":6.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_CopperIngot_C",30.0]],"o":[["Desc_CopperDust_C",5.0]],"vp":null},{"id":"Recipe_Plutonium_C","name":"Plutonium Pellet","alt":false,"t":60.0,"m":"Desc_HadronCollider_C","i":[["Desc_NonFissibleUranium_C",100.0],["Desc_NuclearWaste_C",25.0]],"o":[["Desc_PlutoniumPellet_C",30.0]],"vp":[250,750]},{"id":"Recipe_PlutoniumFuelRod_C","name":"Plutonium Fuel Rod","alt":false,"t":240.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_PlutoniumCell_C",30.0],["Desc_SteelPlate_C",18.0],["Desc_ElectromagneticControlRod_C",6.0],["Desc_AluminumPlateReinforced_C",10.0]],"o":[["Desc_PlutoniumFuelRod_C",1.0]],"vp":null},{"id":"Recipe_PackagedNitricAcid_C","name":"Packaged Nitric Acid","alt":false,"t":2.0,"m":"Desc_Packager_C","i":[["Desc_NitricAcid_C",1.0],["Desc_GasTank_C",1.0]],"o":[["Desc_PackagedNitricAcid_C",1.0]],"vp":null},{"id":"Recipe_SpaceElevatorPart_9_C","name":"Nuclear Pasta","alt":false,"t":120.0,"m":"Desc_HadronCollider_C","i":[["Desc_CopperDust_C",200.0],["Desc_PressureConversionCube_C",1.0]],"o":[["Desc_SpaceElevatorPart_9_C",1.0]],"vp":[500,1500]},{"id":"Recipe_UnpackageNitricAcid_C","name":"Unpackage Nitric Acid","alt":false,"t":3.0,"m":"Desc_Packager_C","i":[["Desc_PackagedNitricAcid_C",1.0]],"o":[["Desc_NitricAcid_C",1.0],["Desc_GasTank_C",1.0]],"vp":null},{"id":"Recipe_Alternate_TurboBlendFuel_C","name":"Alternate: Turbo Blend Fuel","alt":true,"t":8.0,"m":"Desc_Blender_C","i":[["Desc_LiquidFuel_C",2.0],["Desc_HeavyOilResidue_C",4.0],["Desc_Sulfur_C",3.0],["Desc_PetroleumCoke_C",3.0]],"o":[["Desc_LiquidTurboFuel_C",6.0]],"vp":null},{"id":"Recipe_UraniumCell_C","name":"Encased Uranium Cell","alt":false,"t":12.0,"m":"Desc_Blender_C","i":[["Desc_OreUranium_C",10.0],["Desc_Cement_C",3.0],["Desc_SulfuricAcid_C",8.0]],"o":[["Desc_UraniumCell_C",5.0],["Desc_SulfuricAcid_C",2.0]],"vp":null},{"id":"Recipe_CoolingSystem_C","name":"Cooling System","alt":false,"t":10.0,"m":"Desc_Blender_C","i":[["Desc_AluminumPlateReinforced_C",2.0],["Desc_Rubber_C",2.0],["Desc_Water_C",5.0],["Desc_NitrogenGas_C",25.0]],"o":[["Desc_CoolingSystem_C",1.0]],"vp":null},{"id":"Recipe_Battery_C","name":"Battery","alt":false,"t":3.0,"m":"Desc_Blender_C","i":[["Desc_SulfuricAcid_C",2.5],["Desc_AluminaSolution_C",2.0],["Desc_AluminumCasing_C",1.0]],"o":[["Desc_Battery_C",1.0],["Desc_Water_C",1.5]],"vp":null},{"id":"Recipe_ComputerSuper_C","name":"Supercomputer","alt":false,"t":32.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_Computer_C",4.0],["Desc_CircuitBoardHighSpeed_C",2.0],["Desc_HighSpeedConnector_C",3.0],["Desc_Plastic_C",28.0]],"o":[["Desc_ComputerSuper_C",1.0]],"vp":null},{"id":"Recipe_RadioControlUnit_C","name":"Radio Control Unit","alt":false,"t":48.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_AluminumCasing_C",32.0],["Desc_CrystalOscillator_C",1.0],["Desc_Computer_C",2.0]],"o":[["Desc_ModularFrameLightweight_C",2.0]],"vp":null},{"id":"Recipe_SulfuricAcid_C","name":"Sulfuric Acid","alt":false,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_Sulfur_C",5.0],["Desc_Water_C",5.0]],"o":[["Desc_SulfuricAcid_C",5.0]],"vp":null},{"id":"Recipe_PackagedSulfuricAcid_C","name":"Packaged Sulfuric Acid","alt":false,"t":3.0,"m":"Desc_Packager_C","i":[["Desc_SulfuricAcid_C",2.0],["Desc_FluidCanister_C",2.0]],"o":[["Desc_PackagedSulfuricAcid_C",2.0]],"vp":null},{"id":"Recipe_SpaceElevatorPart_7_C","name":"Assembly Director System","alt":false,"t":80.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_SpaceElevatorPart_5_C",2.0],["Desc_ComputerSuper_C",1.0]],"o":[["Desc_SpaceElevatorPart_7_C",1.0]],"vp":null},{"id":"Recipe_HighSpeedConnector_C","name":"High-Speed Connector","alt":false,"t":16.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_HighSpeedWire_C",56.0],["Desc_Cable_C",10.0],["Desc_CircuitBoard_C",1.0]],"o":[["Desc_HighSpeedConnector_C",1.0]],"vp":null},{"id":"Recipe_UnpackageSulfuricAcid_C","name":"Unpackage Sulfuric Acid","alt":false,"t":1.0,"m":"Desc_Packager_C","i":[["Desc_PackagedSulfuricAcid_C",1.0]],"o":[["Desc_SulfuricAcid_C",1.0],["Desc_FluidCanister_C",1.0]],"vp":null},{"id":"Recipe_Alternate_SuperStateComputer_C","name":"Alternate: Super-State Computer","alt":true,"t":25.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_Computer_C",3.0],["Desc_ElectromagneticControlRod_C",1.0],["Desc_Battery_C",10.0],["Desc_Wire_C",25.0]],"o":[["Desc_ComputerSuper_C",1.0]],"vp":null},{"id":"Recipe_ElectromagneticControlRod_C","name":"Electromagnetic Control Rod","alt":false,"t":30.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Stator_C",3.0],["Desc_CircuitBoardHighSpeed_C",2.0]],"o":[["Desc_ElectromagneticControlRod_C",2.0]],"vp":null},{"id":"Recipe_NuclearFuelRod_C","name":"Uranium Fuel Rod","alt":false,"t":150.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_UraniumCell_C",50.0],["Desc_SteelPlateReinforced_C",3.0],["Desc_ElectromagneticControlRod_C",5.0]],"o":[["Desc_NuclearFuelRod_C",1.0]],"vp":null},{"id":"Recipe_SpaceElevatorPart_6_C","name":"Magnetic Field Generator","alt":false,"t":120.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_SpaceElevatorPart_2_C",5.0],["Desc_ElectromagneticControlRod_C",2.0]],"o":[["Desc_SpaceElevatorPart_6_C",2.0]],"vp":null},{"id":"Recipe_Alternate_SloppyAlumina_C","name":"Alternate: Sloppy Alumina","alt":true,"t":3.0,"m":"Desc_OilRefinery_C","i":[["Desc_OreBauxite_C",10.0],["Desc_Water_C",10.0]],"o":[["Desc_AluminaSolution_C",12.0]],"vp":null},{"id":"Recipe_Alternate_RadioControlSystem_C","name":"Alternate: Radio Control System","alt":true,"t":40.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_CrystalOscillator_C",1.0],["Desc_CircuitBoard_C",10.0],["Desc_AluminumCasing_C",60.0],["Desc_Rubber_C",30.0]],"o":[["Desc_ModularFrameLightweight_C",3.0]],"vp":null},{"id":"Recipe_Alternate_PlutoniumFuelUnit_C","name":"Alternate: Plutonium Fuel Unit","alt":true,"t":120.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_PlutoniumCell_C",20.0],["Desc_PressureConversionCube_C",1.0]],"o":[["Desc_PlutoniumFuelRod_C",1.0]],"vp":null},{"id":"Recipe_Alternate_OCSupercomputer_C","name":"Alternate: OC Supercomputer","alt":true,"t":20.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_ModularFrameLightweight_C",2.0],["Desc_CoolingSystem_C",2.0]],"o":[["Desc_ComputerSuper_C",1.0]],"vp":null},{"id":"Recipe_HeatSink_C","name":"Heat Sink","alt":false,"t":8.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_AluminumPlate_C",5.0],["Desc_CopperSheet_C",3.0]],"o":[["Desc_AluminumPlateReinforced_C",1.0]],"vp":null},{"id":"Recipe_FusedModularFrame_C","name":"Fused Modular Frame","alt":false,"t":40.0,"m":"Desc_Blender_C","i":[["Desc_ModularFrameHeavy_C",1.0],["Desc_AluminumCasing_C",50.0],["Desc_NitrogenGas_C",25.0]],"o":[["Desc_ModularFrameFused_C",1.0]],"vp":null},{"id":"Recipe_GasTank_C","name":"Empty Fluid Tank","alt":false,"t":1.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_AluminumIngot_C",1.0]],"o":[["Desc_GasTank_C",1.0]],"vp":null},{"id":"Recipe_PackagedNitrogen_C","name":"Packaged Nitrogen Gas","alt":false,"t":1.0,"m":"Desc_Packager_C","i":[["Desc_NitrogenGas_C",4.0],["Desc_GasTank_C",1.0]],"o":[["Desc_PackagedNitrogenGas_C",1.0]],"vp":null},{"id":"Recipe_UnpackageNitrogen_C","name":"Unpackage Nitrogen Gas","alt":false,"t":1.0,"m":"Desc_Packager_C","i":[["Desc_PackagedNitrogenGas_C",1.0]],"o":[["Desc_NitrogenGas_C",4.0],["Desc_GasTank_C",1.0]],"vp":null},{"id":"Recipe_Alternate_InstantScrap_C","name":"Alternate: Instant Scrap","alt":true,"t":6.0,"m":"Desc_Blender_C","i":[["Desc_OreBauxite_C",15.0],["Desc_Coal_C",10.0],["Desc_SulfuricAcid_C",5.0],["Desc_Water_C",6.0]],"o":[["Desc_AluminumScrap_C",30.0],["Desc_Water_C",5.0]],"vp":null},{"id":"Recipe_Alternate_InstantPlutoniumCell_C","name":"Alternate: Instant Plutonium Cell","alt":true,"t":120.0,"m":"Desc_HadronCollider_C","i":[["Desc_NonFissibleUranium_C",150.0],["Desc_AluminumCasing_C",20.0]],"o":[["Desc_PlutoniumCell_C",20.0]],"vp":[250,750]},{"id":"Recipe_Alternate_HeatFusedFrame_C","name":"Alternate: Heat-Fused Frame","alt":true,"t":20.0,"m":"Desc_Blender_C","i":[["Desc_ModularFrameHeavy_C",1.0],["Desc_AluminumIngot_C",50.0],["Desc_NitricAcid_C",8.0],["Desc_LiquidFuel_C",10.0]],"o":[["Desc_ModularFrameFused_C",1.0]],"vp":null},{"id":"Recipe_Alternate_FertileUranium_C","name":"Alternate: Fertile Uranium","alt":true,"t":12.0,"m":"Desc_Blender_C","i":[["Desc_OreUranium_C",5.0],["Desc_NuclearWaste_C",5.0],["Desc_NitricAcid_C",3.0],["Desc_SulfuricAcid_C",5.0]],"o":[["Desc_NonFissibleUranium_C",20.0],["Desc_Water_C",8.0]],"vp":null},{"id":"Recipe_Alternate_ElectricMotor_C","name":"Alternate: Electric Motor","alt":true,"t":16.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_ElectromagneticControlRod_C",1.0],["Desc_Rotor_C",2.0]],"o":[["Desc_Motor_C",2.0]],"vp":null},{"id":"Recipe_Alternate_DilutedFuel_C","name":"Alternate: Diluted Fuel","alt":true,"t":6.0,"m":"Desc_Blender_C","i":[["Desc_HeavyOilResidue_C",5.0],["Desc_Water_C",10.0]],"o":[["Desc_LiquidFuel_C",10.0]],"vp":null},{"id":"Recipe_Alternate_CoolingDevice_C","name":"Alternate: Cooling Device","alt":true,"t":24.0,"m":"Desc_Blender_C","i":[["Desc_AluminumPlateReinforced_C",4.0],["Desc_Motor_C",1.0],["Desc_NitrogenGas_C",24.0]],"o":[["Desc_CoolingSystem_C",2.0]],"vp":null},{"id":"Recipe_Alternate_ClassicBattery_C","name":"Alternate: Classic Battery","alt":true,"t":8.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_Sulfur_C",6.0],["Desc_AluminumPlate_C",7.0],["Desc_Plastic_C",8.0],["Desc_Wire_C",12.0]],"o":[["Desc_Battery_C",4.0]],"vp":null},{"id":"Recipe_Alternate_AutomatedMiner_C","name":"Alternate: Automated Miner","alt":true,"t":60.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_SteelPipe_C",4.0],["Desc_IronPlate_C",4.0]],"o":[["BP_ItemDescriptorPortableMiner_C",1.0]],"vp":null},{"id":"Recipe_Alternate_AlcladCasing_C","name":"Alternate: Alclad Casing","alt":true,"t":8.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_AluminumIngot_C",20.0],["Desc_CopperIngot_C",10.0]],"o":[["Desc_AluminumCasing_C",15.0]],"vp":null},{"id":"Recipe_Alternate_SteelPipe_Molded_C","name":"Alternate: Molded Steel Pipe","alt":true,"t":6.0,"m":"Desc_FoundryMk1_C","i":[["Desc_SteelIngot_C",5.0],["Desc_Cement_C",3.0]],"o":[["Desc_SteelPipe_C",5.0]],"vp":null},{"id":"Recipe_Alternate_SteelPipe_Iron_C","name":"Alternate: Iron Pipe","alt":true,"t":12.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_IronIngot_C",20.0]],"o":[["Desc_SteelPipe_C",5.0]],"vp":null},{"id":"Recipe_Alternate_SteelCastedPlate_C","name":"Alternate: Steel Cast Plate","alt":true,"t":4.0,"m":"Desc_FoundryMk1_C","i":[["Desc_IronIngot_C",1.0],["Desc_SteelIngot_C",1.0]],"o":[["Desc_IronPlate_C",3.0]],"vp":null},{"id":"Recipe_Alternate_SteelBeam_Molded_C","name":"Alternate: Molded Beam","alt":true,"t":12.0,"m":"Desc_FoundryMk1_C","i":[["Desc_SteelIngot_C",24.0],["Desc_Cement_C",16.0]],"o":[["Desc_SteelPlate_C",9.0]],"vp":null},{"id":"Recipe_Alternate_SteelBeam_Aluminum_C","name":"Alternate: Aluminum Beam","alt":true,"t":8.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_AluminumIngot_C",3.0]],"o":[["Desc_SteelPlate_C",3.0]],"vp":null},{"id":"Recipe_Alternate_AluminumRod_C","name":"Alternate: Aluminum Rod","alt":true,"t":8.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_AluminumIngot_C",1.0]],"o":[["Desc_IronRod_C",7.0]],"vp":null},{"id":"Recipe_Alternate_AILimiter_Plastic_C","name":"Alternate: Plastic AI Limiter","alt":true,"t":15.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_HighSpeedWire_C",30.0],["Desc_Plastic_C",7.0]],"o":[["Desc_CircuitBoardHighSpeed_C",2.0]],"vp":null},{"id":"Recipe_Alternate_Silica_Distilled_C","name":"Alternate: Distilled Silica","alt":true,"t":6.0,"m":"Desc_Blender_C","i":[["Desc_DissolvedSilica_C",12.0],["Desc_Stone_C",5.0],["Desc_Water_C",10.0]],"o":[["Desc_Silica_C",27.0],["Desc_Water_C",8.0]],"vp":null},{"id":"Recipe_Alternate_Quartz_Purified_C","name":"Alternate: Quartz Purification","alt":true,"t":12.0,"m":"Desc_OilRefinery_C","i":[["Desc_RawQuartz_C",24.0],["Desc_NitricAcid_C",2.0]],"o":[["Desc_QuartzCrystal_C",15.0],["Desc_DissolvedSilica_C",12.0]],"vp":null},{"id":"Recipe_Alternate_Quartz_Fused_C","name":"Alternate: Fused Quartz Crystal","alt":true,"t":20.0,"m":"Desc_FoundryMk1_C","i":[["Desc_RawQuartz_C",25.0],["Desc_Coal_C",12.0]],"o":[["Desc_QuartzCrystal_C",18.0]],"vp":null},{"id":"Recipe_Alternate_IronIngot_Leached_C","name":"Alternate: Leached Iron ingot","alt":true,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_OreIron_C",5.0],["Desc_SulfuricAcid_C",1.0]],"o":[["Desc_IronIngot_C",10.0]],"vp":null},{"id":"Recipe_Alternate_IronIngot_Basic_C","name":"Alternate: Basic Iron Ingot","alt":true,"t":12.0,"m":"Desc_FoundryMk1_C","i":[["Desc_OreIron_C",5.0],["Desc_Stone_C",8.0]],"o":[["Desc_IronIngot_C",10.0]],"vp":null},{"id":"Recipe_Alternate_CopperIngot_Tempered_C","name":"Alternate: Tempered Copper Ingot","alt":true,"t":12.0,"m":"Desc_FoundryMk1_C","i":[["Desc_OreCopper_C",5.0],["Desc_PetroleumCoke_C",8.0]],"o":[["Desc_CopperIngot_C",12.0]],"vp":null},{"id":"Recipe_Alternate_CopperIngot_Leached_C","name":"Alternate: Leached Copper Ingot","alt":true,"t":12.0,"m":"Desc_OilRefinery_C","i":[["Desc_OreCopper_C",9.0],["Desc_SulfuricAcid_C",5.0]],"o":[["Desc_CopperIngot_C",22.0]],"vp":null},{"id":"Recipe_Alternate_CateriumIngot_Tempered_C","name":"Alternate: Tempered Caterium Ingot","alt":true,"t":8.0,"m":"Desc_FoundryMk1_C","i":[["Desc_OreGold_C",6.0],["Desc_PetroleumCoke_C",2.0]],"o":[["Desc_GoldIngot_C",3.0]],"vp":null},{"id":"Recipe_Alternate_CateriumIngot_Leached_C","name":"Alternate: Leached Caterium Ingot","alt":true,"t":10.0,"m":"Desc_OilRefinery_C","i":[["Desc_OreGold_C",9.0],["Desc_SulfuricAcid_C",5.0]],"o":[["Desc_GoldIngot_C",6.0]],"vp":null},{"id":"Recipe_Alternate_Wire_2_C","name":"Alternate: Caterium Wire","alt":true,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_GoldIngot_C",1.0]],"o":[["Desc_Wire_C",8.0]],"vp":null},{"id":"Recipe_Alternate_Wire_1_C","name":"Alternate: Iron Wire","alt":true,"t":24.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_IronIngot_C",5.0]],"o":[["Desc_Wire_C",9.0]],"vp":null},{"id":"Recipe_Alternate_UraniumCell_1_C","name":"Alternate: Infused Uranium Cell","alt":true,"t":12.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_OreUranium_C",5.0],["Desc_Silica_C",3.0],["Desc_Sulfur_C",5.0],["Desc_HighSpeedWire_C",15.0]],"o":[["Desc_UraniumCell_C",4.0]],"vp":null},{"id":"Recipe_IngotCaterium_C","name":"Caterium Ingot","alt":false,"t":4.0,"m":"Desc_SmelterMk1_C","i":[["Desc_OreGold_C",3.0]],"o":[["Desc_GoldIngot_C",1.0]],"vp":null},{"id":"Recipe_Alternate_TurboMotor_1_C","name":"Alternate: Turbo Electric Motor","alt":true,"t":64.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_Motor_C",7.0],["Desc_ModularFrameLightweight_C",9.0],["Desc_ElectromagneticControlRod_C",5.0],["Desc_Rotor_C",7.0]],"o":[["Desc_MotorLightweight_C",3.0]],"vp":null},{"id":"Recipe_MotorTurbo_C","name":"Turbo Motor","alt":false,"t":32.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_CoolingSystem_C",4.0],["Desc_ModularFrameLightweight_C",2.0],["Desc_Motor_C",4.0],["Desc_Rubber_C",24.0]],"o":[["Desc_MotorLightweight_C",1.0]],"vp":null},{"id":"Recipe_SpaceElevatorPart_8_C","name":"Thermal Propulsion Rocket","alt":false,"t":120.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_SpaceElevatorPart_4_C",5.0],["Desc_MotorLightweight_C",2.0],["Desc_CoolingSystem_C",6.0],["Desc_ModularFrameFused_C",2.0]],"o":[["Desc_SpaceElevatorPart_8_C",2.0]],"vp":null},{"id":"Recipe_Alternate_Stator_C","name":"Alternate: Quickwire Stator","alt":true,"t":15.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_SteelPipe_C",4.0],["Desc_HighSpeedWire_C",15.0]],"o":[["Desc_Stator_C",2.0]],"vp":null},{"id":"Recipe_Alternate_Silica_C","name":"Alternate: Cheap Silica","alt":true,"t":8.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_RawQuartz_C",3.0],["Desc_Stone_C",5.0]],"o":[["Desc_Silica_C",7.0]],"vp":null},{"id":"Recipe_Alternate_Screw_2_C","name":"Alternate: Steel Screw","alt":true,"t":12.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_SteelPlate_C",1.0]],"o":[["Desc_IronScrew_C",52.0]],"vp":null},{"id":"Recipe_Alternate_Screw_C","name":"Alternate: Cast Screw","alt":true,"t":24.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_IronIngot_C",5.0]],"o":[["Desc_IronScrew_C",20.0]],"vp":null},{"id":"Recipe_Alternate_Rotor_C","name":"Alternate: Steel Rotor","alt":true,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_SteelPipe_C",2.0],["Desc_Wire_C",6.0]],"o":[["Desc_Rotor_C",1.0]],"vp":null},{"id":"Recipe_Alternate_EncasedIndustrialBeam_C","name":"Alternate: Encased Industrial Pipe","alt":true,"t":15.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_SteelPipe_C",6.0],["Desc_Cement_C",5.0]],"o":[["Desc_SteelPlateReinforced_C",1.0]],"vp":null},{"id":"Recipe_Alternate_ReinforcedIronPlate_2_C","name":"Alternate: Stitched Iron Plate","alt":true,"t":32.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_IronPlate_C",10.0],["Desc_Wire_C",20.0]],"o":[["Desc_IronPlateReinforced_C",3.0]],"vp":null},{"id":"Recipe_Alternate_ReinforcedIronPlate_1_C","name":"Alternate: Bolted Iron Plate","alt":true,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_IronPlate_C",18.0],["Desc_IronScrew_C",50.0]],"o":[["Desc_IronPlateReinforced_C",3.0]],"vp":null},{"id":"Recipe_Alternate_RadioControlUnit_1_C","name":"Alternate: Radio Connection Unit","alt":true,"t":16.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_AluminumPlateReinforced_C",4.0],["Desc_HighSpeedConnector_C",2.0],["Desc_QuartzCrystal_C",12.0]],"o":[["Desc_ModularFrameLightweight_C",1.0]],"vp":null},{"id":"Recipe_Alternate_Quickwire_C","name":"Alternate: Fused Quickwire","alt":true,"t":8.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_GoldIngot_C",1.0],["Desc_CopperIngot_C",5.0]],"o":[["Desc_HighSpeedWire_C",12.0]],"vp":null},{"id":"Recipe_Alternate_Plastic_1_C","name":"Alternate: Recycled Plastic","alt":true,"t":12.0,"m":"Desc_OilRefinery_C","i":[["Desc_Rubber_C",6.0],["Desc_LiquidFuel_C",6.0]],"o":[["Desc_Plastic_C",12.0]],"vp":null},{"id":"Recipe_Alternate_NuclearFuelRod_1_C","name":"Alternate: Uranium Fuel Unit","alt":true,"t":300.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_UraniumCell_C",100.0],["Desc_ElectromagneticControlRod_C",10.0],["Desc_CrystalOscillator_C",3.0],["Desc_Rotor_C",10.0]],"o":[["Desc_NuclearFuelRod_C",3.0]],"vp":null},{"id":"Recipe_Alternate_Motor_1_C","name":"Alternate: Rigor Motor","alt":true,"t":48.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_Rotor_C",3.0],["Desc_Stator_C",3.0],["Desc_CrystalOscillator_C",1.0]],"o":[["Desc_Motor_C",6.0]],"vp":null},{"id":"Recipe_Alternate_ModularFrame_C","name":"Alternate: Steeled Frame","alt":true,"t":60.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_IronPlateReinforced_C",2.0],["Desc_SteelPipe_C",10.0]],"o":[["Desc_ModularFrame_C",3.0]],"vp":null},{"id":"Recipe_Alternate_IngotSteel_2_C","name":"Alternate: Compacted Steel Ingot","alt":true,"t":24.0,"m":"Desc_FoundryMk1_C","i":[["Desc_OreIron_C",2.0],["Desc_CompactedCoal_C",1.0]],"o":[["Desc_SteelIngot_C",4.0]],"vp":null},{"id":"Recipe_Alternate_IngotSteel_1_C","name":"Alternate: Solid Steel Ingot","alt":true,"t":3.0,"m":"Desc_FoundryMk1_C","i":[["Desc_IronIngot_C",2.0],["Desc_Coal_C",2.0]],"o":[["Desc_SteelIngot_C",3.0]],"vp":null},{"id":"Recipe_Alternate_IngotIron_C","name":"Alternate: Iron Alloy Ingot","alt":true,"t":12.0,"m":"Desc_FoundryMk1_C","i":[["Desc_OreIron_C",8.0],["Desc_OreCopper_C",2.0]],"o":[["Desc_IronIngot_C",15.0]],"vp":null},{"id":"Recipe_Alternate_HighSpeedConnector_C","name":"Alternate: Silicon High-Speed Connector","alt":true,"t":40.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_HighSpeedWire_C",60.0],["Desc_Silica_C",25.0],["Desc_CircuitBoard_C",2.0]],"o":[["Desc_HighSpeedConnector_C",2.0]],"vp":null},{"id":"Recipe_Alternate_ModularFrameHeavy_C","name":"Alternate: Heavy Encased Frame","alt":true,"t":64.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_ModularFrame_C",8.0],["Desc_SteelPlateReinforced_C",10.0],["Desc_SteelPipe_C",36.0],["Desc_Cement_C",22.0]],"o":[["Desc_ModularFrameHeavy_C",3.0]],"vp":null},{"id":"Recipe_Alternate_HeatSink_1_C","name":"Alternate: Heat Exchanger","alt":true,"t":6.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_AluminumCasing_C",3.0],["Desc_Rubber_C",3.0]],"o":[["Desc_AluminumPlateReinforced_C",1.0]],"vp":null},{"id":"Recipe_Alternate_Gunpowder_1_C","name":"Alternate: Fine Black Powder","alt":true,"t":8.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Sulfur_C",1.0],["Desc_CompactedCoal_C",2.0]],"o":[["Desc_Gunpowder_C",6.0]],"vp":null},{"id":"Recipe_Alternate_ElectromagneticControlRod_1_C","name":"Alternate: Electromagnetic Connection Rod","alt":true,"t":15.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Stator_C",2.0],["Desc_HighSpeedConnector_C",1.0]],"o":[["Desc_ElectromagneticControlRod_C",2.0]],"vp":null},{"id":"Recipe_Alternate_CrystalOscillator_C","name":"Alternate: Insulated Crystal Oscillator","alt":true,"t":32.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_QuartzCrystal_C",10.0],["Desc_Rubber_C",7.0],["Desc_CircuitBoardHighSpeed_C",1.0]],"o":[["Desc_CrystalOscillator_C",1.0]],"vp":null},{"id":"Recipe_Alternate_Concrete_C","name":"Alternate: Fine Concrete","alt":true,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Silica_C",3.0],["Desc_Stone_C",12.0]],"o":[["Desc_Cement_C",10.0]],"vp":null},{"id":"Recipe_Alternate_Computer_2_C","name":"Alternate: Crystal Computer","alt":true,"t":36.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_CircuitBoard_C",3.0],["Desc_CrystalOscillator_C",1.0]],"o":[["Desc_Computer_C",2.0]],"vp":null},{"id":"Recipe_Alternate_Computer_1_C","name":"Alternate: Caterium Computer","alt":true,"t":16.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_CircuitBoard_C",4.0],["Desc_HighSpeedWire_C",14.0],["Desc_Rubber_C",6.0]],"o":[["Desc_Computer_C",1.0]],"vp":null},{"id":"Recipe_Alternate_CircuitBoard_2_C","name":"Alternate: Caterium Circuit Board","alt":true,"t":48.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Plastic_C",10.0],["Desc_HighSpeedWire_C",30.0]],"o":[["Desc_CircuitBoard_C",7.0]],"vp":null},{"id":"Recipe_Alternate_CircuitBoard_1_C","name":"Alternate: Silicon Circuit Board","alt":true,"t":24.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_CopperSheet_C",11.0],["Desc_Silica_C",11.0]],"o":[["Desc_CircuitBoard_C",5.0]],"vp":null},{"id":"Recipe_Alternate_Cable_2_C","name":"Alternate: Quickwire Cable","alt":true,"t":24.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_HighSpeedWire_C",3.0],["Desc_Rubber_C",2.0]],"o":[["Desc_Cable_C",11.0]],"vp":null},{"id":"Recipe_Alternate_Cable_1_C","name":"Alternate: Insulated Cable","alt":true,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Wire_C",9.0],["Desc_Rubber_C",6.0]],"o":[["Desc_Cable_C",20.0]],"vp":null},{"id":"Recipe_Ficsonium_C","name":"Ficsonium","alt":false,"t":6.0,"m":"Desc_HadronCollider_C","i":[["Desc_PlutoniumWaste_C",1.0],["Desc_SingularityCell_C",1.0],["Desc_DarkEnergy_C",20.0]],"o":[["Desc_Ficsonium_C",1.0]],"vp":[500,1500]},{"id":"Recipe_FicsoniumFuelRod_C","name":"Ficsonium Fuel Rod","alt":false,"t":24.0,"m":"Desc_QuantumEncoder_C","i":[["Desc_Ficsonium_C",2.0],["Desc_ElectromagneticControlRod_C",2.0],["Desc_FicsiteMesh_C",40.0],["Desc_QuantumEnergy_C",20.0]],"o":[["Desc_FicsoniumFuelRod_C",1.0],["Desc_DarkEnergy_C",20.0]],"vp":[0,2000]},{"id":"Recipe_SingularityCell_C","name":"Singularity Cell","alt":false,"t":60.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_SpaceElevatorPart_9_C",1.0],["Desc_DarkMatter_C",20.0],["Desc_IronPlate_C",100.0],["Desc_Cement_C",200.0]],"o":[["Desc_SingularityCell_C",10.0]],"vp":[0,0]},{"id":"Recipe_SpaceElevatorPart_11_C","name":"Ballistic Warp Drive","alt":false,"t":60.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_SpaceElevatorPart_8_C",1.0],["Desc_SingularityCell_C",5.0],["Desc_QuantumOscillator_C",2.0],["Desc_DarkMatter_C",40.0]],"o":[["Desc_SpaceElevatorPart_11_C",1.0]],"vp":[500,1500]},{"id":"Recipe_FilterHazmat_C","name":"Iodine-Infused Filter","alt":false,"t":16.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_Filter_C",1.0],["Desc_HighSpeedWire_C",8.0],["Desc_AluminumCasing_C",1.0]],"o":[["Desc_HazmatFilter_C",1.0]],"vp":null},{"id":"Recipe_Quickwire_C","name":"Quickwire","alt":false,"t":5.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_GoldIngot_C",1.0]],"o":[["Desc_HighSpeedWire_C",5.0]],"vp":null},{"id":"Recipe_Biofuel_C","name":"Solid Biofuel","alt":false,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_GenericBiomass_C",8.0]],"o":[["Desc_Biofuel_C",4.0]],"vp":null},{"id":"Recipe_Protein_Hog_C","name":"Hog Protein","alt":false,"t":3.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_HogParts_C",1.0]],"o":[["Desc_AlienProtein_C",1.0]],"vp":null},{"id":"Recipe_Protein_Spitter_C","name":"Spitter Protein","alt":false,"t":3.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_SpitterParts_C",1.0]],"o":[["Desc_AlienProtein_C",1.0]],"vp":null},{"id":"Recipe_Biomass_Mycelia_C","name":"Biomass (Mycelia)","alt":false,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_Mycelia_C",1.0]],"o":[["Desc_GenericBiomass_C",10.0]],"vp":null},{"id":"Recipe_PowerCrystalShard_1_C","name":"Power Shard (1)","alt":false,"t":8.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_Crystal_C",1.0]],"o":[["Desc_CrystalShard_C",1.0]],"vp":null},{"id":"Recipe_Gunpowder_C","name":"Black Powder","alt":false,"t":4.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Coal_C",1.0],["Desc_Sulfur_C",1.0]],"o":[["Desc_Gunpowder_C",2.0]],"vp":null},{"id":"Recipe_AlienPowerFuel_C","name":"Alien Power Matrix","alt":false,"t":24.0,"m":"Desc_QuantumEncoder_C","i":[["Desc_SAMFluctuator_C",5.0],["Desc_CrystalShard_C",3.0],["Desc_QuantumOscillator_C",3.0],["Desc_QuantumEnergy_C",24.0]],"o":[["Desc_AlienPowerFuel_C",1.0],["Desc_DarkEnergy_C",24.0]],"vp":[0,2000]},{"id":"Recipe_Protein_Stinger_C","name":"Stinger Protein","alt":false,"t":3.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_StingerParts_C",1.0]],"o":[["Desc_AlienProtein_C",1.0]],"vp":null},{"id":"Recipe_Protein_Crab_C","name":"Hatcher Protein","alt":false,"t":3.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_HatcherParts_C",1.0]],"o":[["Desc_AlienProtein_C",1.0]],"vp":null},{"id":"Recipe_AlienDNACapsule_C","name":"Alien DNA Capsule","alt":false,"t":6.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_AlienProtein_C",1.0]],"o":[["Desc_AlienDNACapsule_C",1.0]],"vp":null},{"id":"Recipe_Biomass_AlienProtein_C","name":"Biomass (Alien Protein)","alt":false,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_AlienProtein_C",1.0]],"o":[["Desc_GenericBiomass_C",100.0]],"vp":null},{"id":"Recipe_SpikedRebar_C","name":"Iron Rebar","alt":false,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_IronRod_C",1.0]],"o":[["Desc_SpikedRebar_C",1.0]],"vp":null},{"id":"Recipe_CartridgeSmart_C","name":"Homing Rifle Ammo","alt":false,"t":24.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_CartridgeStandard_C",20.0],["Desc_HighSpeedConnector_C",1.0]],"o":[["Desc_CartridgeSmartProjectile_C",10.0]],"vp":null},{"id":"Recipe_Rebar_Stunshot_C","name":"Stun Rebar","alt":false,"t":6.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_SpikedRebar_C",1.0],["Desc_HighSpeedWire_C",5.0]],"o":[["Desc_Rebar_Stunshot_C",1.0]],"vp":null},{"id":"Recipe_FilterGasMask_C","name":"Gas Filter","alt":false,"t":8.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_Fabric_C",2.0],["Desc_Coal_C",4.0],["Desc_IronPlate_C",2.0]],"o":[["Desc_Filter_C",1.0]],"vp":null},{"id":"Recipe_NobeliskGas_C","name":"Gas Nobelisk","alt":false,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_NobeliskExplosive_C",1.0],["Desc_GenericBiomass_C",10.0]],"o":[["Desc_NobeliskGas_C",1.0]],"vp":null},{"id":"Recipe_Alternate_PolyesterFabric_C","name":"Alternate: Polyester Fabric","alt":true,"t":2.0,"m":"Desc_OilRefinery_C","i":[["Desc_PolymerResin_C",1.0],["Desc_Water_C",1.0]],"o":[["Desc_Fabric_C",1.0]],"vp":null},{"id":"Recipe_Fabric_C","name":"Fabric","alt":false,"t":4.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Mycelia_C",1.0],["Desc_GenericBiomass_C",5.0]],"o":[["Desc_Fabric_C",1.0]],"vp":null},{"id":"Recipe_SyntheticPowerShard_C","name":"Synthetic Power Shard","alt":false,"t":12.0,"m":"Desc_QuantumEncoder_C","i":[["Desc_TimeCrystal_C",2.0],["Desc_DarkMatter_C",2.0],["Desc_QuartzCrystal_C",12.0],["Desc_QuantumEnergy_C",12.0]],"o":[["Desc_CrystalShard_C",1.0],["Desc_DarkEnergy_C",12.0]],"vp":[0,2000]},{"id":"Recipe_PowerCrystalShard_3_C","name":"Power Shard (5)","alt":false,"t":24.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_Crystal_mk3_C",1.0]],"o":[["Desc_CrystalShard_C",5.0]],"vp":null},{"id":"Recipe_PowerCrystalShard_2_C","name":"Power Shard (2)","alt":false,"t":12.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_Crystal_mk2_C",1.0]],"o":[["Desc_CrystalShard_C",2.0]],"vp":null},{"id":"Recipe_NobeliskShockwave_C","name":"Pulse Nobelisk","alt":false,"t":60.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_NobeliskExplosive_C",5.0],["Desc_CrystalOscillator_C",1.0]],"o":[["Desc_NobeliskShockwave_C",5.0]],"vp":null},{"id":"Recipe_Rebar_Spreadshot_C","name":"Shatter Rebar","alt":false,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_SpikedRebar_C",2.0],["Desc_QuartzCrystal_C",3.0]],"o":[["Desc_Rebar_Spreadshot_C",1.0]],"vp":null},{"id":"Recipe_CartridgeChaos_Packaged_C","name":"Turbo Rifle Ammo","alt":false,"t":12.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_CartridgeStandard_C",25.0],["Desc_AluminumCasing_C",3.0],["Desc_TurboFuel_C",3.0]],"o":[["Desc_CartridgeChaos_C",50.0]],"vp":null},{"id":"Recipe_CartridgeChaos_C","name":"Turbo Rifle Ammo","alt":false,"t":12.0,"m":"Desc_Blender_C","i":[["Desc_CartridgeStandard_C",25.0],["Desc_AluminumCasing_C",3.0],["Desc_LiquidTurboFuel_C",3.0]],"o":[["Desc_CartridgeChaos_C",50.0]],"vp":null},{"id":"Recipe_NobeliskNuke_C","name":"Nuke Nobelisk","alt":false,"t":120.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_NobeliskExplosive_C",5.0],["Desc_UraniumCell_C",20.0],["Desc_GunpowderMK2_C",10.0],["Desc_CircuitBoardHighSpeed_C",6.0]],"o":[["Desc_NobeliskNuke_C",1.0]],"vp":null},{"id":"Recipe_Cartridge_C","name":"Rifle Ammo","alt":false,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_CopperSheet_C",3.0],["Desc_GunpowderMK2_C",2.0]],"o":[["Desc_CartridgeStandard_C",15.0]],"vp":null},{"id":"Recipe_Rebar_Explosive_C","name":"Explosive Rebar","alt":false,"t":12.0,"m":"Desc_ManufacturerMk1_C","i":[["Desc_SpikedRebar_C",2.0],["Desc_GunpowderMK2_C",2.0],["Desc_SteelPipe_C",2.0]],"o":[["Desc_Rebar_Explosive_C",1.0]],"vp":null},{"id":"Recipe_NobeliskCluster_C","name":"Cluster Nobelisk","alt":false,"t":24.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_NobeliskExplosive_C",3.0],["Desc_GunpowderMK2_C",4.0]],"o":[["Desc_NobeliskCluster_C",1.0]],"vp":null},{"id":"Recipe_Nobelisk_C","name":"Nobelisk","alt":false,"t":6.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_Gunpowder_C",2.0],["Desc_SteelPipe_C",2.0]],"o":[["Desc_NobeliskExplosive_C",1.0]],"vp":null},{"id":"Recipe_GunpowderMK2_C","name":"Smokeless Powder","alt":false,"t":6.0,"m":"Desc_OilRefinery_C","i":[["Desc_Gunpowder_C",2.0],["Desc_HeavyOilResidue_C",1.0]],"o":[["Desc_GunpowderMK2_C",2.0]],"vp":null},{"id":"Recipe_Biomass_Leaves_C","name":"Biomass (Leaves)","alt":false,"t":5.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_Leaves_C",10.0]],"o":[["Desc_GenericBiomass_C",5.0]],"vp":null},{"id":"Recipe_Biomass_Wood_C","name":"Biomass (Wood)","alt":false,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_Wood_C",4.0]],"o":[["Desc_GenericBiomass_C",20.0]],"vp":null},{"id":"Recipe_IronPlateReinforced_C","name":"Reinforced Iron Plate","alt":false,"t":12.0,"m":"Desc_AssemblerMk1_C","i":[["Desc_IronPlate_C",6.0],["Desc_IronScrew_C",12.0]],"o":[["Desc_IronPlateReinforced_C",1.0]],"vp":null},{"id":"Recipe_Concrete_C","name":"Concrete","alt":false,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_Stone_C",3.0]],"o":[["Desc_Cement_C",1.0]],"vp":null},{"id":"Recipe_Screw_C","name":"Screw","alt":false,"t":6.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_IronRod_C",1.0]],"o":[["Desc_IronScrew_C",4.0]],"vp":null},{"id":"Recipe_Cable_C","name":"Cable","alt":false,"t":2.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_Wire_C",2.0]],"o":[["Desc_Cable_C",1.0]],"vp":null},{"id":"Recipe_Wire_C","name":"Wire","alt":false,"t":4.0,"m":"Desc_ConstructorMk1_C","i":[["Desc_CopperIngot_C",1.0]],"o":[["Desc_Wire_C",2.0]],"vp":null},{"id":"Recipe_IngotCopper_C","name":"Copper Ingot","alt":false,"t":2.0,"m":"Desc_SmelterMk1_C","i":[["Desc_OreCopper_C",1.0]],"o":[["Desc_CopperIngot_C",1.0]],"vp":null}],"items":{"Desc_Cement_C":{"n":"Concrete","f":false},"Desc_CartridgeChaos_C":{"n":"Turbo Rifle Ammo","f":false},"Desc_Crystal_mk3_C":{"n":"Purple Power Slug","f":false},"Desc_Stator_C":{"n":"Stator","f":false},"Desc_PackagedAlumina_C":{"n":"Packaged Alumina Solution","f":false},"Desc_RawQuartz_C":{"n":"Raw Quartz","f":false},"Desc_CopperDust_C":{"n":"Copper Powder","f":false},"Desc_NuclearWaste_C":{"n":"Uranium Waste","f":false},"Desc_SAMFluctuator_C":{"n":"SAM Fluctuator","f":false},"Desc_Filter_C":{"n":"Gas Filter","f":false},"Desc_Fabric_C":{"n":"Fabric","f":false},"Desc_AluminaSolution_C":{"n":"Alumina Solution","f":true},"Desc_AluminumIngot_C":{"n":"Aluminum Ingot","f":false},"Desc_PackagedOil_C":{"n":"Packaged Oil","f":false},"Desc_DissolvedSilica_C":{"n":"Dissolved Silica","f":true},"Desc_QuartzCrystal_C":{"n":"Quartz Crystal","f":false},"Desc_HogParts_C":{"n":"Hog Remains","f":false},"Desc_Rubber_C":{"n":"Rubber","f":false},"Desc_NobeliskExplosive_C":{"n":"Nobelisk","f":false},"Desc_Fuel_C":{"n":"Packaged Fuel","f":false},"Desc_Diamond_C":{"n":"Diamonds","f":false},"Desc_PackagedRocketFuel_C":{"n":"Packaged Rocket Fuel","f":false},"Desc_PlutoniumCell_C":{"n":"Encased Plutonium Cell","f":false},"Desc_PlutoniumFuelRod_C":{"n":"Plutonium Fuel Rod","f":false},"Desc_Crystal_C":{"n":"Blue Power Slug","f":false},"Desc_CoolingSystem_C":{"n":"Cooling System","f":false},"Desc_NobeliskNuke_C":{"n":"Nuke Nobelisk","f":false},"Desc_SAMIngot_C":{"n":"Reanimated SAM","f":false},"Desc_ElectromagneticControlRod_C":{"n":"Electromagnetic Control Rod","f":false},"Desc_IronScrew_C":{"n":"Screw","f":false},"Desc_Mycelia_C":{"n":"Mycelia","f":false},"Desc_FicsiteIngot_C":{"n":"Ficsite Ingot","f":false},"Desc_StingerParts_C":{"n":"Stinger Remains","f":false},"Desc_OreIron_C":{"n":"Iron Ore","f":false},"Desc_NitrogenGas_C":{"n":"Nitrogen Gas","f":true},"Desc_CopperSheet_C":{"n":"Copper Sheet","f":false},"Desc_SteelIngot_C":{"n":"Steel Ingot","f":false},"Desc_NitricAcid_C":{"n":"Nitric Acid","f":true},"Desc_IronPlateReinforced_C":{"n":"Reinforced Iron Plate","f":false},"Desc_CartridgeStandard_C":{"n":"Rifle Ammo","f":false},"Desc_LiquidTurboFuel_C":{"n":"Turbofuel","f":true},"Desc_ComputerSuper_C":{"n":"Supercomputer","f":false},"Desc_Silica_C":{"n":"Silica","f":false},"Desc_PackagedOilResidue_C":{"n":"Packaged Heavy Oil Residue","f":false},"Desc_PressureConversionCube_C":{"n":"Pressure Conversion Cube","f":false},"Desc_Coal_C":{"n":"Coal","f":false},"Desc_IronPlate_C":{"n":"Iron Plate","f":false},"Desc_Plastic_C":{"n":"Plastic","f":false},"Desc_SpaceElevatorPart_1_C":{"n":"Smart Plating","f":false},"Desc_DarkMatter_C":{"n":"Dark Matter Crystal","f":false},"Desc_ModularFrame_C":{"n":"Modular Frame","f":false},"Desc_PackagedIonizedFuel_C":{"n":"Packaged Ionized Fuel","f":false},"Desc_FluidCanister_C":{"n":"Empty Canister","f":false},"Desc_TimeCrystal_C":{"n":"Time Crystal","f":false},"Desc_OreCopper_C":{"n":"Copper Ore","f":false},"Desc_IonizedFuel_C":{"n":"Ionized Fuel","f":true},"Desc_Biofuel_C":{"n":"Solid Biofuel","f":false},"Desc_SpaceElevatorPart_6_C":{"n":"Magnetic Field Generator","f":false},"Desc_SteelPlateReinforced_C":{"n":"Encased Industrial Beam","f":false},"Desc_SpaceElevatorPart_5_C":{"n":"Adaptive Control Unit","f":false},"Desc_PlutoniumPellet_C":{"n":"Plutonium Pellet","f":false},"Desc_Rebar_Stunshot_C":{"n":"Stun Rebar","f":false},"Desc_HighSpeedWire_C":{"n":"Quickwire","f":false},"Desc_QuantumOscillator_C":{"n":"Superposition Oscillator","f":false},"Desc_GasTank_C":{"n":"Empty Fluid Tank","f":false},"Desc_Computer_C":{"n":"Computer","f":false},"Desc_AluminumPlateReinforced_C":{"n":"Heat Sink","f":false},"Desc_NuclearFuelRod_C":{"n":"Uranium Fuel Rod","f":false},"Desc_CrystalShard_C":{"n":"Power Shard","f":false},"Desc_PetroleumCoke_C":{"n":"Petroleum Coke","f":false},"Desc_PlutoniumWaste_C":{"n":"Plutonium Waste","f":false},"Desc_Crystal_mk2_C":{"n":"Yellow Power Slug","f":false},"Desc_Sulfur_C":{"n":"Sulfur","f":false},"Desc_OreUranium_C":{"n":"Uranium","f":false},"Desc_ModularFrameFused_C":{"n":"Fused Modular Frame","f":false},"Desc_OreGold_C":{"n":"Caterium Ore","f":false},"Desc_Wood_C":{"n":"Wood","f":false},"Desc_CircuitBoard_C":{"n":"Circuit Board","f":false},"Desc_SAM_C":{"n":"SAM","f":false},"Desc_PolymerResin_C":{"n":"Polymer Resin","f":false},"Desc_IronRod_C":{"n":"Iron Rod","f":false},"Desc_DarkEnergy_C":{"n":"Dark Matter Residue","f":true},"Desc_PackagedSulfuricAcid_C":{"n":"Packaged Sulfuric Acid","f":false},"Desc_UraniumCell_C":{"n":"Encased Uranium Cell","f":false},"Desc_FicsiteMesh_C":{"n":"Ficsite Trigon","f":false},"Desc_AluminumCasing_C":{"n":"Aluminum Casing","f":false},"Desc_SpaceElevatorPart_9_C":{"n":"Nuclear Pasta","f":false},"Desc_LiquidBiofuel_C":{"n":"Liquid Biofuel","f":true},"Desc_Rotor_C":{"n":"Rotor","f":false},"Desc_SpaceElevatorPart_7_C":{"n":"Assembly Director System","f":false},"Desc_AluminumScrap_C":{"n":"Aluminum Scrap","f":false},"Desc_SpaceElevatorPart_8_C":{"n":"Thermal Propulsion Rocket","f":false},"Desc_Leaves_C":{"n":"Leaves","f":false},"Desc_CopperIngot_C":{"n":"Copper Ingot","f":false},"Desc_SpaceElevatorPart_2_C":{"n":"Versatile Framework","f":false},"Desc_Cable_C":{"n":"Cable","f":false},"Desc_MotorLightweight_C":{"n":"Turbo Motor","f":false},"BP_ItemDescriptorPortableMiner_C":{"n":"Portable Miner","f":false},"Desc_CompactedCoal_C":{"n":"Compacted Coal","f":false},"Desc_SpikedRebar_C":{"n":"Iron Rebar","f":false},"Desc_PackagedNitrogenGas_C":{"n":"Packaged Nitrogen Gas","f":false},"Desc_Wire_C":{"n":"Wire","f":false},"Desc_LiquidOil_C":{"n":"Crude Oil","f":true},"Desc_Battery_C":{"n":"Battery","f":false},"Desc_CircuitBoardHighSpeed_C":{"n":"AI Limiter","f":false},"Desc_SteelPipe_C":{"n":"Steel Pipe","f":false},"Desc_SpaceElevatorPart_10_C":{"n":"Biochemical Sculptor","f":false},"Desc_Water_C":{"n":"Water","f":true},"Desc_NobeliskGas_C":{"n":"Gas Nobelisk","f":false},"Desc_Stone_C":{"n":"Limestone","f":false},"Desc_SingularityCell_C":{"n":"Singularity Cell","f":false},"Desc_GenericBiomass_C":{"n":"Biomass","f":false},"Desc_SpaceElevatorPart_12_C":{"n":"AI Expansion Server","f":false},"Desc_HighSpeedConnector_C":{"n":"High-Speed Connector","f":false},"Desc_ModularFrameLightweight_C":{"n":"Radio Control Unit","f":false},"Desc_Ficsonium_C":{"n":"Ficsonium","f":false},"Desc_IronIngot_C":{"n":"Iron Ingot","f":false},"Desc_TurboFuel_C":{"n":"Packaged Turbofuel","f":false},"Desc_HazmatFilter_C":{"n":"Iodine-Infused Filter","f":false},"Desc_NobeliskShockwave_C":{"n":"Pulse Nobelisk","f":false},"Desc_CrystalOscillator_C":{"n":"Crystal Oscillator","f":false},"Desc_SpaceElevatorPart_11_C":{"n":"Ballistic Warp Drive","f":false},"Desc_Rebar_Explosive_C":{"n":"Explosive Rebar","f":false},"Desc_NonFissibleUranium_C":{"n":"Non-Fissile Uranium","f":false},"Desc_NobeliskCluster_C":{"n":"Cluster Nobelisk","f":false},"Desc_Rebar_Spreadshot_C":{"n":"Shatter Rebar","f":false},"Desc_AlienProtein_C":{"n":"Alien Protein","f":false},"Desc_AlienPowerFuel_C":{"n":"Alien Power Matrix","f":false},"Desc_ModularFrameHeavy_C":{"n":"Heavy Modular Frame","f":false},"Desc_GunpowderMK2_C":{"n":"Smokeless Powder","f":false},"Desc_PackagedNitricAcid_C":{"n":"Packaged Nitric Acid","f":false},"Desc_PackagedBiofuel_C":{"n":"Packaged Liquid Biofuel","f":false},"Desc_FicsoniumFuelRod_C":{"n":"Ficsonium Fuel Rod","f":false},"Desc_QuantumEnergy_C":{"n":"Excited Photonic Matter","f":true},"Desc_PackagedWater_C":{"n":"Packaged Water","f":false},"Desc_OreBauxite_C":{"n":"Bauxite","f":false},"Desc_AluminumPlate_C":{"n":"Alclad Aluminum Sheet","f":false},"Desc_SpaceElevatorPart_4_C":{"n":"Modular Engine","f":false},"Desc_SteelPlate_C":{"n":"Steel Beam","f":false},"Desc_TemporalProcessor_C":{"n":"Neural-Quantum Processor","f":false},"Desc_SpitterParts_C":{"n":"Spitter Remains","f":false},"Desc_HeavyOilResidue_C":{"n":"Heavy Oil Residue","f":true},"Desc_GoldIngot_C":{"n":"Caterium Ingot","f":false},"Desc_SpaceElevatorPart_3_C":{"n":"Automated Wiring","f":false},"Desc_LiquidFuel_C":{"n":"Fuel","f":true},"Desc_Motor_C":{"n":"Motor","f":false},"Desc_SulfuricAcid_C":{"n":"Sulfuric Acid","f":true},"Desc_CartridgeSmartProjectile_C":{"n":"Homing Rifle Ammo","f":false},"Desc_RocketFuel_C":{"n":"Rocket Fuel","f":true},"Desc_HatcherParts_C":{"n":"Hatcher Remains","f":false},"Desc_Gunpowder_C":{"n":"Black Powder","f":false},"Desc_AlienDNACapsule_C":{"n":"Alien DNA Capsule","f":false}},"buildings":{"Desc_QuantumEncoder_C":{"n":"Quantum Encoder","p":"variable (recipe)","s":{"w":22,"l":48,"h":27}},"Desc_FoundryMk1_C":{"n":"Foundry","p":16,"s":{"w":10,"l":9,"h":9}},"Desc_OilRefinery_C":{"n":"Refinery","p":30,"s":{"w":10,"l":20,"h":31}},"Desc_SmelterMk1_C":{"n":"Smelter","p":4,"s":{"w":6,"l":9,"h":9}},"Desc_AssemblerMk1_C":{"n":"Assembler","p":15,"s":{"w":10,"l":15,"h":11}},"Desc_ConstructorMk1_C":{"n":"Constructor","p":4,"s":{"w":8,"l":10,"h":8}},"Desc_HadronCollider_C":{"n":"Particle Accelerator","p":"variable (recipe)","s":{"w":24,"l":38,"h":32}},"Desc_Packager_C":{"n":"Packager","p":10,"s":{"w":8,"l":8,"h":12}},"Desc_Converter_C":{"n":"Converter","p":"variable (recipe)","s":{"w":16,"l":16,"h":17}},"Desc_ManufacturerMk1_C":{"n":"Manufacturer","p":55,"s":{"w":18,"l":20,"h":12}},"Desc_Blender_C":{"n":"Blender","p":75,"s":{"w":18,"l":16,"h":15}}},"resources":["Desc_OreIron_C","Desc_Coal_C","Desc_Water_C","Desc_NitrogenGas_C","Desc_Sulfur_C","Desc_SAM_C","Desc_OreBauxite_C","Desc_OreGold_C","Desc_OreCopper_C","Desc_RawQuartz_C","Desc_Stone_C","Desc_OreUranium_C","Desc_LiquidOil_C"]};
 
@@ -431,6 +504,11 @@ var CORE = (function () {
     var id = state.recipe[item];
     var r = id && BY_ID[id];
     if (r && r.o.some(function (o) { return o[0] === item; })) return r;
+    // alternates the player has unlocked are used automatically
+    if (state.owned) {
+      var mine = (PRODUCERS[item] || []).filter(function (x) { return x.alt && state.owned[x.id] && x.o[0][0] === item; });
+      if (mine.length) return mine.sort(function (a, b) { return score(a, item) - score(b, item); })[0];
+    }
     return defaultRecipe(item, state.allowAlt);
   }
   function isInput(state, item) { return RAW[item] || state.imports[item] || !recipeOf(state, item); }
@@ -1071,6 +1149,304 @@ var CORE = (function () {
     if (opts.oreTop) floors.reverse();
     return { floors: fail.length ? [] : floors, Wm: Wm, Lm: Lm, warn: uniq(warn), fail: uniq(fail), need: need };
   }
+  // ---- Single-floor (flat) layout ----
+  // Rows stacked top to bottom in flow order; items travel between rows on vertical bus belts in side gutters
+  // (4 m slot pitch, lanes cross over other buses as labelled bridges). No lifts. The footprint is chosen to be
+  // the smallest rectangle (in whole foundations) that holds the build.
+  function layoutFlat(sol, opts) {
+    var base = [];
+    sol.steps.forEach(function (s) {
+      var b = B[s.machine].s, nI = s.ins.length, nO = s.outs.length;
+      var pl = 0, pr = 0;
+      [nI, nO].forEach(function (np) { if (!np) return; pl = Math.max(pl, 2 - portOff(b.w, np, 0)); pr = Math.max(pr, portOff(b.w, np, np - 1) + 2 - b.w); });
+      base.push({ s: s, w: b.w, l: b.l, h: b.h, nI: nI, nO: nO, pl: Math.max(0, pl), pr: Math.max(0, pr), depth: (nI + nO) * LANE + b.l });
+    });
+    var minW = 0, maxW = 0;
+    base.forEach(function (q) { minW = Math.max(minW, q.pl + q.w + q.pr); maxW = Math.max(maxW, q.pl + q.s.count * q.w + q.pr); });
+    maxW = Math.min(Math.max(maxW + 2, minW), 120);
+    var best = null, tried = {};
+    for (var Wi = Math.ceil(minW); Wi <= Math.ceil(maxW) + 1; Wi++) {
+      var sig = base.map(function (q) { return Math.max(1, Math.floor((Wi - q.pl - q.pr + 1e-9) / q.w)); }).join(',');
+      [0, 1].forEach(function (pair) { for (var K = 1; K <= 6; K++) {
+        if (tried[sig + '|' + pair + '|' + Wi + '|' + K]) continue; tried[sig + '|' + pair + '|' + Wi + '|' + K] = 1;
+        var r = flatTry(sol, opts, base, Wi, pair, K);
+        if (!r) continue;
+        // smallest area, but keep it a blueprint-like rectangle: long strips pay a growing penalty past 1.6 : 1
+        var ar = Math.max(r.fW, r.fL) / Math.min(r.fW, r.fL);
+        var sc = (r.fW * r.fL * (1 + 0.35 * Math.max(0, ar - 1.6)) + 0.5 * r.cross) * 1000 + r.Wm0 * r.Lm0 / 100;
+        if (opts.dbgFlat) console.log(Wi, pair, K, r.fW + 'x' + r.fL, r.cross, Math.round(sc));
+        if (!best || sc < best.sc) { best = r; best.sc = sc; }
+      } });
+    }
+    if (!best) return { floors: [], Wm: 8, Lm: 8, warn: [], fail: ['Could not lay this build out on one floor'], need: { W: 1, L: 1 }, flat: true };
+    var f = best.floor; f.issues = [];
+    validate(f, best.Wm, best.Lm);
+    var warn = [], fail = [];
+    f.els.forEach(function (e) {
+      if (e.t !== 'belt' || e.band === 'stub') return;
+      var cap = isFluid(e.item) ? PIPES[opts.pipe] : BELTS[opts.belt];
+      e.cap = cap; e.pct = e.rate / cap;
+      if (e.rate > cap + 1e-6) warn.push(iname(e.item) + ' ' + fmt(e.rate) + '/min exceeds the ' + (isFluid(e.item) ? 'pipe' : 'belt') + ' (' + cap + '/min)');
+    });
+    if (f.issues.length) fail.push('Floor: ' + f.issues.join('; '));
+    var dir = opts.flow || 'down', Wo = best.Wm, Lo = best.Lm;
+    if (dir !== 'down') {
+      var rot = dir === 'left' || dir === 'right';
+      var P = function (p) { var x = p[0], y = p[1]; return dir === 'up' ? [x, Lo - y] : dir === 'right' ? [y, x] : [Lo - y, x]; };
+      f.els.forEach(function (e) {
+        if (e.t === 'belt') { e.pts = e.pts.map(P); return; }
+        if (e.t === 'io' || e.t === 'tag') { var q = P([e.x, e.y]); e.x = q[0]; e.y = q[1]; if (rot && e.t === 'tag') e.vert = !e.vert; return; }
+        var c = P([e.x, e.y]), d = P([e.x + e.w, e.y + e.l]);
+        e.x = Math.min(c[0], d[0]); e.y = Math.min(c[1], d[1]); var w0 = e.w; if (rot) { e.w = e.l; e.l = w0; }
+      });
+      if (rot) { best = Object.assign({}, best, { Wm: Lo, Lm: Wo, fW: best.fL, fL: best.fW, Wm0: best.Lm0, Lm0: best.Wm0 }); }
+    }
+    var FACE = { down: { down: 'down', up: 'up' }, up: { down: 'up', up: 'down' }, right: { down: 'right', up: 'left' }, left: { down: 'left', up: 'right' } };
+    f.els.forEach(function (e) { e.face = FACE[dir][e.sface || 'down']; if (e.t === 'machine') e.flip = e.face === 'up'; });
+    f.flow = dir;
+    return { floors: fail.length ? [] : [f], Wm: best.Wm, Lm: best.Lm, fW: best.fW, fL: best.fL, Wm0: best.Wm0, Lm0: best.Lm0, warn: uniq(warn), fail: uniq(fail), need: { W: best.fW, L: best.fL }, flat: true };
+  }
+  // one vertical strip of rows with bus gutters on both sides, local coords: x from the left gutter edge, y from the first row (flowing down)
+  function stripLayout(sol, rows, Wi, pair, edge) {
+    var producers = {};
+    rows.forEach(function (r) { r.outs.forEach(function (x) { (producers[x.item] = producers[x.item] || []).push(r); }); });
+    var side = {}, placed = [], left = rows.slice(), bands = [];
+    function itemsOf(r) { return r.ins.concat(r.outs).map(function (x) { return x.item; }); }
+    function okSide(r, sd) { return itemsOf(r).every(function (it) { return side[it] === undefined || side[it] === sd; }); }
+    function ready(r) { return r.ins.every(function (x) { return (producers[x.item] || []).every(function (p) { return p === r || placed.indexOf(p) >= 0; }); }); }
+    while (left.length) {
+      var r = left.shift(), mate = -1, sw = false;
+      if (pair) {
+        for (var j = 0; j < Math.min(left.length, 6); j++) {
+          var q = left[j];
+          if (r.ext + q.ext + 2 > Wi + 1e-9) continue;
+          var its = itemsOf(r); if (itemsOf(q).some(function (it) { return its.indexOf(it) >= 0; })) continue;
+          placed.push(r); var rd = ready(q); placed.pop(); if (!rd) continue;
+          if (okSide(r, 0) && okSide(q, 1)) { mate = j; break; }
+          if (okSide(r, 1) && okSide(q, 0)) { mate = j; sw = true; break; }
+        }
+      }
+      if (mate >= 0) {
+        var q2 = left.splice(mate, 1)[0], L = sw ? q2 : r, R = sw ? r : q2;
+        itemsOf(L).forEach(function (it) { side[it] = 0; }); itemsOf(R).forEach(function (it) { side[it] = 1; });
+        L.half = 0; R.half = 1; bands.push([L, R]); placed.push(r, q2);
+      } else { r.half = -1; bands.push([r]); placed.push(r); }
+    }
+    var y = 0, lanes = [];
+    bands.forEach(function (bd) {
+      var dep = 0;
+      bd.forEach(function (r) {
+        r.y = y; r.yM = y + r.nI * LANE; dep = Math.max(dep, r.depth);
+        r.inY = []; r.outY = [];
+        for (var k = 0; k < r.nI; k++) { r.inY.push(r.yM - (k + 0.5) * LANE); lanes.push({ item: r.ins[k].item, y: r.inY[k], kind: 'in', row: r, k: k, rate: r.ins[k].rate }); }
+        for (k = 0; k < r.nO; k++) { r.outY.push(r.yM + r.l + (k + 0.5) * LANE); lanes.push({ item: r.outs[k].item, y: r.outY[k], kind: 'out', row: r, k: k, rate: r.outs[k].rate }); }
+      });
+      y += dep;
+    });
+    var h = y, info = {};
+    lanes.forEach(function (ln) {
+      var I0 = info[ln.item] = info[ln.item] || { item: ln.item, ys: [], lanes: [], prod: 0, cons: 0 };
+      I0.lanes.push(ln); I0.ys.push(ln.y); if (ln.kind === 'out') I0.prod += ln.rate; else I0.cons += ln.rate;
+    });
+    // items that only pass through this strip
+    Object.keys(edge).forEach(function (k) { if (!info[k] && edge[k].s && edge[k].e) info[k] = { item: k, ys: [], lanes: [], prod: 0, cons: 0, pass: true }; });
+    var items = Object.keys(info).map(function (k) { var I1 = info[k], ed = edge[k] || {};
+      I1.se = !!ed.s; I1.ee = !!ed.e; I1.pref = ed.pref;
+      I1.y0 = I1.se ? -10 : Math.min.apply(null, I1.ys); I1.y1 = I1.ee ? 1e9 : Math.max.apply(null, I1.ys);
+      return I1; });
+    items.sort(function (a, b) { return a.y0 - b.y0 || a.y1 - b.y1; });
+    var slots = [[], []];
+    items.forEach(function (I2) {
+      var cand = side[I2.item] !== undefined ? [side[I2.item]] : [0, 1];
+      var pick = null;
+      cand.forEach(function (sd) {
+        var si = slots[sd].findIndex(function (end) { return end < I2.y0 - 4 + 1e-6; });
+        if (si < 0) si = slots[sd].length;
+        var cost = si * 10 + (si === slots[sd].length ? 5 : 0) + (I2.pref !== undefined && I2.pref !== sd ? 12 : 0);
+        if (!pick || cost < pick.cost) pick = { sd: sd, si: si, cost: cost };
+      });
+      I2.side = pick.sd; I2.slot = pick.si; slots[pick.sd][pick.si] = I2.y1;
+    });
+    function crossings() {
+      var n = 0;
+      items.forEach(function (A) { A.lanes.forEach(function (ln) {
+        items.forEach(function (o) { if (o !== A && o.side === A.side && o.slot < A.slot && ln.y > o.y0 - 1 && ln.y < o.y1 + 1) n++; });
+      }); });
+      return n;
+    }
+    var cx0 = crossings();
+    [0, 1].forEach(function (sd) {
+      var ns = slots[sd].length, improved = true, guard = 0;
+      while (improved && cx0 > 0 && guard++ < 40) {
+        improved = false;
+        for (var a = 0; a < ns; a++) for (var b = a + 1; b < ns; b++) {
+          items.forEach(function (o) { if (o.side === sd) { if (o.slot === a) o.slot = b; else if (o.slot === b) o.slot = a; } });
+          var c1 = crossings();
+          if (c1 < cx0) { cx0 = c1; improved = true; }
+          else items.forEach(function (o) { if (o.side === sd) { if (o.slot === a) o.slot = b; else if (o.slot === b) o.slot = a; } });
+        }
+      }
+    });
+    var gL = slots[0].length * LANE, gR = slots[1].length * LANE, ix0 = gL, ix1 = gL + Wi;
+    items.forEach(function (I3) { I3.X = I3.side === 0 ? ix0 - (I3.slot + 0.5) * LANE : ix1 + (I3.slot + 0.5) * LANE; });
+    var els = [], power = 0, H = 0;
+    rows.forEach(function (r) {
+      var s = r.step; H = Math.max(H, r.h);
+      var x0 = r.half === 0 ? ix0 + r.pl : r.half === 1 ? ix1 - r.pr - r.n * r.w : ix0 + (Wi - r.n * r.w) / 2;
+      r.x0 = x0; var yM = r.yM, rk = r.key;
+      r.ins.forEach(function (x, k) {
+        var cy = r.inY[k], solo = r.n === 1;
+        for (var m = 0; m < r.n; m++) {
+          var px = x0 + m * r.w + portOff(r.w, r.nI, k);
+          if (!solo) els.push({ t: 'split', x: px - 2, y: cy - 2, w: 4, l: 4, item: x.item, step: s.id, lane: 'i' + rk + k });
+          els.push({ t: 'belt', band: 'stub', pts: [[px, solo ? cy : cy + 2], [px, yM]], item: x.item, step: s.id, lane: 'i' + rk + k, rate: x.rate / r.n, bridge: k > 0 });
+        }
+      });
+      r.outs.forEach(function (x, k) {
+        var cy = r.outY[k], solo = r.n === 1;
+        for (var m = 0; m < r.n; m++) {
+          var px = x0 + m * r.w + portOff(r.w, r.nO, k);
+          if (!solo) els.push({ t: 'merge', x: px - 2, y: cy - 2, w: 4, l: 4, item: x.item, step: s.id, lane: 'o' + rk + k });
+          els.push({ t: 'belt', band: 'stub', pts: [[px, yM + r.l], [px, solo ? cy : cy - 2]], item: x.item, step: s.id, lane: 'o' + rk + k, rate: x.rate / r.n, out: true, bridge: k > 0 });
+        }
+      });
+      for (var m = 0; m < r.n; m++) {
+        var idx = r.from + m, c = s.clocks[idx];
+        els.push({ t: 'machine', x: x0 + m * r.w, y: yM, w: r.w, l: r.l, h: r.h, step: s.id, idx: idx, clock: c.clock, fixed: c.fixed, nIn: r.nI, nOut: r.nO, flip: false });
+        power += c.power;
+      }
+    });
+    items.forEach(function (I4) {
+      var X = I4.X, st = firstStepOf(sol, I4.item);
+      var y0 = I4.se ? 0 : I4.y0, y1 = I4.ee ? h : I4.y1;
+      var tot = Math.max(I4.prod, I4.cons, (edge[I4.item] || {}).rate || 0);
+      I4.tot = tot;
+      if (y1 - y0 > 1e-6) els.push({ t: 'belt', band: 'bus', pts: [[X, y0], [X, y1]], item: I4.item, step: st, rate: tot, lane: 'T' + I4.item, tr: true, out: true });
+      var cuts = [y0, y1].concat(I4.lanes.map(function (ln) { return ln.y; })).sort(function (a, b) { return a - b; }), gaps = [];
+      for (var gi = 1; gi < cuts.length; gi++) if (cuts[gi] - cuts[gi - 1] > 5) gaps.push([cuts[gi - 1], cuts[gi]]);
+      gaps.sort(function (a, b) { return (b[1] - b[0]) - (a[1] - a[0]); });
+      gaps.slice(0, Math.max(1, Math.min(3, Math.floor((y1 - y0) / 45)))).forEach(function (g) {
+        els.push({ t: 'tag', x: X, y: (g[0] + g[1]) / 2, gap: g[1] - g[0] - 4, item: I4.item, step: st, vert: true, rate: tot });
+      });
+      I4.lanes.forEach(function (ln) {
+        var r = ln.row, np = ln.kind === 'in' ? r.nI : r.nO, ly = ln.y;
+        var near = r.x0 + portOff(r.w, np, ln.k), far = r.x0 + (r.n - 1) * r.w + portOff(r.w, np, ln.k);
+        var inner = I4.side === 0 ? far : near;
+        var mid = ly > y0 + 1e-6 && ly < y1 - 1e-6;
+        if (mid) els.push({ t: ln.kind === 'in' ? 'split' : 'merge', x: X - 2, y: ly - 2, w: 4, l: 4, item: I4.item, step: st, lane: 'T' + I4.item, tr: true });
+        var cross = items.some(function (o) { if (o === I4 || o.side !== I4.side || o.slot >= I4.slot) return false; return ln.y > o.y0 - 1 && ln.y < o.y1 + 1; });
+        els.push({ t: 'belt', band: ln.kind, pts: [[X, ly], [inner, ly]], item: I4.item, step: r.step.id, lane: (ln.kind === 'in' ? 'i' : 'o') + r.key + ln.k, rate: ln.rate, bridge: cross, tr2: true });
+      });
+    });
+    return { els: els, items: items, w: gL + Wi + gR, h: h, cross: cx0, power: power, H: H };
+  }
+  function firstStepOf(sol, item) {
+    for (var i = 0; i < sol.steps.length; i++) { var s = sol.steps[i]; if (s.outs.concat(s.ins).some(function (o) { return o.item === item; })) return s.id; }
+    return 0;
+  }
+  // K strips side by side, snaking down / up / down; items hand over between neighbouring strips through corridors at the top and bottom edges
+  function flatTry(sol, opts, base, Wi, pair, K) {
+    var rows = [];
+    base.forEach(function (q) {
+      var s = q.s, per = Math.max(1, Math.floor((Wi - q.pl - q.pr + 1e-9) / q.w));
+      for (var i = 0; i < s.count; i += per) {
+        var n = Math.min(per, s.count - i), share = n / s.count;
+        rows.push({ step: s, from: i, n: n, w: q.w, l: q.l, h: q.h, nI: q.nI, nO: q.nO, pl: q.pl, pr: q.pr, depth: q.depth, ext: q.pl + n * q.w + q.pr, key: rows.length,
+          ins: s.ins.map(function (x) { return { item: x.item, rate: x.rate * share }; }),
+          outs: s.outs.map(function (x) { return { item: x.item, rate: x.rate * share }; }) });
+      }
+    });
+    if (K > rows.length) return null;
+    // split rows into K runs of similar depth (pairing halves some bands, so aim by estimated depth)
+    var tot = 0; rows.forEach(function (r) { tot += r.depth * (pair && r.ext * 2 + 2 <= Wi ? 0.6 : 1); });
+    var groups = [[]], acc = 0, target = tot / K;
+    rows.forEach(function (r) {
+      var d = r.depth * (pair && r.ext * 2 + 2 <= Wi ? 0.6 : 1);
+      if (groups.length < K && groups[groups.length - 1].length && acc + d / 2 > target * groups.length) groups.push([]);
+      groups[groups.length - 1].push(r); acc += d;
+    });
+    if (groups.length !== K) return null;
+    var gi = {}; // item -> list of strip indices
+    groups.forEach(function (g, k) { g.forEach(function (r) { r.ins.concat(r.outs).forEach(function (x) { gi[x.item] = gi[x.item] || {}; gi[x.item][k] = 1; }); }); });
+    var edges = groups.map(function () { return {}; }), hand = []; // hand: {item, a, b} between strip a and a+1
+    Object.keys(gi).forEach(function (it) {
+      var ks = Object.keys(gi[it]).map(Number).sort(function (a, b) { return a - b; });
+      var raw = !!sol.inputs[it], outp = !!sol.outputs[it], k0 = ks[0], k1 = ks[ks.length - 1];
+      if (raw) { ks.forEach(function (k) { edges[k][it] = { s: true, rate: 0, raw: true }; }); }
+      else {
+        for (var k = k0; k <= k1; k++) {
+          edges[k][it] = { s: k > k0, e: k < k1, rate: 0 };
+          if (k < k1) { hand.push({ item: it, a: k }); edges[k][it].pref = 1; }
+          if (k > k0) edges[k][it].pref = 0;
+        }
+      }
+      if (outp) { edges[k1][it] = edges[k1][it] || {}; edges[k1][it].e = true; edges[k1][it].out = true; }
+    });
+    var strips = groups.map(function (g, k) { return stripLayout(sol, g, Wi, pair, edges[k]); });
+    var H = 0, cross = 0; strips.forEach(function (st) { H = Math.max(H, st.h); cross += st.cross; });
+    // corridor lanes at each edge: bottom joins strip a (down) and a+1 (up) when a is even, top otherwise
+    function X(k, it) { var I = strips[k].items.filter(function (o) { return o.item === it; })[0]; return I ? I.X + strips[k].ox : null; }
+    var sx = WALL; strips.forEach(function (st) { st.ox = sx; sx += st.w + 2; }); var Wm0 = sx - 2 + WALL;
+    var nTop = 0, nBot = 0, corr = [];
+    for (var a = 0; a < K - 1; a++) {
+      var hs = hand.filter(function (hd) { return hd.a === a; }).map(function (hd) { return { item: hd.item, xa: X(a, hd.item), xb: X(a + 1, hd.item), a: a, bottom: a % 2 === 0 }; });
+      hs.sort(function (p, q) { return Math.abs(p.xb - p.xa) - Math.abs(q.xb - q.xa); });
+      hs.forEach(function (c, j) { c.j = j; corr.push(c); });
+      if (hs.length) { if (a % 2 === 0) nBot = Math.max(nBot, hs.length); else nTop = Math.max(nTop, hs.length); }
+    }
+    var mT = WALL + 3 + nTop * LANE, mB = WALL + 3 + nBot * LANE, Lm0 = mT + H + mB;
+    var fW = Math.max(1, Math.ceil(Wm0 / 8 - 1e-9)), fL = Math.max(1, Math.ceil(Lm0 / 8 - 1e-9));
+    var Wm = fW * 8, Lm = fL * 8, ox = (Wm - Wm0) / 2, oy = (Lm - Lm0) / 2;
+    var top = oy + mT, bot = oy + mT + H;
+    var f = { els: [], issues: [], power: 0, lifts: [], rows: rows, H: 0, raised: false, flat: true, strips: K };
+    strips.forEach(function (st, k) {
+      var up = k % 2 === 1, dx = ox + st.ox;
+      var Y = function (y) { return up ? bot - y : top + y; };
+      f.power += st.power; f.H = Math.max(f.H, st.H);
+      st.els.forEach(function (e) {
+        e.sface = up ? 'up' : 'down';
+        if (e.t === 'belt') { e.pts = e.pts.map(function (p) { return [p[0] + dx, Y(p[1])]; }); }
+        else if (e.t === 'tag') { e.x += dx; e.y = Y(e.y); }
+        else { e.x += dx; var y1 = Y(e.y), y2 = Y(e.y + e.l); e.y = Math.min(y1, y2); if (e.t === 'machine') e.flip = up; }
+        f.els.push(e);
+      });
+      // stretch buses that run to an edge: strip ends meet the corridor/edge zone
+      st.items.forEach(function (I) {
+        var Xg = I.X + dx, ed = (strips[k] && I) ? I : null, st0 = firstStepOf(sol, I.item);
+        var startEdge = up ? bot : top, endEdge = up ? top : bot, sEnd = Y(st.h), outer = function (yy) { return yy === top ? oy + WALL : Lm - oy - WALL; };
+        if (I.se) {
+          var e0 = edges[k][I.item] || {}, cS = corr.filter(function (c) { return c.item === I.item && c.a === k - 1; })[0];
+          var yS = e0.raw ? outer(startEdge) : (startEdge === top ? top - 3 - (cS.j + 0.5) * LANE : bot + 3 + (cS.j + 0.5) * LANE);
+          f.els.push({ t: 'belt', band: 'bus', pts: [[Xg, yS], [Xg, startEdge]], item: I.item, step: st0, rate: I.tot, lane: 'T' + I.item, tr: true, out: true, sface: up ? 'up' : 'down', edgeRun: true });
+          if (e0.raw) f.els.push({ t: 'io', dir: 'in', x: Xg, y: startEdge === top ? oy : Lm - oy, item: I.item, step: st0, rate: I.tot, sface: up ? 'up' : 'down' });
+        }
+        if (I.ee) {
+          var e1 = edges[k][I.item] || {}, cE = corr.filter(function (c) { return c.item === I.item && c.a === k; })[0];
+          var yE = cE ? (endEdge === top ? top - 3 - (cE.j + 0.5) * LANE : bot + 3 + (cE.j + 0.5) * LANE) : outer(endEdge);
+          f.els.push({ t: 'belt', band: 'bus', pts: [[Xg, sEnd], [Xg, yE]], item: I.item, step: st0, rate: I.tot, lane: 'T' + I.item, tr: true, out: true, sface: up ? 'up' : 'down', edgeRun: true });
+          if (!cE) f.els.push({ t: 'io', dir: 'out', x: Xg, y: endEdge === top ? oy : Lm - oy, item: I.item, step: st0, rate: sol.outputs[I.item] || I.tot, sface: up ? 'up' : 'down' });
+        }
+      });
+    });
+    corr.forEach(function (c) {
+      var yc = c.bottom ? bot + 3 + (c.j + 0.5) * LANE : top - 3 - (c.j + 0.5) * LANE;
+      var A = c.xa + ox, Bx = c.xb + ox;
+      f.els.push({ t: 'belt', band: 'bus', pts: [[A, yc], [Bx, yc]], item: c.item, step: firstStepOf(sol, c.item), rate: 0, lane: 'T' + c.item, tr: true, out: true, corridor: true, sface: 'down' });
+    });
+    // rates on corridors + bridges where an edge run crosses a corridor
+    var runs = f.els.filter(function (e) { return e.edgeRun; });
+    f.els.forEach(function (e) {
+      if (!e.corridor) return;
+      var r0 = runs.filter(function (q) { return q.item === e.item; })[0]; e.rate = r0 ? r0.rate : 0;
+      var y = e.pts[0][1], xa = Math.min(e.pts[0][0], e.pts[1][0]), xb = Math.max(e.pts[0][0], e.pts[1][0]);
+      runs.forEach(function (q) {
+        if (q.item === e.item) return;
+        var qx = q.pts[0][0], qa = Math.min(q.pts[0][1], q.pts[1][1]), qb = Math.max(q.pts[0][1], q.pts[1][1]);
+        if (qx > xa + 0.5 && qx < xb - 0.5 && y > qa + 0.5 && y < qb - 0.5) { q.bridge = true; cross++; }
+      });
+    });
+    return { floor: f, Wm: Wm, Lm: Lm, Wm0: Wm0, Lm0: Lm0, fW: fW, fL: fL, cross: cross, K: K };
+  }
   // smallest footing (never smaller than the current one) that stacks the build in at most maxF floors
   function suggestFootprint(sol, opts, maxF) {
     var c = [];
@@ -1097,12 +1473,14 @@ var CORE = (function () {
   function connected(belt, o) {
     if (o.t === 'machine') return belt.band === 'stub' && o.step === belt.step;
     if (o.item !== belt.item) return false;
+    if (o.tr || belt.tr) return true;            // flat-mode bus junctions
     if (o.t === 'lift') return true;              // a belt meets lifts of its own item in the column
     return o.lane === belt.lane;
   }
   function validate(f, Wm, Lm) {
-    var solid = f.els.filter(function (e) { return e.t !== 'belt'; });
+    var solid = f.els.filter(function (e) { return e.t !== 'belt' && e.t !== 'io' && e.t !== 'tag'; });
     var belts = f.els.filter(function (e) { return e.t === 'belt'; });
+    f.els = f.els; // io/tag are labels only
     function name(e) { return e.t === 'machine' ? 'machine' : e.t === 'lift' ? iname(e.item) + ' lift' : e.t === 'split' ? iname(e.item) + ' splitter' : iname(e.item) + ' merger'; }
     solid.forEach(function (e) {
       if (e.x < WALL - 1e-6 || e.y < WALL - 1e-6 || e.x + e.w > Wm - WALL + 1e-6 || e.y + e.l > Lm - WALL + 1e-6) { f.issues.push(name(e) + ' hits the wall'); e.bad = true; }
@@ -1127,8 +1505,8 @@ var CORE = (function () {
   function fmt(n) { return (Math.round(n * 100) / 100).toString(); }
 
   return { D: D, R: R, I: I, B: B, RAW: RAW, BY_ID: BY_ID, SHORT: SHORT, SLOOP_SLOTS: SLOOP_SLOTS, BELTS: BELTS, PIPES: PIPES,
-    TIER_SPEED: TIER_SPEED, iname: iname, isFluid: isFluid, producible: producible, recipesFor: recipesFor,
-    recipeOf: recipeOf, isInput: isInput, solve: solve, layout: layout, suggestFootprint: suggestFootprint, perMin: perMin, basePower: basePower, fmt: fmt };
+    TIER_SPEED: TIER_SPEED, iname: iname, isFluid: isFluid, producible: producible, recipesFor: recipesFor, PRODUCERS: PRODUCERS,
+    recipeOf: recipeOf, isInput: isInput, solve: solve, layout: layout, layoutFlat: layoutFlat, validate: validate, suggestFootprint: suggestFootprint, perMin: perMin, basePower: basePower, fmt: fmt };
 })();
 if (typeof module !== 'undefined') module.exports = CORE;
 
@@ -1138,11 +1516,60 @@ if (typeof module !== 'undefined') module.exports = CORE;
 (function () {
   var C = CORE, $ = function (s) { return document.querySelector(s); };
   var state = {
-    targets: [{ item: '', rate: 10 }], allowAlt: false, recipe: {}, imports: {},
+    targets: [{ item: '', rate: 10 }], allowAlt: false, recipe: {}, owned: {}, imports: {},
     ie: false, tiers: {}, ieLinear: true, clockMode: 'even', groups: {}, overrides: {},
-    W: 3, L: 4, maxF: 0, H: 12, autoRaise: false, oreTop: false, belt: 3, pipe: 1, walls: true, share: true
+    W: 3, L: 4, maxF: 0, H: 12, autoRaise: false, oreTop: false, belt: 3, pipe: 1, walls: true, share: true, mode: 'tower', flow: 'down'
   };
   var sol, lay, PX = 12;
+  // alternate recipe choices are remembered on this device between visits
+  var RKEY = 'vertifactory.recipes.v1';
+  try { var saved = JSON.parse(localStorage.getItem(RKEY) || 'null'); if (saved) { if (saved.recipe) state.recipe = saved.recipe; if (saved.owned) state.owned = saved.owned; } } catch (er) {}
+  function saveRecipes() { try { localStorage.setItem(RKEY, JSON.stringify({ recipe: state.recipe, owned: state.owned })); } catch (er) {} }
+  // the recipes a dropdown offers: standard ones, the player's unlocked alternates, and whatever is picked now
+  function recipeChoices(item, curId) {
+    return C.recipesFor(item, true);
+  }
+  function recipeLabel(r) { return (r.alt ? (state.owned[r.id] ? '★ ' : '☆ ') : '') + r.name.replace('Alternate: ', 'Alt: '); }
+  // picking an alternate from a dropdown also ticks it in My alternates
+  function pickRecipe(item, id) { state.recipe[item] = id; var r = C.BY_ID[id]; if (r && r.alt) state.owned[id] = 1; updAltBtn(); }
+  function ownedCount() { return Object.keys(state.owned).filter(function (k) { return state.owned[k]; }).length; }
+  function altWindow() {
+    var alts = C.R.filter(function (r) { return r.alt; });
+    var groups = {};
+    alts.forEach(function (r) { var k = r.o[0][0]; (groups[k] = groups[k] || []).push(r); });
+    var keys = Object.keys(groups).sort(function (a, b) { return C.iname(a).localeCompare(C.iname(b)); });
+    var w = $('#altwin');
+    function body(q) {
+      q = (q || '').trim().toLowerCase();
+      return keys.map(function (k) {
+        var rs = groups[k].filter(function (r) { return !q || r.name.toLowerCase().indexOf(q) >= 0 || C.iname(k).toLowerCase().indexOf(q) >= 0; });
+        if (!rs.length) return '';
+        return '<div class="ag"><div class="agh">' + glyph(k) + esc(C.iname(k)) + '</div>' + rs.map(function (r) {
+          return '<label class="ck ar"><input type="checkbox" data-r="' + r.id + '"' + (state.owned[r.id] ? ' checked' : '') + '><span><b>' + esc(r.name.replace('Alternate: ', '')) + '</b><small>' + r.i.map(function (x) { return esc(C.iname(x[0])); }).join(' + ') + ' · ' + esc(C.B[r.m] ? C.B[r.m].n : '') + '</small></span></label>';
+        }).join('') + '</div>';
+      }).join('') || '<p class="hint">No alternates match.</p>';
+    }
+    w.innerHTML = '<div class="ph"><div><b>My alternate recipes</b><div class="ps">Tick every alternate you have unlocked. They are used automatically in every plan and saved on this device.</div></div><button class="x" id="aclose">×</button></div>' +
+      '<div class="atools"><input type="search" id="aq" placeholder="Search recipes or items"><button class="btn ghostb" id="anone">Clear all</button><span id="acnt"></span></div><div id="alist">' + body('') + '</div>';
+    function cnt() { $('#acnt').textContent = ownedCount() + ' of ' + alts.length + ' unlocked'; updAltBtn(); }
+    cnt();
+    $('#aq').oninput = function () { $('#alist').innerHTML = body(this.value); };
+    $('#alist').onchange = function (ev) {
+      var id = ev.target.getAttribute('data-r'); if (!id) return;
+      if (ev.target.checked) state.owned[id] = 1; else { delete state.owned[id]; Object.keys(state.recipe).forEach(function (k) { if (state.recipe[k] === id) delete state.recipe[k]; }); }
+      cnt(); saveRecipes(); altDirty = true;
+    };
+    $('#anone').onclick = function () { if (!ownedCount() || !confirm('Untick every alternate?')) return; Object.keys(state.recipe).forEach(function (k) { if (C.BY_ID[state.recipe[k]] && C.BY_ID[state.recipe[k]].alt) delete state.recipe[k]; }); state.owned = {}; saveRecipes(); altDirty = true; $('#alist').innerHTML = body($('#aq').value); cnt(); };
+    $('#aclose').onclick = closeAlt;
+    w.classList.add('show'); $('#scrim').classList.add('show');
+  }
+  var altDirty = false;
+  function closeAlt() {
+    $('#altwin').classList.remove('show'); $('#scrim').classList.remove('show');
+    updAltBtn();
+    if (altDirty) { altDirty = false; if (state.targets.some(function (t) { return t.item; })) run(); }
+  }
+  function updAltBtn() { var b = $('#altbtn'); if (b) b.textContent = 'My alternates (' + ownedCount() + ')'; }
   var MACH = Object.keys(C.B);
   var prodList = C.producible();
 
@@ -1163,6 +1590,7 @@ if (typeof module !== 'undefined') module.exports = CORE;
     var fl = C.isFluid(k);
     return '<span class="gl' + (fl ? ' fl' : '') + '" style="--h:' + hue(k) + '">' + initials(k) + '</span>';
   }
+  function icol(k) { return 'hsl(' + hue(k) + ',85%,62%)'; }
   function cls(k) { return k.replace(/[^A-Za-z0-9]/g, ''); }
 
   // ---------- controls ----------
@@ -1173,9 +1601,12 @@ if (typeof module !== 'undefined') module.exports = CORE;
     renderTargets();
     bindNum('#fw', 'W'); bindNum('#fl', 'L');
     var fm = $('#fmax'); fm.value = state.maxF || ''; fm.onchange = function () { state.maxF = Math.max(0, Math.min(99, Math.floor(+this.value) || 0)); this.value = state.maxF || ''; run(); };
+    $('#mTower').onclick = function () { setMode('tower'); }; $('#mFlat').onclick = function () { setMode('flat'); };
+    $('#flow').value = state.flow; $('#flow').onchange = function () { state.flow = this.value; run(); };
+    applyMode();
     $('#belt').value = state.belt; $('#belt').onchange = function () { state.belt = +this.value; run(); };
     $('#pipe').value = state.pipe; $('#pipe').onchange = function () { state.pipe = +this.value; run(); };
-    bindChk('#alt', 'allowAlt'); bindChk('#ie', 'ie'); bindChk('#ielin', 'ieLinear');
+    $('#altbtn').onclick = altWindow; updAltBtn(); bindChk('#ie', 'ie'); bindChk('#ielin', 'ieLinear');
     bindChk('#oretop', 'oreTop'); bindChk('#walls', 'walls'); bindChk('#share', 'share');
     $('#clock').value = state.clockMode; $('#clock').onchange = function () { state.clockMode = this.value; run(); };
     $('#addT').onclick = function () { state.targets.push({ item: '', rate: 10 }); renderTargets(); };
@@ -1183,6 +1614,16 @@ if (typeof module !== 'undefined') module.exports = CORE;
     $('#impf').onchange = importPlan; $('#svg').onclick = exportSVG;
     $('#drawer').onclick = function () { document.body.classList.toggle('open'); };
     $('#reset').onclick = function () { state.recipe = {}; state.groups = {}; state.overrides = {}; state.imports = {}; run(); };
+  }
+  function setMode(m) { if (state.mode === m) return; state.mode = m; applyMode(); run(); }
+  function applyMode() {
+    var flat = state.mode === 'flat';
+    $('#mTower').classList.toggle('on', !flat); $('#mFlat').classList.toggle('on', flat);
+    $('#flowbox').style.display = flat ? '' : 'none';
+    $('#footbox').style.display = flat ? 'none' : ''; $('#maxfbox').style.display = flat ? 'none' : '';
+    $('#h1t').innerHTML = flat ? 'Floor settings' : 'Foundation footing <small>(foundations)</small>';
+    $('#step1').textContent = flat ? 'Pick Single floor: the tool sizes the platform for you.' : 'Choose your desired foundation footing.';
+    var ot = $('#oretop'); if (ot) ot.closest('label').style.display = flat ? 'none' : '';
   }
   function bindNum(sel, key) { var e = $(sel); e.value = state[key]; e.onchange = function () { state[key] = Math.max(1, Math.min(20, +this.value || 1)); this.value = state[key]; run(); }; }
   function bindChk(sel, key) { var e = $(sel); e.checked = !!state[key]; e.onchange = function () { state[key] = this.checked; run(); }; }
@@ -1207,14 +1648,14 @@ if (typeof module !== 'undefined') module.exports = CORE;
     sol.steps.forEach(function (s) { items[s.item] = s; });
     Object.keys(state.imports).forEach(function (k) { if (state.imports[k]) items[k] = items[k] || null; });
     Object.keys(items).sort(function (a, b) { return C.iname(a).localeCompare(C.iname(b)); }).forEach(function (k) {
-      var opts = C.recipesFor(k, true);
       var cur = C.recipeOf(state, k);
+      var opts = recipeChoices(k, cur && cur.id);
       var sel = el('select', {});
       opts.forEach(function (r) {
-        var o = el('option', { value: r.id }, [(r.alt ? '★ ' : '') + r.name.replace('Alternate: ', 'Alt: ')]);
+        var o = el('option', { value: r.id }, [recipeLabel(r)]);
         if (cur && r.id === cur.id) o.selected = true; sel.appendChild(o);
       });
-      sel.onchange = function () { state.recipe[k] = this.value; delete state.overrides[k]; run(); };
+      sel.onchange = function () { pickRecipe(k, this.value); delete state.overrides[k]; run(); };
       var imp = el('input', { type: 'checkbox', title: 'Import from outside instead of producing' });
       imp.checked = !!state.imports[k]; imp.onchange = function () { state.imports[k] = this.checked; run(); };
       box.appendChild(el('div', { class: 'rrow' }, [el('div', { class: 'rn', html: glyph(k) + esc(C.iname(k)) }), sel,
@@ -1243,7 +1684,7 @@ if (typeof module !== 'undefined') module.exports = CORE;
     var h = lay.floors.reduce(function (a, f) { return a + f.H; }, 0);
     var html = '<div class="kpis"><div><b>' + f1(sol.power) + '</b><span>MW</span></div><div><b>' +
       sol.steps.reduce(function (a, s) { return a + s.count; }, 0) + '</b><span>machines</span></div><div><b>' + lay.floors.length +
-      '</b><span>floors</span></div></div>';
+      '</b><span>' + (lay.floors.length === 1 ? 'floor' : 'floors') + '</span></div></div>';
     html += '<div class="sumrow"><h4>In</h4>' + Object.keys(sol.inputs).map(function (k) { return '<span class="chip">' + glyph(k) + f2(sol.inputs[k]) + ' ' + esc(C.iname(k)) + '</span>'; }).join('') + '</div>';
     html += '<div class="sumrow"><h4>Out</h4>' + Object.keys(sol.outputs).map(function (k) { return '<span class="chip">' + glyph(k) + f2(sol.outputs[k]) + ' ' + esc(C.iname(k)) + '</span>'; }).join('') + '</div>';
     html += '<div class="sumrow"><h4>Build</h4>' + Object.keys(mach).map(function (k) { return '<span class="chip">' + mach[k] + '× ' + esc(k) + '</span>'; }).join('') + '</div>';
@@ -1285,7 +1726,18 @@ if (typeof module !== 'undefined') module.exports = CORE;
       }
       return out;
     }
-    g += ports(e.nIn, !e.flip, 'I') + ports(e.nOut, !!e.flip, 'O');
+    function portsH(n, leftSide, sym) {
+      var out = '';
+      for (var k = 0; k < n; k++) {
+        var sp = Math.min(3, e.l / Math.max(n, 1)), py = y + (e.l / 2 + (k - (n - 1) / 2) * sp) * PX;
+        var px = leftSide ? x - 0.3 * PX : x + w - 1.3 * PX;
+        out += '<rect class="port ' + (sym === 'I' ? 'pin' : 'pout') + '" x="' + px + '" y="' + (py - 0.9 * PX) + '" width="' + 1.6 * PX + '" height="' + 1.8 * PX + '" rx="2"/>';
+        out += '<text class="psym" x="' + (px + 0.8 * PX) + '" y="' + py + '">' + sym + '</text>';
+      }
+      return out;
+    }
+    if (e.face === 'right' || e.face === 'left') g += portsH(e.nIn, e.face === 'right', 'I') + portsH(e.nOut, e.face === 'left', 'O');
+    else g += ports(e.nIn, !e.flip, 'I') + ports(e.nOut, !!e.flip, 'O');
     g += '<circle class="led" cx="' + (x + w - 1.2 * PX) + '" cy="' + (y + (e.flip ? l - 1.4 * PX : 1.4 * PX)) + '" r="' + 0.45 * PX + '"/>';
     if (!ghost) {
       var bw = Math.max(44, 4.4 * PX), bh = 1.9 * PX;
@@ -1308,7 +1760,8 @@ if (typeof module !== 'undefined') module.exports = CORE;
     if (e.t === 'machine') return machineSVG(e, s, ghost);
     if (e.t === 'belt') {
       var d = 'M' + e.pts.map(function (p) { return (p[0] * PX).toFixed(1) + ' ' + (p[1] * PX).toFixed(1); }).join(' L');
-      var role = e.band === 'in' ? ' in-' + it : e.band === 'out' ? ' out-' + it : (e.out ? ' out-' + it : ' in-' + it);
+      var role = e.band === 'bus' ? ' in-' + it + ' out-' + it : e.band === 'in' ? ' in-' + it : e.band === 'out' ? ' out-' + it : (e.out ? ' out-' + it : ' in-' + it);
+      if (e.tr || e.tr2) return '<g class="el beltg' + common + role + '"' + dataI + '><path class="belt' + (fl ? ' pipe' : '') + (e.bridge ? ' bridge' : '') + (e.bad ? ' bad' : '') + (e.pct > 1 ? ' over' : '') + '" d="' + d + '"/><path class="stripe" style="stroke:' + icol(e.item) + '" d="' + d + '"/></g>';
       return '<path class="el belt' + (fl ? ' pipe' : '') + (e.bridge ? ' bridge' : '') + (e.bad ? ' bad' : '') + common + role + (e.pct > 1 ? ' over' : '') + '"' + dataI + ' d="' + d + '"/>';
     }
     if (e.t === 'split' || e.t === 'merge') {
@@ -1317,6 +1770,24 @@ if (typeof module !== 'undefined') module.exports = CORE;
       return '<g class="el ' + e.t + common + (e.t === 'merge' ? ' out-' + it : ' in-' + it) + (e.bad ? ' bad' : '') + '"' + dataI + '>' +
         '<polygon class="ring" points="' + octo(cx, cy, 1.95 * PX) + '"/><polygon class="core" points="' + octo(cx, cy, 1.25 * PX) + '"/>' +
         '<circle class="hub" cx="' + cx + '" cy="' + cy + '" r="' + 0.7 * PX + '"/></g>';
+    }
+    if (e.t === 'io') {
+      var ix = e.x * PX, iy = e.y * PX, F = e.face || 'down', dv = e.dir === 'in' ? 1 : -1, ax = 0, ay = 0;
+      if (F === 'down') ay = 1; else if (F === 'up') ay = -1; else if (F === 'right') ax = 1; else ax = -1;
+      // arrow points along the flow: into the floor for inputs, away from it for outputs
+      var ox2 = ix - ax * dv * 12, oy2 = iy - ay * dv * 12, sx = ax * 7, sy = ay * 7;
+      var tri = (ix + (e.dir === 'in' ? 0 : ax * 18) + sx).toFixed(1) + ',' + (iy + (e.dir === 'in' ? 0 : ay * 18) + sy).toFixed(1) + ' ' +
+        (ix + (e.dir === 'in' ? 0 : ax * 18) - sx + ay * 7).toFixed(1) + ',' + (iy + (e.dir === 'in' ? 0 : ay * 18) - sy + ax * 7).toFixed(1) + ' ' +
+        (ix + (e.dir === 'in' ? 0 : ax * 18) - sx - ay * 7).toFixed(1) + ',' + (iy + (e.dir === 'in' ? 0 : ay * 18) - sy - ax * 7).toFixed(1);
+      var lx = ix - ax * (e.dir === 'in' ? 22 : -34), ly = iy - ay * (e.dir === 'in' ? 22 : -34);
+      if (ax) { lx = ix + ax * (e.dir === 'in' ? -7 : 11); ly = iy - 14; }
+      return '<g class="el io' + common + '"' + dataI + '><polygon class="ioa ' + e.dir + '" points="' + tri + '"/><text class="iot" x="' + lx.toFixed(1) + '" y="' + (ly + 4).toFixed(1) + '">' + (e.dir === 'in' ? 'IN ' : 'OUT ') + esc(initials(e.item)) + '</text></g>';
+    }
+    if (e.t === 'tag') {
+      var full = C.iname(e.item) + ' · ' + f2(e.rate) + (fl ? ' m³' : '') + '/min', txt = full.length * 0.52 < e.gap ? full : C.iname(e.item).length * 0.52 < e.gap ? C.iname(e.item) : initials(e.item);
+      var tw = Math.max(18, txt.length * 6.3 + 10), th = 15, tx = e.x * PX, ty = e.y * PX;
+      var tr = e.vert ? ' transform="rotate(-90 ' + tx.toFixed(1) + ' ' + ty.toFixed(1) + ')"' : '';
+      return '<g class="el tag' + common + ' in-' + it + ' out-' + it + '"' + dataI + tr + '><rect x="' + (tx - tw / 2).toFixed(1) + '" y="' + (ty - th / 2).toFixed(1) + '" width="' + tw.toFixed(1) + '" height="' + th + '" rx="3" style="fill:' + icol(e.item) + '"/><text x="' + tx.toFixed(1) + '" y="' + (ty + 4).toFixed(1) + '">' + esc(txt) + '</text></g>';
     }
     if (e.t === 'lift') {
       var x = e.x * PX, y = e.y * PX, w = e.w * PX;
@@ -1331,10 +1802,11 @@ if (typeof module !== 'undefined') module.exports = CORE;
     return '';
   }
   function floorSVG(f, fi) {
-    var Wm = lay.Wm, Lm = lay.Lm, w = Wm * PX, h = Lm * PX, pad = 14;
-    var out = '<svg class="floor" viewBox="' + (-pad) + ' ' + (-pad) + ' ' + (w + 2 * pad) + ' ' + (h + 2 * pad) + '" data-floor="' + fi + '" xmlns="http://www.w3.org/2000/svg">';
+    var Wm = lay.Wm, Lm = lay.Lm, w = Wm * PX, h = Lm * PX, pad = lay.flat ? 44 : 14;
+    var out = '<svg class="floor' + (lay.flat ? ' flatsvg' : '') + '" viewBox="' + (-pad) + ' ' + (-pad) + ' ' + (w + 2 * pad) + ' ' + (h + 2 * pad) + '" data-floor="' + fi + '" xmlns="http://www.w3.org/2000/svg">';
     // foundations
-    for (var i = 0; i < state.W; i++) for (var j = 0; j < state.L; j++) {
+    var FW = lay.flat ? lay.fW : state.W, FL = lay.flat ? lay.fL : state.L;
+    for (var i = 0; i < FW; i++) for (var j = 0; j < FL; j++) {
       out += '<rect class="fnd" x="' + (i * 8 * PX + 1.5) + '" y="' + (j * 8 * PX + 1.5) + '" width="' + (8 * PX - 3) + '" height="' + (8 * PX - 3) + '" rx="5"/>';
       out += '<rect class="fndi" x="' + (i * 8 * PX + 0.9 * PX) + '" y="' + (j * 8 * PX + 0.9 * PX) + '" width="' + (6.2 * PX) + '" height="' + (6.2 * PX) + '" rx="3"/>';
     }
@@ -1346,8 +1818,9 @@ if (typeof module !== 'undefined') module.exports = CORE;
       below.els.forEach(function (e) { if (e.t !== 'belt' || e.band !== 'stub') out += elSVG(e, sol, true); });
       out += '</g>';
     }
-    var order = { belt: 0, split: 1, merge: 1, lift: 2, machine: 3 };
-    f.els.slice().sort(function (a, b) { return (order[a.t] + (a.bridge ? 0.5 : 0)) - (order[b.t] + (b.bridge ? 0.5 : 0)); }).forEach(function (e) { out += elSVG(e, sol, false); });
+    var order = { belt: 0, split: 1, merge: 1, lift: 2, machine: 3, tag: 4, io: 4 };
+    var EI = new Map(); f.els.forEach(function (e, k) { EI.set(e, k); });
+    f.els.slice().sort(function (a, b) { return (order[a.t] + (a.bridge ? 0.5 : 0) - (a.band === 'bus' ? 0.2 : 0)) - (order[b.t] + (b.bridge ? 0.5 : 0) - (b.band === 'bus' ? 0.2 : 0)); }).forEach(function (e) { out += lay.flat ? '<g data-ei="' + EI.get(e) + '">' + elSVG(e, sol, false) + '</g>' : elSVG(e, sol, false); });
     return out + '</svg>';
   }
   function liftLegend(f) {
@@ -1360,7 +1833,7 @@ if (typeof module !== 'undefined') module.exports = CORE;
     var box = $('#floors'); box.innerHTML = '';
     if (lay.fail.length) {
       var rf = lay.routeFail; box.innerHTML = '<div class="nofit"><h2>⚠ Factory will not fit inside these parameters</h2><ul>' + lay.fail.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') +
-        '</ul><p>' + (rf ? 'The conveyor lifts need more room: try a wider or deeper footing, or split the build into two towers.' : 'Try at least <b>' + Math.max(state.W, lay.need.W) + ' × ' + Math.max(state.L, lay.need.L) + ' foundations</b>' + '.') + ' Nothing is drawn until every floor fits with walls and no overlaps.</p></div>';
+        '</ul><p>' + (lay.flat ? 'Try different recipes or faster machines.' : rf ? 'The conveyor lifts need more room: try a wider or deeper footing, or split the build into two towers.' : 'Try at least <b>' + Math.max(state.W, lay.need.W) + ' × ' + Math.max(state.L, lay.need.L) + ' foundations</b>' + '.') + ' Nothing is drawn until every floor fits with walls and no overlaps.</p></div>';
       return;
     }
     if (lay.over) {
@@ -1377,6 +1850,13 @@ if (typeof module !== 'undefined') module.exports = CORE;
       var ok = !f.issues.length;
       var badge = ok ? '<span class="ok">Fits with walls ✓</span>' : '<span class="no" title="' + esc(f.issues.join('\n')) + '">✕ ' + esc(f.issues[0]) + (f.issues.length > 1 ? ' +' + (f.issues.length - 1) : '') + '</span>';
       var card = el('div', { class: 'card' + (ok ? '' : ' hasbad') });
+      if (lay.flat) {
+        card.className += ' flatcard';
+        var its = {}; f.els.forEach(function (e) { if (e.t === 'belt' && e.band === 'bus') its[e.item] = e; });
+        var leg = '<div class="blg">' + Object.keys(its).map(function (k) { var e = its[k], io = sol.inputs[k] ? 'IN' : sol.outputs[k] ? 'OUT' : ''; return '<span class="bl"><i style="background:' + icol(k) + '"></i>' + (io ? '<em>' + io + '</em>' : '') + esc(C.iname(k)) + ' <b>' + f2(e.rate) + (C.isFluid(k) ? ' m³' : '') + '/min</b></span>'; }).join('') + '</div>';
+        card.innerHTML = '<div class="ch"><b>Single floor · ' + lay.fW + ' × ' + lay.fL + ' foundations</b><span class="pw">' + f1(f.power) + ' MW · ' + f1(lay.Wm0) + ' × ' + f1(lay.Lm0) + ' m · tallest machine ' + f.H + ' m</span></div><div class="cw">' + esc(what) + '</div><div class="zbar"><button type="button" data-z="-">−</button><span class="zv"></span><button type="button" data-z="+">+</button><button type="button" data-z="fit">Fit</button><button type="button" class="zfit" title="Shrink or grow the platform to what is on it">Resize platform</button><button type="button" class="zreset" title="Throw away your moves and lay it out again">Reset</button><small class="zhint">Drag any machine, belt, splitter or merger to move it · Ctrl + scroll to zoom</small><span class="zstat"></span></div><div class="zwrap">' + floorSVG(f, fi) + '</div><div class="cf">' + badge + '</div>' + leg;
+        box.appendChild(card); bindZoom(card); bindEdit(card, f); return;
+      }
       card.innerHTML = '<div class="ch"><b>Floor ' + (fi + 1) + ' of ' + n + '</b><span class="pw">' + f1(f.power) + ' MW · tallest machine ' + f.H + ' m</span></div><div class="cw">' + esc(what) + '</div>' + floorSVG(f, fi) + '<div class="cf">' + badge + '</div>';
       // snake order: row r reverses on odd rows
       var r = Math.floor(fi / cols), c = fi % cols;
@@ -1393,8 +1873,312 @@ if (typeof module !== 'undefined') module.exports = CORE;
     bindSVG();
   }
 
+  // ---------- single floor: drag to fine tune (geometry only, rates never change) ----------
+  var ED = null; // drag session
+  function eAxis(p, q) { return Math.abs(p[1] - q[1]) < 1e-6 ? 'h' : 'v'; }
+  function eCen(e) { return [e.x + e.w / 2, e.y + e.l / 2]; }
+  function eIn(p, e, tol) { return p[0] > e.x - tol && p[0] < e.x + e.w + tol && p[1] > e.y - tol && p[1] < e.y + e.l + tol; }
+  function eOnSeg(p, a, b, tol) {
+    if (Math.abs(a[1] - b[1]) < 1e-6) return Math.abs(p[1] - a[1]) < tol && p[0] > Math.min(a[0], b[0]) - tol && p[0] < Math.max(a[0], b[0]) + tol;
+    return Math.abs(p[0] - a[0]) < tol && p[1] > Math.min(a[1], b[1]) - tol && p[1] < Math.max(a[1], b[1]) + tol;
+  }
+  function eSame(p, q) { return Math.abs(p[0] - q[0]) < 0.05 && Math.abs(p[1] - q[1]) < 0.05; }
+  function eSnap(els) { return els.map(function (e) { return e.t === 'belt' ? e.pts.map(function (p) { return p.slice(); }) : [e.x, e.y]; }); }
+  function eRestore(els, snap) { els.forEach(function (e, i) { if (e.t === 'belt') e.pts = snap[i].map(function (p) { return p.slice(); }); else { e.x = snap[i][0]; e.y = snap[i][1]; } }); }
+  // relations, read from the layout when a drag starts
+  function eGraph(els) {
+    var G = { stubs: [], lanes: [], riders: {}, ends: {}, ios: [] };
+    var juncs = els.filter(function (e) { return e.t === 'split' || e.t === 'merge'; });
+    var belts = els.filter(function (e) { return e.t === 'belt'; });
+    belts.forEach(function (b) {
+      var bi = els.indexOf(b), rid = [];
+      juncs.forEach(function (j) { if (j.item !== b.item) return; for (var k = 0; k < b.pts.length - 1; k++) if (eOnSeg(eCen(j), b.pts[k], b.pts[k + 1], 0.3)) { rid.push(els.indexOf(j)); return; } });
+      els.forEach(function (t, ti) { if (t.t === 'tag' && t.item === b.item) for (var k = 0; k < b.pts.length - 1; k++) if (eOnSeg([t.x, t.y], b.pts[k], b.pts[k + 1], 0.3)) { rid.push(ti); return; } });
+      G.riders[bi] = rid;
+      // what each end touches
+      G.ends[bi] = [0, b.pts.length - 1].map(function (pi) {
+        var p = b.pts[pi], a = [];
+        els.forEach(function (o, oi) {
+          if (o === b) return;
+          if (o.t === 'machine' && eIn(p, o, 0.3)) a.push({ k: 'el', i: oi });
+          else if ((o.t === 'split' || o.t === 'merge') && o.item === b.item && Math.abs(eCen(o)[0] - p[0]) < 2.1 && Math.abs(eCen(o)[1] - p[1]) < 2.1) a.push({ k: 'el', i: oi });
+          else if (o.t === 'belt' && o.item === b.item) {
+            if (eSame(o.pts[0], p)) a.push({ k: 'end', i: oi, e: 0 });
+            else if (eSame(o.pts[o.pts.length - 1], p)) a.push({ k: 'end', i: oi, e: 1 });
+            else for (var k = 0; k < o.pts.length - 1; k++) if (eOnSeg(p, o.pts[k], o.pts[k + 1], 0.05)) { a.push({ k: 'mid', i: oi }); break; }
+          }
+        });
+        return a;
+      });
+    });
+    belts.forEach(function (b) {
+      var bi = els.indexOf(b);
+      if (b.band === 'stub') {
+        var m = -1, mEnd = 0;
+        G.ends[bi].forEach(function (a, ei) { a.forEach(function (x) { if (els[x.i].t === 'machine') { m = x.i; mEnd = ei; } }); });
+        if (m < 0) return;
+        var far = G.ends[bi][1 - mEnd], j = -1, lane = -1;
+        far.forEach(function (x) { if (els[x.i].t === 'split' || els[x.i].t === 'merge') j = x.i; else if (els[x.i].t === 'belt' && els[x.i].band !== 'stub') lane = x.i; });
+        G.stubs.push({ b: bi, m: m, mEnd: mEnd, j: j, lane: lane });
+      } else if ((b.band === 'in' || b.band === 'out') && b.pts.length === 2) {
+        // the bus end touches a bus belt (or its junction on the bus)
+        var busEnd = -1;
+        G.ends[bi].forEach(function (a, ei) { a.forEach(function (x) { var o = els[x.i]; if (o.t === 'belt' && o.band === 'bus') busEnd = ei; }); });
+        if (busEnd < 0) busEnd = 0;
+        G.lanes.push({ b: bi, busEnd: busEnd });
+      }
+    });
+    els.forEach(function (o, oi) {
+      if (o.t !== 'io') return;
+      var best = null;
+      belts.forEach(function (b) { [0, b.pts.length - 1].forEach(function (pi) {
+        if (b.item !== o.item) return; var p = b.pts[pi], d = Math.hypot(p[0] - o.x, p[1] - o.y);
+        if (d < 8 && (!best || d < best.d)) best = { d: d, b: els.indexOf(b), e: pi ? 1 : 0, ax: eAxis(b.pts[0], b.pts[b.pts.length - 1]) };
+      }); });
+      if (best) G.ios.push({ i: oi, b: best.b, e: best.e, ax: best.ax });
+    });
+    return G;
+  }
+  function eSetEnd(b, e, p) {
+    var n = b.pts.length, i = e ? n - 1 : 0, nb = e ? n - 2 : 1, q = b.pts[i];
+    if (n === 2) {
+      var o = b.pts[nb], ax = eAxis(q, o);
+      b.pts[i] = p.slice();
+      if ((ax === 'h' && Math.abs(p[1] - o[1]) > 1e-6) || (ax === 'v' && Math.abs(p[0] - o[0]) > 1e-6)) {
+        // a jog keeps both ends square on to what they join
+        var A = e ? o : p, B = e ? p : o;
+        b.pts = ax === 'v' ? [A, [A[0], (A[1] + B[1]) / 2], [B[0], (A[1] + B[1]) / 2], B] : [A, [(A[0] + B[0]) / 2, A[1]], [(A[0] + B[0]) / 2, B[1]], B];
+      }
+      return;
+    }
+    var ax2 = eAxis(q, b.pts[nb]);
+    b.pts[i] = p.slice();
+    if (ax2 === 'h') b.pts[nb][1] = p[1]; else b.pts[nb][0] = p[0];
+  }
+  function eMoveEl(els, i, d) { var e = els[i]; e.x += d[0]; e.y += d[1]; }
+  // a belt end that moved: carry the belts and junctions joined to it
+  function eFollow(els, G, bi, ei, d, seen) {
+    G.ends[bi][ei].forEach(function (x) {
+      var o = els[x.i];
+      if (x.k === 'end' && !seen[x.i]) {
+        var ax = eAxis(o.pts[0], o.pts[o.pts.length - 1]);
+        var perp = ax === 'h' ? [0, d[1]] : [d[0], 0];
+        if (o.pts.length === 2 && (perp[0] || perp[1]) && (Math.abs(d[ax === 'h' ? 0 : 1]) < 1e-6)) { eShift(els, G, x.i, perp, seen); }
+        else { var p = o.pts[x.e ? o.pts.length - 1 : 0]; eSetEnd(o, x.e, [p[0] + d[0], p[1] + d[1]]); }
+      }
+    });
+  }
+  // move a whole straight belt sideways with everything riding on it
+  function eShift(els, G, bi, d, seen) {
+    if (seen[bi]) return; seen[bi] = 1;
+    var b = els[bi];
+    b.pts.forEach(function (p) { p[0] += d[0]; p[1] += d[1]; });
+    (G.riders[bi] || []).forEach(function (ri) {
+      if (seen['r' + ri]) return; seen['r' + ri] = 1; eMoveEl(els, ri, d);
+      // stubs hanging off a junction stretch to it
+      G.stubs.forEach(function (s) { if (s.j === ri) { var sb = els[s.b], fe = 1 - s.mEnd, p = sb.pts[fe ? sb.pts.length - 1 : 0]; eSetEnd(sb, fe, [p[0] + d[0], p[1] + d[1]]); } });
+    });
+    // solo stubs ending on this belt
+    G.stubs.forEach(function (s) { if (s.lane === bi) { var sb = els[s.b], fe = 1 - s.mEnd, p = sb.pts[fe ? sb.pts.length - 1 : 0]; eSetEnd(sb, fe, [p[0] + d[0], p[1] + d[1]]); } });
+    // lanes ending on this bus
+    G.lanes.forEach(function (L) { if (L.b !== bi && G.ends[L.b][L.busEnd].some(function (x) { return x.i === bi && x.k === 'mid'; })) { var lb = els[L.b], p = lb.pts[L.busEnd ? lb.pts.length - 1 : 0]; eSetEnd(lb, L.busEnd, [p[0] + d[0], p[1] + d[1]]); } });
+    eFollow(els, G, bi, 0, d, seen); eFollow(els, G, bi, 1, d, seen);
+  }
+  // lanes reach exactly to the farthest junction or machine they feed
+  function eFixLanes(els, G) {
+    G.lanes.forEach(function (L) {
+      var b = els[L.b]; if (b.pts.length !== 2) return;
+      if (G.ends[L.b][1 - L.busEnd].some(function (x) { return els[x.i].t === 'machine'; })) return;
+      var ax = eAxis(b.pts[0], b.pts[1]), k = ax === 'h' ? 0 : 1, bus = b.pts[L.busEnd ? 1 : 0], inn = b.pts[L.busEnd ? 0 : 1];
+      var sgn = inn[k] >= bus[k] ? 1 : -1, ext = null;
+      (G.riders[L.b] || []).forEach(function (ri) { var e = els[ri]; if (e.t === 'tag') return; var c = eCen(e)[k]; if (Math.abs(c - bus[k]) < 2.1) return; if (ext === null || (c - ext) * sgn > 0) ext = c; });
+      G.stubs.forEach(function (s) { if (s.lane === L.b) { var sb = els[s.b], p = sb.pts[s.mEnd ? 0 : sb.pts.length - 1]; if (ext === null || (p[k] - ext) * sgn > 0) ext = p[k]; } });
+      if (ext !== null) inn[k] = ext;
+    });
+    // any other belt with a dead end that machines feed straight into: its end follows the farthest machine
+    var laneSet = {}; G.lanes.forEach(function (L) { laneSet[L.b] = 1; });
+    els.forEach(function (b, bi) {
+      if (b.t !== 'belt' || b.band === 'stub' || b.band === 'bus' || laneSet[bi]) return;
+      var mine = G.stubs.filter(function (s) { return s.lane === bi; }), rid = G.riders[bi] || [];
+      if (!mine.length && !rid.some(function (ri) { return els[ri].t !== 'tag'; })) return;
+      [0, 1].forEach(function (e) {
+        var at = G.ends[bi][e];
+        var dead = at.length && at.every(function (x) { var o = els[x.i]; return (o.t === 'belt' && o.band === 'stub') || ((o.t === 'split' || o.t === 'merge') && rid.indexOf(x.i) >= 0); });
+        if (!dead) return;
+        var n = b.pts.length, end = b.pts[e ? n - 1 : 0], inner = b.pts[e ? n - 2 : 1];
+        var k = eAxis(inner, end) === 'h' ? 0 : 1, sgn = end[k] >= inner[k] ? 1 : -1, ext = null;
+        mine.forEach(function (s) {
+          var sb = els[s.b], p = sb.pts[s.mEnd ? 0 : sb.pts.length - 1];
+          if (Math.abs(p[1 - k] - end[1 - k]) > 0.3) return;
+          if (ext === null || (p[k] - ext) * sgn > 0) ext = p[k];
+        });
+        (G.riders[bi] || []).forEach(function (ri) { var r = els[ri]; if (r.t === 'tag') return; var c = eCen(r); if (Math.abs(c[1 - k] - end[1 - k]) > 0.3) return; if (ext === null || (c[k] - ext) * sgn > 0) ext = c[k]; });
+        if (ext !== null) end[k] = ext;
+      });
+    });
+  }
+  function eDrag(els, G, i, d, seg) {
+    var e = els[i];
+    if (e.t === 'machine') {
+      eMoveEl(els, i, d);
+      // belts that run straight into this machine (no stub): their end comes along
+      var stubB = {}; G.stubs.forEach(function (s) { stubB[s.b] = 1; });
+      els.forEach(function (b, bi) {
+        if (b.t !== 'belt' || stubB[bi] || !G.ends[bi]) return;
+        G.ends[bi].forEach(function (a, ei) {
+          if (!a.some(function (x) { return x.k === 'el' && x.i === i; })) return;
+          var p = b.pts[ei ? b.pts.length - 1 : 0]; eSetEnd(b, ei, [p[0] + d[0], p[1] + d[1]]);
+        });
+      });
+      G.stubs.forEach(function (s) {
+        if (s.m !== i) return;
+        var sb = els[s.b], mp = sb.pts[s.mEnd ? sb.pts.length - 1 : 0], fe = 1 - s.mEnd, fp = sb.pts[fe ? sb.pts.length - 1 : 0];
+        var ax = eAxis(sb.pts[0], sb.pts[sb.pts.length - 1]), dl = ax === 'v' ? [d[0], 0] : [0, d[1]];
+        // slide along whatever the stub joins, not across it
+        var hostB = -1;
+        if (s.j >= 0) Object.keys(G.riders).forEach(function (bi) { if (G.riders[bi].indexOf(s.j) >= 0 && (hostB < 0 || els[bi].band !== 'bus')) hostB = +bi; });
+        else if (s.lane >= 0) hostB = s.lane;
+        if (hostB >= 0) {
+          var hb = els[hostB], hp = sb.pts[1 - s.mEnd ? sb.pts.length - 1 : 0], hax = null;
+          for (var hk = 0; hk < hb.pts.length - 1; hk++) if (eOnSeg(s.j >= 0 ? eCen(els[s.j]) : hp, hb.pts[hk], hb.pts[hk + 1], 0.3)) { hax = eAxis(hb.pts[hk], hb.pts[hk + 1]); break; }
+          if (hax) dl = hax === 'h' ? [d[0], 0] : [0, d[1]];
+        }
+        if (s.j >= 0) eMoveEl(els, s.j, dl);
+        eSetEnd(sb, s.mEnd, [mp[0] + d[0], mp[1] + d[1]]);
+        eSetEnd(sb, fe, [fp[0] + dl[0], fp[1] + dl[1]]);
+      });
+    } else if (e.t === 'split' || e.t === 'merge') {
+      // slide along its belt
+      var host = -1; Object.keys(G.riders).forEach(function (bi) { if (G.riders[bi].indexOf(i) >= 0 && (host < 0 || els[bi].band !== 'bus')) host = +bi; });
+      if (host < 0) return;
+      var hb = els[host], hx = eAxis(hb.pts[0], hb.pts[hb.pts.length - 1]), dl2 = hx === 'h' ? [d[0], 0] : [0, d[1]];
+      eMoveEl(els, i, dl2);
+      G.stubs.forEach(function (s) { if (s.j === i) { var sb = els[s.b], fe = 1 - s.mEnd, p = sb.pts[fe ? sb.pts.length - 1 : 0]; eSetEnd(sb, fe, [p[0] + dl2[0], p[1] + dl2[1]]); } });
+    } else if (e.t === 'belt') {
+      if (e.band === 'stub') return;
+      var a = e.pts[seg], b = e.pts[seg + 1], sx = eAxis(a, b), dp = sx === 'h' ? [0, d[1]] : [d[0], 0];
+      if (e.pts.length === 2) eShift(els, G, i, dp, {});
+      else { a[0] += dp[0]; a[1] += dp[1]; b[0] += dp[0]; b[1] += dp[1];
+        var n = e.pts.length;
+        if (seg === 0) e.pts.unshift(e.pts[0].slice().map(function (v, k) { return v - dp[k]; }));
+        if (seg + 1 === n - 1) e.pts.push(e.pts[e.pts.length - 1].slice().map(function (v, k) { return v - dp[k]; }));
+      }
+    }
+    eFixLanes(els, G);
+    G.ios.forEach(function (io) { var b = els[io.b], p = b.pts[io.e ? b.pts.length - 1 : 0], o = els[io.i]; if (io.ax === 'v') o.x = p[0]; else o.y = p[1]; });
+  }
+  function eCheck(f) {
+    f.els.forEach(function (e) { e.bad = false; }); f.issues = [];
+    C.validate(f, lay.Wm, lay.Lm);
+    return f.issues;
+  }
+  // shrink or grow the platform to hug what is on it
+  function eRefit(f) {
+    var x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    function add(x, y) { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); }
+    f.els.forEach(function (e) {
+      if (e.t === 'belt') e.pts.forEach(function (p) { add(p[0] - 1, p[1] - 1); add(p[0] + 1, p[1] + 1); });
+      else if (e.t === 'machine' || e.t === 'split' || e.t === 'merge') { add(e.x, e.y); add(e.x + e.w, e.y + e.l); }
+    });
+    var W0 = x1 - x0 + 1, L0 = y1 - y0 + 1, fW = Math.max(1, Math.ceil(W0 / 8 - 1e-9)), fL = Math.max(1, Math.ceil(L0 / 8 - 1e-9));
+    var dx = (fW * 8 - W0) / 2 + 0.5 - x0, dy = (fL * 8 - L0) / 2 + 0.5 - y0, oW = lay.Wm, oL = lay.Lm;
+    f.els.forEach(function (e) {
+      if (e.t === 'belt') e.pts.forEach(function (p) { p[0] += dx; p[1] += dy; });
+      else if (e.t === 'io') {
+        // inputs and outputs stay on the platform edge
+        e.x += dx; e.y += dy;
+        if (Math.abs(e.y - dy) < 3) e.y = 0; else if (Math.abs(e.y - dy - oL) < 3) e.y = fL * 8;
+        if (Math.abs(e.x - dx) < 3) e.x = 0; else if (Math.abs(e.x - dx - oW) < 3) e.x = fW * 8;
+      } else { e.x += dx; e.y += dy; }
+    });
+    // belts that ran to the old edge run to the new one
+    f.els.forEach(function (e) { if (e.t !== 'io') return; f.els.forEach(function (b) { if (b.t !== 'belt' || b.item !== e.item) return; [0, b.pts.length - 1].forEach(function (pi) { var p = b.pts[pi];
+      if (Math.abs(p[0] - e.x) < 0.05 && Math.abs(Math.abs(p[1] - e.y) - 0) < 8) { if (e.y === 0) p[1] = Math.min(p[1], 0.5); else if (e.y === fL * 8) p[1] = Math.max(p[1], fL * 8 - 0.5); }
+      if (Math.abs(p[1] - e.y) < 0.05 && Math.abs(p[0] - e.x) < 8) { if (e.x === 0) p[0] = Math.min(p[0], 0.5); else if (e.x === fW * 8) p[0] = Math.max(p[0], fW * 8 - 0.5); }
+    }); }); });
+    lay.Wm = fW * 8; lay.Lm = fL * 8; lay.fW = fW; lay.fL = fL; lay.Wm0 = W0; lay.Lm0 = L0;
+    eCheck(f);
+  }
+  function bindEdit(card, f) {
+    var wrap = card.querySelector('.zwrap'), btn = card.querySelector('.zedit'), stat = card.querySelector('.zstat');
+    function status() {
+      var n = f.issues.length;
+      stat.className = 'zstat ' + (n ? 'no' : 'ok');
+      stat.textContent = n ? '⚠ ' + n + ' clash' + (n > 1 ? 'es' : '') + ': ' + f.issues[0] : 'No overlaps ✓';
+      var cf = card.querySelector('.cf'); if (cf) cf.innerHTML = n ? '<span class="no">✕ ' + esc(f.issues[0]) + (n > 1 ? ' +' + (n - 1) : '') + '</span>' : '<span class="ok">Fits with walls ✓</span>';
+    }
+    function redraw() { var sv = wrap.querySelector('svg'), wd = sv ? sv.style.width : ''; wrap.innerHTML = floorSVG(f, 0); wrap.querySelector('svg').style.width = wd; }
+    card.querySelector('.zfit').onclick = function () { eRefit(f); renderFloors(); };
+    card.querySelector('.zreset').onclick = function () { run(); };
+    if (f.issues) status();
+    function pt(ev) { var sv = wrap.querySelector('svg'), m = sv.getScreenCTM().inverse(), p = sv.createSVGPoint(); p.x = ev.clientX; p.y = ev.clientY; p = p.matrixTransform(m); return [p.x / PX, p.y / PX]; }
+    wrap.addEventListener('pointerdown', function (ev) {
+      if (ev.button !== 0) return;
+      var g = ev.target.closest('[data-ei]'); if (!g) return;
+      var i = +g.getAttribute('data-ei'), e = f.els[i];
+      if (!e || e.t === 'io' || e.t === 'tag' || (e.t === 'belt' && e.band === 'stub')) return;
+      ED = { i: i, p0: pt(ev), sx: ev.clientX, sy: ev.clientY, pending: true, id: ev.pointerId, last: null, raf: 0 };
+      if (ev.pointerType !== 'mouse') ev.preventDefault();
+    });
+    wrap.addEventListener('pointermove', function (ev) {
+      if (!ED) return;
+      if (ED.pending) {
+        if (Math.abs(ev.clientX - ED.sx) + Math.abs(ev.clientY - ED.sy) < 5) return;
+        var e = f.els[ED.i], p0 = ED.p0, seg = 0;
+        if (e.t === 'belt') { var bd = 1e9; for (var k = 0; k < e.pts.length - 1; k++) { var a = e.pts[k], b = e.pts[k + 1], dd = eAxis(a, b) === 'h' ? Math.abs(p0[1] - a[1]) : Math.abs(p0[0] - a[0]); if (dd < bd && eOnSeg(p0, a, b, 2.5)) { bd = dd; seg = k; } } }
+        ED.pending = false; ED.seg = seg; ED.snap = eSnap(f.els); ED.G = eGraph(f.els);
+        try { wrap.setPointerCapture(ED.id); } catch (er) {}
+        wrap.classList.add('dragging'); clearHL(); if (tip) tip.style.display = 'none';
+      }
+      ev.preventDefault();
+      var p = pt(ev), d = [Math.round((p[0] - ED.p0[0]) * 2) / 2, Math.round((p[1] - ED.p0[1]) * 2) / 2];
+      if (ED.last && ED.last[0] === d[0] && ED.last[1] === d[1]) return; ED.last = d;
+      if (ED.raf) return;
+      ED.raf = requestAnimationFrame(function () {
+        if (!ED || ED.pending) return; ED.raf = 0;
+        eRestore(f.els, ED.snap);
+        eDrag(f.els, ED.G, ED.i, ED.last, ED.seg); eCheck(f); redraw(); status();
+      });
+    });
+    function end() {
+      if (!ED) return; var moved = !ED.pending;
+      if (ED.raf) cancelAnimationFrame(ED.raf); ED = null; wrap.classList.remove('dragging');
+      if (moved) {
+        wrap.addEventListener('click', function stop(e) { e.stopPropagation(); wrap.removeEventListener('click', stop, true); }, true);
+        setTimeout(bindSVG, 0);
+      }
+    }
+    wrap.addEventListener('pointerup', end); wrap.addEventListener('pointercancel', end);
+  }
+
   // ---------- interaction ----------
   var tip = null;
+  var flatZoom = 1;
+  function bindZoom(card) {
+    var wrap = card.querySelector('.zwrap'), zv = card.querySelector('.zv');
+    function apply(z, cx, cy) {
+      var svg = wrap.querySelector('svg');
+      var old = flatZoom; flatZoom = Math.max(1, Math.min(8, z));
+      var fx = cx === undefined ? wrap.clientWidth / 2 : cx, fy = cy === undefined ? wrap.clientHeight / 2 : cy;
+      var px = (wrap.scrollLeft + fx) / old, py = (wrap.scrollTop + fy) / old;
+      svg.style.width = (flatZoom * 100) + '%';
+      wrap.scrollLeft = px * flatZoom - fx; wrap.scrollTop = py * flatZoom - fy;
+      zv.textContent = Math.round(flatZoom * 100) + '%';
+    }
+    card.querySelectorAll('.zbar button[data-z]').forEach(function (b) {
+      b.onclick = function () { var k = b.getAttribute('data-z'); apply(k === 'fit' ? 1 : k === '+' ? flatZoom * 1.4 : flatZoom / 1.4); };
+    });
+    wrap.addEventListener('wheel', function (ev) {
+      if (!ev.ctrlKey && !ev.metaKey) return;
+      ev.preventDefault(); var r = wrap.getBoundingClientRect();
+      apply(flatZoom * (ev.deltaY < 0 ? 1.15 : 1 / 1.15), ev.clientX - r.left, ev.clientY - r.top);
+    }, { passive: false });
+    var drag = null;
+    wrap.addEventListener('mousedown', function (ev) { if (ev.button !== 0 || flatZoom <= 1 || ED) return; drag = { x: ev.clientX, y: ev.clientY, l: wrap.scrollLeft, t: wrap.scrollTop, moved: false }; });
+    window.addEventListener('mousemove', function (ev) { if (!drag) return; var dx = ev.clientX - drag.x, dy = ev.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 4) { drag.moved = true; wrap.classList.add('grab'); } wrap.scrollLeft = drag.l - dx; wrap.scrollTop = drag.t - dy; });
+    window.addEventListener('mouseup', function () { if (drag && drag.moved) { wrap.addEventListener('click', function stop(e) { e.stopPropagation(); wrap.removeEventListener('click', stop, true); }, true); } drag = null; wrap.classList.remove('grab'); });
+    apply(flatZoom);
+  }
   function bindSVG() {
     var box = $('#floors');
     box.onmouseover = function (ev) { var t = ev.target.closest('.el'); if (!t || t.closest('.ghost')) return; highlight(t); showTip(t, ev); };
@@ -1423,7 +2207,7 @@ if (typeof module !== 'undefined') module.exports = CORE;
       });
     }
     document.body.classList.add('hl');
-    document.querySelectorAll('#floors ' + sel.map(function (q) { return '.floor > ' + q; }).join(',#floors ')).forEach(function (n) { n.classList.add('on'); });
+    document.querySelectorAll('#floors ' + sel.map(function (q) { return '.floor > ' + q + ',#floors .floor > [data-ei] > ' + q; }).join(',#floors ')).forEach(function (n) { n.classList.add('on'); });
     document.querySelectorAll('.ratio[data-step="' + s.id + '"]').forEach(function (n) { n.classList.add('on'); });
   }
   function clearHL(keepTip) {
@@ -1463,10 +2247,10 @@ if (typeof module !== 'undefined') module.exports = CORE;
     var s = curStep(); if (!s) { closePop(); return; }
     var idx = Math.min(pop.idx, s.count - 1), c = s.clocks[idx];
     var g = state.groups[s.item] || {};
-    var recs = C.recipesFor(s.item, true);
+    var recs = recipeChoices(s.item, s.recipe.id);
     var slots = C.SLOOP_SLOTS[s.machine] || 1;
     var html = '<div class="ph"><div><b>' + esc(C.B[s.machine].n) + '</b> #' + (idx + 1) + ' of ' + s.count + '<div class="ps">' + glyph(s.item) + esc(C.iname(s.item)) + '</div></div><button class="x" id="pclose">×</button></div>';
-    html += '<label>Recipe<select id="precipe">' + recs.map(function (r) { return '<option value="' + r.id + '"' + (r.id === s.recipe.id ? ' selected' : '') + '>' + (r.alt ? '★ ' : '') + esc(r.name.replace('Alternate: ', 'Alt: ')) + '</option>'; }).join('') + '</select></label>';
+    html += '<label>Recipe<select id="precipe">' + recs.map(function (r) { return '<option value="' + r.id + '"' + (r.id === s.recipe.id ? ' selected' : '') + '>' + esc(recipeLabel(r)) + '</option>'; }).join('') + '</select></label>';
     html += '<label>Variant<select id="ptier"' + (state.ie ? '' : ' disabled') + '>' + [[1, 'Mk.1 (vanilla) · 100%'], [2, 'IE Mk.2 · 300% speed'], [3, 'IE Mk.3 · 500% speed']].map(function (t) { return '<option value="' + t[0] + '"' + (s.tier === t[0] ? ' selected' : '') + '>' + t[1] + '</option>'; }).join('') + '</select>' + (state.ie ? '' : '<small>Turn on Industrial Evolution to unlock Mk.2/Mk.3</small>') + '</label>';
     html += '<label>Overclock <b id="pcv">' + pct(c.clock) + '</b><div class="sl"><input type="range" id="pclock" min="1" max="250" step="0.1" value="' + (c.clock * 100).toFixed(1) + '"><input type="number" id="pclockn" min="1" max="250" step="0.1" value="' + (c.clock * 100).toFixed(1) + '"></div></label>';
     html += '<div class="pr"><label class="ck"><input type="radio" name="pscope" value="one" checked> This machine only</label><label class="ck"><input type="radio" name="pscope" value="all"> Whole group (sets max clock)</label></div>';
@@ -1477,7 +2261,7 @@ if (typeof module !== 'undefined') module.exports = CORE;
     html += '<div class="pf">' + f1(c.power) + ' MW this machine · ' + f1(s.power) + ' MW group' + (c.fixed ? ' · <a href="#" id="preset">reset to auto</a>' : '') + '</div>';
     $('#pop').innerHTML = html;
     $('#pclose').onclick = closePop;
-    $('#precipe').onchange = function () { state.recipe[s.item] = this.value; if (C.BY_ID[this.value].alt) state.allowAlt = state.allowAlt; delete state.overrides[s.item]; run(renderPop); };
+    $('#precipe').onchange = function () { pickRecipe(s.item, this.value); delete state.overrides[s.item]; run(renderPop); };
     $('#ptier').onchange = function () { state.tiers[s.machine] = +this.value; clearOverridesFor(s.machine); run(renderPop); };
     function setClock(v) {
       v = Math.max(1, Math.min(250, +v || 100)) / 100;
@@ -1506,8 +2290,9 @@ if (typeof module !== 'undefined') module.exports = CORE;
     rd.readAsText(f); ev.target.value = '';
   }
   function syncControls() {
-    $('#fw').value = state.W; $('#fl').value = state.L; $('#fmax').value = state.maxF || ''; $('#belt').value = state.belt; $('#pipe').value = state.pipe;
-    ['alt:allowAlt', 'ie:ie', 'ielin:ieLinear', 'oretop:oreTop', 'walls:walls', 'share:share'].forEach(function (p) { var a = p.split(':'); $('#' + a[0]).checked = !!state[a[1]]; });
+    $('#fw').value = state.W; $('#fl').value = state.L; $('#fmax').value = state.maxF || ''; $('#flow').value = state.flow || 'down'; applyMode(); $('#belt').value = state.belt; $('#pipe').value = state.pipe;
+    ['ie:ie', 'ielin:ieLinear', 'oretop:oreTop', 'walls:walls', 'share:share'].forEach(function (p) { var a = p.split(':'); $('#' + a[0]).checked = !!state[a[1]]; });
+    if (!state.owned) state.owned = {}; updAltBtn();
     $('#clock').value = state.clockMode; renderTargets();
   }
   function exportSVG() {
@@ -1525,7 +2310,8 @@ if (typeof module !== 'undefined') module.exports = CORE;
   // ---------- main ----------
   function hasTarget() { return state.targets.some(function (t) { return t.item && t.rate > 0; }); }
   function sideInfo() {
-    $('#plateinfo').textContent = 'Floor plate: ' + state.W * 8 + ' m × ' + state.L * 8 + ' m per floor. Walls sit on the edge, and conveyor lifts run up 2 m columns along both long sides, lined up floor to floor, before machines are placed.';
+    if (state.mode === 'flat') $('#plateinfo').textContent = lay && lay.flat && lay.floors.length ? 'Single platform: ' + f1(lay.Wm0) + ' m × ' + f1(lay.Lm0) + ' m of machines and belts, fits on ' + lay.fW + ' × ' + lay.fL + ' foundations. Build it any size you like; belts between steps run along side buses, no lifts.' : 'Single platform: the tool picks the smallest rectangle that holds the whole build on one floor, with no conveyor lifts.';
+    else $('#plateinfo').textContent = 'Floor plate: ' + state.W * 8 + ' m × ' + state.L * 8 + ' m per floor. Walls sit on the edge, and conveyor lifts run up 2 m columns along both long sides, lined up floor to floor, before machines are placed.';
     var ie = state.ie && sol ? Object.keys(sol.steps.reduce(function (a, s) { if ((state.tiers[s.machine] || 2) > 1) a[s.machine] = 1; return a; }, {})).length : 0;
     $('#iestate').textContent = !state.ie ? 'Right now: every step is vanilla.' : ie ? 'Mod on: machines default to IE Mk.2 (300% speed, 3× power). ' + ie + ' machine type' + (ie === 1 ? '' : 's') + ' modded; lower any below or on the machine.' : 'Mod on. Pick Mk.2 / Mk.3 per machine below or on any machine.';
   }
@@ -1538,16 +2324,17 @@ if (typeof module !== 'undefined') module.exports = CORE;
     $('#wgo').onclick = function () { var s = document.querySelector('.tsel'); if (s) { s.scrollIntoView({ behavior: 'smooth', block: 'center' }); s.focus(); } };
   }
   function run(after) {
+    saveRecipes();
     sideInfo();
     if (!hasTarget()) { welcome(); return; }
     var tok = ++runTok, fl = $('#floors');
-    if (fl) fl.insertAdjacentHTML('afterbegin', '<div class="warn routing">Routing conveyor lifts…</div>');
+    if (fl) fl.insertAdjacentHTML('afterbegin', '<div class="warn routing">' + (state.mode === 'flat' ? 'Laying out the floor…' : 'Routing conveyor lifts…') + '</div>');
     setTimeout(function () {
       if (tok !== runTok) return;
       try {
         sol = C.solve(state);
-        lay = C.layout(sol, state);
-        if (state.maxF > 0 && !lay.fail.length && lay.floors.length > state.maxF)
+        lay = state.mode === 'flat' ? C.layoutFlat(sol, state) : C.layout(sol, state);
+        if (state.mode !== 'flat' && state.maxF > 0 && !lay.fail.length && lay.floors.length > state.maxF)
           lay.over = { n: lay.floors.length, sug: C.suggestFootprint(sol, state, state.maxF) };
       } catch (e) { console.error(e); $('#summary').innerHTML = '<div class="warn">Could not solve: ' + esc(e.message) + '</div>'; return; }
       renderRecipes(); renderSummary(); renderFloors(); sideInfo();
@@ -1555,7 +2342,7 @@ if (typeof module !== 'undefined') module.exports = CORE;
     }, 20);
   }
   var runTok = 0;
-  $('#scrim').onclick = closePop;
+  $('#scrim').onclick = function () { if ($('#altwin').classList.contains('show')) closeAlt(); else closePop(); };
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closePop(); });
   var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { if (lay) renderFloors(); }, 150); });
   buildControls(); run();
