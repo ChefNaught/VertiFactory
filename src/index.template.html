@@ -24,14 +24,27 @@
     <p class="intro">Hi, my name is ChefNaught. I made this tool to help vertical builders with the logic of building tall. Here's how to run this tool:</p>
     <ol class="steps"><li>Choose your desired foundation footing.</li><li>Choose the part you want to produce and how much.</li><li>Choose any alternate recipes you have.</li><li>Double check over-clocking and sloops!</li></ol>
     <label class="iebox"><input type="checkbox" id="ie"><span><b class="o">ARE YOU USING INDUSTRIAL EVOLUTION?</b> <b>Be sure to check the box to include the modded machines! You can change individual machine variants by clicking on it directly!</b><small id="iestate">Right now: every step is vanilla.</small></span></label>
+    <label class="iebox"><input type="checkbox" id="autosmelter"><span><b class="o">USING THE AUTO SMELTER MOD?</b> <b>Tick to use Automatic Instant Smelters for ore to ingots, quartz and concrete instead of regular smelters and constructors.</b><small id="autostate">One unit per input belt, vanilla ratios. Footprint about 3 × 6 m.</small></span></label>
     <div class="hazard"></div>
     <section class="cardp">
-      <h3><span class="n">1</span>Foundation footing <small>(foundations)</small></h3>
-      <div class="grid2">
-        <label>Wide<input id="fw" type="number" min="1" max="20"></label>
-        <label>Deep<input id="fl" type="number" min="1" max="20"></label>
+      <h3>Build mode</h3>
+      <div class="modegrid">
+        <button type="button" id="modeTower" class="modebtn on"><b>TOWER</b><small>stacked floors</small></button>
+        <button type="button" id="modeSingle" class="modebtn"><b>SINGLE FLOOR</b><small>one platform</small></button>
       </div>
-      <label class="maxf">Max floors <small>(blank = any)</small><input id="fmax" type="number" min="1" max="99" placeholder="any"></label>
+    </section>
+    <section class="cardp">
+      <h3 id="footingTitle"><span class="n">1</span>Foundation footing <small>(foundations)</small></h3>
+      <div class="grid2" id="footingGrid">
+        <label>Wide<input id="fw" type="number" min="1" step="1"></label>
+        <label>Deep<input id="fl" type="number" min="1" step="1"></label>
+      </div>
+      <label class="ck"><input type="checkbox" id="compress" checked> Compress buildings on floors to save space?</label>
+      <label class="ck"><input type="checkbox" id="beltclip" checked> Allow belt clipping (compact puzzle-fit)</label>
+      <label class="ck"><input type="checkbox" id="betweenfloors" checked> Between-floors belt routing</label>
+      <label class="ck"><input type="checkbox" id="shapes"> Building shapes (not just squares)</label>
+      <label>Shape<select id="shape" disabled><option value="L">L shape</option><option value="U">U shape</option><option value="T">T shape</option><option value="stepped">Stepped</option><option value="notched">Notched corner</option></select></label>
+      <p class="hint">Belt clipping lets belts clip through other belts and paired manifold lanes nest tight, like compact blueprints. Between-floors routing runs trunk belts in a 4 m routing layer under each floor plate (dashed teal), so manifolds hug the machine rows. Splitters/mergers stay physical; belts never run under machines.</p>
       <p class="hint" id="plateinfo"></p>
       <div class="grid2">
                 <label>Clock plan<select id="clock"><option value="even">Underclock evenly</option><option value="max">Max out, one partial</option></select></label>
@@ -51,7 +64,7 @@
     <section class="cardp">
       <h3><span class="n">3</span>Alternate recipes <button id="reset" class="lnk">reset</button></h3>
       <label class="ck"><input type="checkbox" id="alt"> Auto-pick alternates when I haven't chosen</label>
-      <p class="hint">Every dropdown lists all recipes; ★ marks alternates.</p>
+      <p class="hint">Every dropdown lists all recipes; ★ marks alternates. Your picks are saved automatically on this device and restored for other builds; reset clears them.</p>
       <div id="recipes"><p class="hint">Pick a product first.</p></div>
     </section>
     <section class="cardp">
@@ -69,7 +82,7 @@
   </aside>
   <div class="work">
     <div id="summary"></div>
-    <div id="strip"></div>
+    <section id="rawbox" aria-labelledby="rawH"></section>
     <div id="floors"></div>
   </div>
 </main>
